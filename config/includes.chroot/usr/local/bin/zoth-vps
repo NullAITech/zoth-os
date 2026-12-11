@@ -261,7 +261,8 @@ if bkp_p.is_file():
     b_cnt = b.get("snapshotCount", 0)
     b_len = len(b.get("items", []))
     print(f"Backup: {st_lbl} ({ok_n}/{b_len} verified @ {b_ts} · {b_cnt} snaps)")
-con = sqlite3.connect(f"file:{Path.home() / 'agents' / 'state.db'}?mode=ro", uri=True, timeout=15.0)
+db_path = Path.home().joinpath("agents", "state.db")
+con = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True, timeout=15.0)
 cur = con.cursor()
 pr_n = cur.execute("SELECT COUNT(*) FROM runs WHERE pr_url!=\"\"").fetchone()[0]
 try:
