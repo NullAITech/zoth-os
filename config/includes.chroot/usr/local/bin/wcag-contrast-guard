@@ -9,8 +9,8 @@ TOOL_DESC = 'Universal WCAG 2.2 Level AA/AAA & APCA perceptual contrast evaluati
 TOOL_VERSION = '2.5.0'
 TOOL_CATEGORY = 'accessibility'
 TOOL_PORT = 8150
-REPO_DIR = os.path.expanduser('~/NullAITech/wcag-contrast-guard')
-PKG_DIR = os.path.expanduser('~/NullAITech/wcag-contrast-guard/src')
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'wcag-contrast-guard'), '/opt/wcag-contrast-guard', '/opt/zoth/wcag-contrast-guard') if os.path.exists(p)), '/opt/wcag-contrast-guard')
+PKG_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'wcag-contrast-guard/src'), '/opt/wcag-contrast-guard/src', '/opt/zoth/wcag-contrast-guard/src') if os.path.exists(p)), '/opt/wcag-contrast-guard/src')
 STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 

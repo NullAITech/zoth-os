@@ -6,7 +6,7 @@ port: 8116
 subsystem: "Commerce & POD"
 status: "standby"
 health_url: "http://127.0.0.1:8116/health"
-repo: "~/NullAITech/gelato-connector"
+repo: "/opt/gelato-connector"
 ---
 
 # gelato-connector
@@ -17,7 +17,7 @@ Gelato Open API v2 & 32-Country Local POD Router
 - **Ports:** 8116
 - **Health:** `http://127.0.0.1:8116/health`
 - **Stats:** `http://127.0.0.1:8116/api/stats`
-- **Repo:** `~/NullAITech/gelato-connector`
+- **Repo:** `/opt/gelato-connector`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

@@ -22,7 +22,7 @@ SHARED_MEM_PATH = "/dev/shm/zoth_cursor.json"
 TMP_PATH = "/tmp/zoth_cursor.json"
 KWIN_SCRIPT_NAME = "zoth_cursor_tracker"
 
-USER_HOME = os.environ.get("HOME") or "/home/zoth"
+USER_HOME = os.environ.get("HOME") or os.path.expanduser("~")
 MODE_FILE = os.path.join(USER_HOME, ".config", "zothos", "current_mode")
 STATE_FILE = os.path.join(USER_HOME, ".config", "zothos", "profile.state")
 

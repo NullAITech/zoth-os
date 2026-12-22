@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Canonical ZothOS wrapper for agy-hermes-proxy (v2.0.0)
-# Probes /opt/agy-hermes-proxy and ~/NullAITech/agy-hermes-proxy without hardcoded user paths.
+# Probes /opt/agy-hermes-proxy and /opt/agy-hermes-proxy without hardcoded user paths.
 
 PY_BIN="/opt/zothos-ai-env/bin/python3"
 if [[ ! -x "$PY_BIN" ]]; then
@@ -21,7 +21,7 @@ for candidate in \
 done
 
 if [[ -z "$SRC_DIR" ]]; then
-  echo "agy-hermes-proxy: package directory not found in /opt/agy-hermes-proxy/src or ~/NullAITech/agy-hermes-proxy/src" >&2
+  echo "agy-hermes-proxy: package directory not found in /opt/agy-hermes-proxy/src or /opt/agy-hermes-proxy/src" >&2
   exit 1
 fi
 

@@ -28,7 +28,7 @@ def _attach_runtime() -> str:
         candidates.append(pathlib.Path(env_home))
     candidates.append(pathlib.Path("/opt/cron-rhythm-studio"))
     candidates.append(pathlib.Path(__file__).resolve().parent.parent)
-    candidates.append(pathlib.Path.home() / "NullAITech" / "cron-rhythm-studio")
+    candidates.append(pathlib.Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "cron-rhythm-studio")
 
     for cand in candidates:
         src = cand / "src"

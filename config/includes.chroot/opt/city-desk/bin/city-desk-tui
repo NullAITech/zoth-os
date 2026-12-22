@@ -27,7 +27,7 @@ def resolve_app_dir() -> Path:
     if (script_root / "server.py").is_file():
         candidates.append(script_root)
     candidates.append(Path("/opt/city-desk"))
-    candidates.append(Path.home() / "NullAITech" / "city-desk")
+    candidates.append(Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "city-desk")
     for cand in candidates:
         if (cand / "server.py").is_file():
             return cand

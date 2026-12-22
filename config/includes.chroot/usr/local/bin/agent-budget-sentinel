@@ -12,7 +12,7 @@ TOOL_ID = "agent-budget-sentinel"
 TOOL_VERSION = "2.6.0"
 TOOL_PORT = 8110
 PROXY_PORT = 8111
-REPO_DIR = os.path.expanduser("~/NullAITech/agent-budget-sentinel")
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "agent-budget-sentinel"), "/opt/agent-budget-sentinel", "/opt/zoth/agent-budget-sentinel") if os.path.exists(p)), "/opt/agent-budget-sentinel")
 if not os.path.isdir(REPO_DIR) and os.path.isdir("/opt/agent-budget-sentinel"):
     REPO_DIR = "/opt/agent-budget-sentinel"
 PKG_DIR = os.path.join(REPO_DIR, "src")

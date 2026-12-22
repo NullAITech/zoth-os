@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const TOOLS_JSON_PATH = os.path.expanduser('~/NullAITech/zoth-studio-v2/public/api/tools.json';
+const TOOLS_JSON_PATH = '/opt/zoth-studio-v2/public/api/tools.json';
 let toolsCatalog = [];
 if (fs.existsSync(TOOLS_JSON_PATH)) {
   try {

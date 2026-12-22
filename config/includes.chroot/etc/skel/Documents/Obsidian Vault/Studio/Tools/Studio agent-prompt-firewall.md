@@ -66,7 +66,7 @@ gallery_shots:
 ## Complete 12-Step Developer & End-User Verification Gallery
 
 ### Step 1/12 — [Developer Perspective] Source Repository, Architecture & Full Pytest Suite (`36 passed, 16 subtests passed`)
-- **Action**: Inspect `~/NullAITech/agent-prompt-firewall` package layout (`scanner.py`, `proxy_server.py`, `web_server.py`, `storage.py`, `cli.py`) and run the complete automated test suite (`pytest -v tests`) verifying multi-vector prompt injection detection, Base64/Hex/ROT13/Leetspeak de-obfuscation, PII/API secret redaction, SQLite audit persistence, and HTTP proxy interception.
+- **Action**: Inspect `/opt/agent-prompt-firewall` package layout (`scanner.py`, `proxy_server.py`, `web_server.py`, `storage.py`, `cli.py`) and run the complete automated test suite (`pytest -v tests`) verifying multi-vector prompt injection detection, Base64/Hex/ROT13/Leetspeak de-obfuscation, PII/API secret redaction, SQLite audit persistence, and HTTP proxy interception.
 ![[Artifacts/agent-prompt-firewall/agent-prompt-firewall_01_dev_pytest_suite.jpg]]
 
 ### Step 2/12 — [End-User Perspective] ZothOS Binary Verification, `--help` Subcommand Discovery & Live Daemon `--status`

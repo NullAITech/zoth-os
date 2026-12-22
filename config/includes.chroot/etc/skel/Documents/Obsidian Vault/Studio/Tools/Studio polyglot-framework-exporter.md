@@ -7,7 +7,7 @@ local_port: 8126
 studio_route: http://127.0.0.1:3000/tools/polyglot-framework-exporter
 standalone_url: http://127.0.0.1:8126
 cli_command: polyglot-framework-exporter
-repo_path: ~/NullAITech/polyglot-framework-exporter
+repo_path: /opt/polyglot-framework-exporter
 status: verified
 verification_level: 12-point-real-walkthrough
 screenshots_count: 12
@@ -34,7 +34,7 @@ tags:
 ## Part 1 — Developer & Maintainer Walkthrough (Source, Tests & API Contracts)
 
 ### Step 1.1: Repository Layout & CLI Installation
-Developers cloning `~/NullAITech/polyglot-framework-exporter` inspect the Python package layout (`src/polyglot_framework_exporter/cli.py`, `transpiler.py`, `deploy_configs.py`, `zip_bundler.py`, `ui_server.py`, `mcp_server.py`, and `generators/`), standalone Web UI (`public/index.html`), and global ZothOS CLI entrypoints.
+Developers cloning `/opt/polyglot-framework-exporter` inspect the Python package layout (`src/polyglot_framework_exporter/cli.py`, `transpiler.py`, `deploy_configs.py`, `zip_bundler.py`, `ui_server.py`, `mcp_server.py`, and `generators/`), standalone Web UI (`public/index.html`), and global ZothOS CLI entrypoints.
 
 ![Step 1.1: Developer Repo Structure & CLI Symlinks](Artifacts/polyglot-framework-exporter/polyglot-framework-exporter_01_dev_repo_and_install.jpg)
 

@@ -94,11 +94,11 @@ Testing can be performed against a local QCOW2 virtual machine image (configured
    ```
 
 ### 3.3 Compiling the ISO
-To produce the final hybrid UEFI/BIOS ISO image (`zothos-1.0-amd64.iso`):
+`VERSION` is `3.4.0`. The image name is `zothos-3.4-amd64.iso`. When `/mnt/zoth-dev` is mounted and `/mnt/zoth-dev/iso-builds` exists, `build/build-iso.sh` writes that directory. Otherwise it writes `build/`. The script deletes its live-build workspace before it starts. The operator runbook is [docs/OPERATIONS.md](docs/OPERATIONS.md). The build procedure is [docs/BUILD_GUIDE.md](docs/BUILD_GUIDE.md).
+
 ```bash
-sudo ./build/build-iso.sh
+sudo bash build/build-iso.sh
 ```
-*Note*: ISO build output files are written to `build/`. Stale ISO files should be cleaned before fresh compilation.
 
 ---
 

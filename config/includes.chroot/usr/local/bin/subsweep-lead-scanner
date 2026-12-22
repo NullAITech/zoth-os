@@ -8,9 +8,9 @@ TOOL_DESC = "100% in-browser OSINT reconnaissance, passive DNS discovery, tech s
 TOOL_VERSION = "2.5.0"
 TOOL_CATEGORY = "Security & Recon"
 TOOL_PORT = 8090
-REPO_DIR = os.path.expanduser("~/NullAITech/subsweep-lead-scanner")
-PY_CLI = os.path.expanduser("~/NullAITech/subsweep-lead-scanner/src/subsweep_lead_scanner/cli.py")
-PKG_DIR = os.path.expanduser("~/NullAITech/subsweep-lead-scanner/src")
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "subsweep-lead-scanner"), "/opt/subsweep-lead-scanner", "/opt/zoth/subsweep-lead-scanner") if os.path.exists(p)), "/opt/subsweep-lead-scanner")
+PY_CLI = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "subsweep-lead-scanner/src/subsweep_lead_scanner/cli.py"), "/opt/subsweep-lead-scanner/src/subsweep_lead_scanner/cli.py", "/opt/zoth/subsweep-lead-scanner/src/subsweep_lead_scanner/cli.py") if os.path.exists(p)), "/opt/subsweep-lead-scanner/src/subsweep_lead_scanner/cli.py")
+PKG_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "subsweep-lead-scanner/src"), "/opt/subsweep-lead-scanner/src", "/opt/zoth/subsweep-lead-scanner/src") if os.path.exists(p)), "/opt/subsweep-lead-scanner/src")
 STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 

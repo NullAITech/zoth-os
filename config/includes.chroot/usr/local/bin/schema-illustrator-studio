@@ -8,9 +8,9 @@ TOOL_DESC = '100% in-browser visual database ERD studio and schema transpiler (T
 TOOL_VERSION = '2.5.0'
 TOOL_CATEGORY = 'Autonomous Web'
 TOOL_PORT = 8099
-REPO_DIR = os.path.expanduser('~/NullAITech/schema-illustrator-studio')
-PY_CLI = os.path.expanduser('~/NullAITech/schema-illustrator-studio/src/schema_illustrator_studio/cli.py')
-PKG_DIR = os.path.expanduser('~/NullAITech/schema-illustrator-studio/src')
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'schema-illustrator-studio'), '/opt/schema-illustrator-studio', '/opt/zoth/schema-illustrator-studio') if os.path.exists(p)), '/opt/schema-illustrator-studio')
+PY_CLI = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'schema-illustrator-studio/src/schema_illustrator_studio/cli.py'), '/opt/schema-illustrator-studio/src/schema_illustrator_studio/cli.py', '/opt/zoth/schema-illustrator-studio/src/schema_illustrator_studio/cli.py') if os.path.exists(p)), '/opt/schema-illustrator-studio/src/schema_illustrator_studio/cli.py')
+PKG_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'schema-illustrator-studio/src'), '/opt/schema-illustrator-studio/src', '/opt/zoth/schema-illustrator-studio/src') if os.path.exists(p)), '/opt/schema-illustrator-studio/src')
 STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 

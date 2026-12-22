@@ -6,7 +6,7 @@ port: 9393
 subsystem: "Agent Mesh"
 status: "active"
 health_url: "http://127.0.0.1:9393/api/status"
-repo: "~/NullAITech/zoth-civilization"
+repo: "/opt/zoth-civilization"
 ---
 
 # zoth-civilization
@@ -17,7 +17,7 @@ Civilization Hub
 - **Ports:** 9393
 - **Health:** `http://127.0.0.1:9393/api/status`
 - **Stats:** `http://127.0.0.1:9393/api/status`
-- **Repo:** `~/NullAITech/zoth-civilization`
+- **Repo:** `/opt/zoth-civilization`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

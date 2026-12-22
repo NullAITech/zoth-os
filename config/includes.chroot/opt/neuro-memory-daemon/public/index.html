@@ -3014,7 +3014,7 @@ curl -X POST http://127.0.0.1:8788/api/recall \
             <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
               <span class="chip-accent" style="background:rgba(245,158,11,0.15); color:#FCD34D; border:1px solid rgba(245,158,11,0.3); font-size:10.5px; padding:3px 8px; border-radius:12px;">12 CLI Tools</span>
               <span class="chip-accent" style="background:rgba(232,121,249,0.15); color:#F0ABFC; border:1px solid rgba(232,121,249,0.3); font-size:10.5px; padding:3px 8px; border-radius:12px;">@kepano Specs</span>
-              <button class="btn btn-outlined" style="padding:4px 10px; font-size:11px; border-color:rgba(245,158,11,0.4); color:#FCD34D;" onclick="copyCliCommand('~/NullAITech/zoth-os/bin/zoth-second-brain help')">📋 Copy CLI Path</button>
+              <button class="btn btn-outlined" style="padding:4px 10px; font-size:11px; border-color:rgba(245,158,11,0.4); color:#FCD34D;" onclick="copyCliCommand('zoth-second-brain help')">📋 Copy CLI Path</button>
             </div>
           </div>
 
@@ -6097,13 +6097,13 @@ curl -X POST http://127.0.0.1:8788/api/recall \
               "neuro_memory_daemon.mcp_server"
             ],
             "env": {
-              "PYTHONPATH": "~/NullAITech/neuro-memory-daemon/src"
+              "PYTHONPATH": "/opt/neuro-memory-daemon/src"
             }
           },
           "vaelor-l1": {
             "command": "node",
             "args": [
-              "~/NullAITech/vaelor-network/src/mcp/vaelor_mcp.js"
+              "/opt/vaelor-network/src/mcp/vaelor_mcp.js"
             ]
           }
         }

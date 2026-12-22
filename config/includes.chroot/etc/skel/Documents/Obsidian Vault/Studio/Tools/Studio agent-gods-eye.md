@@ -33,7 +33,7 @@ tags:
 ### Part A — Developer & ZothOS CLI Verification (Steps 01–05)
 
 #### Step 01: Developer Perspective — Package Architecture & Pytest Suite (`23/23 PASS`)
-Inspecting `~/NullAITech/agent-gods-eye/src/agent_gods_eye` (`shodan_client.py`, `radar.py`, `storage.py`, `server.py`, `cli.py`) and executing `pytest -v` (`23 passed in 1.08s`), covering 3D unit sphere Cartesian coordinate conversion (`lat_lon_to_cartesian`), threat scoring (`evaluate_threat`), SQLite WAL storage, CSRF Origin guards, and static traversal hardening.
+Inspecting `/opt/agent-gods-eye/src/agent_gods_eye` (`shodan_client.py`, `radar.py`, `storage.py`, `server.py`, `cli.py`) and executing `pytest -v` (`23 passed in 1.08s`), covering 3D unit sphere Cartesian coordinate conversion (`lat_lon_to_cartesian`), threat scoring (`evaluate_threat`), SQLite WAL storage, CSRF Origin guards, and static traversal hardening.
 ![[Studio/Assets/Screenshots/Gallery/agent-gods-eye/agent-gods-eye_01_dev_pytest_suite.jpg]]
 
 #### Step 02: ZothOS Native User — Global CLI Discovery, JSON Manifest & Daemon Health (`:8112`)

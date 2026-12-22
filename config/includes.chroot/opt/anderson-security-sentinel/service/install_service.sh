@@ -4,7 +4,7 @@
 SERVICE_DIR="$HOME/.config/systemd/user"
 mkdir -p "$SERVICE_DIR"
 
-cp ~/NullAITech/anderson-security-sentinel/service/anderson-sentinel.service "$SERVICE_DIR/"
+cp /opt/anderson-security-sentinel/service/anderson-sentinel.service "$SERVICE_DIR/"
 systemctl --user daemon-reload
 
 echo "[Anderson Sentinel] Systemd user service installed."

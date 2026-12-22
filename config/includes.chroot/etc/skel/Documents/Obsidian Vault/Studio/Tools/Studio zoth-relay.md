@@ -5,7 +5,7 @@ category: Swarm & Core
 local_port: 8765
 studio_route: http://127.0.0.1:3000/tools/zoth-relay
 cli_binary: /usr/local/bin/zoth-relay
-repo_path: ~/NullAITech/zoth-relay
+repo_path: /opt/zoth-relay
 status: VERIFIED_12_STEP_GALLERY
 updated: '2026-10-31'
 tags:
@@ -21,12 +21,12 @@ tags:
 ## Part 1: Developer Architecture & Verification Walkthrough
 
 ### Step 1: Repository Structure, Landlock Sandbox & Systemd Service Hardening
-Developers inspecting `~/NullAITech/zoth-relay` can review the `zoth_relay/` Python package (`server.py`, `mcp_server.py`, `landlock.py`, `sanitizer.py`, `openapi_actions.py`, `guide_stream.py`) and the hardened `systemd/zoth-relay.service` unit (`NoNewPrivileges=yes`, `ProtectSystem=strict`, `ProtectHome=tmpfs`, `PrivateDevices=yes`).
+Developers inspecting `/opt/zoth-relay` can review the `zoth_relay/` Python package (`server.py`, `mcp_server.py`, `landlock.py`, `sanitizer.py`, `openapi_actions.py`, `guide_stream.py`) and the hardened `systemd/zoth-relay.service` unit (`NoNewPrivileges=yes`, `ProtectSystem=strict`, `ProtectHome=tmpfs`, `PrivateDevices=yes`).
 
 ![Step 1: Developer Repository Architecture](~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/zoth-relay/zoth-relay_01_dev_repo_architecture.jpg)
 
 ### Step 2: Automated Pytest Verification Suite (`.venv/bin/pytest -v`)
-Running `.venv/bin/pytest -v` in `~/NullAITech/zoth-relay` validates distro detection (`zothos`, `parrot`, `debian`), per-agent bearer tokens, directory isolation, rate limits, MCP streamable-HTTP tools, and Landlock `dev` profile bounds.
+Running `.venv/bin/pytest -v` in `/opt/zoth-relay` validates distro detection (`zothos`, `parrot`, `debian`), per-agent bearer tokens, directory isolation, rate limits, MCP streamable-HTTP tools, and Landlock `dev` profile bounds.
 
 ![Step 2: Developer Pytest Verification Suite](~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/zoth-relay/zoth-relay_02_dev_pytest_suite.jpg)
 

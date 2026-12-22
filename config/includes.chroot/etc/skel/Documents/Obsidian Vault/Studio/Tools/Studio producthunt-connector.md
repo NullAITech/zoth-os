@@ -7,7 +7,7 @@ local_port: 8139
 studio_route: http://127.0.0.1:3000/tools/producthunt-connector
 standalone_url: http://127.0.0.1:8139
 cli_command: producthunt-connector
-repo_path: ~/NullAITech/producthunt-connector
+repo_path: /opt/producthunt-connector
 status: verified
 verification_level: 12-point-real-walkthrough
 screenshots_count: 12
@@ -34,7 +34,7 @@ tags:
 ## Part 1 — Developer & Maintainer Walkthrough (Source, Tests & API Contracts)
 
 ### Step 1.1: Repository Layout & Dual CLI Symlinks (`producthunt-connector` & `zoth-ph`)
-Developers cloning `~/NullAITech/producthunt-connector` inspect the pure-stdlib Python package (`src/producthunt_connector/client.py`, `cockpit.py`, `config.py`, `cli.py`) and verify both global CLI entrypoints (`producthunt-connector` and `zoth-ph`).
+Developers cloning `/opt/producthunt-connector` inspect the pure-stdlib Python package (`src/producthunt_connector/client.py`, `cockpit.py`, `config.py`, `cli.py`) and verify both global CLI entrypoints (`producthunt-connector` and `zoth-ph`).
 
 ![Step 1.1: Developer Repo Structure & CLI Symlinks](Artifacts/producthunt-connector/producthunt-connector_01_dev_repo_and_install.jpg)
 

@@ -1826,7 +1826,7 @@ health_score: 100
             bundle_file = vault_dir / "05-Telemetry" / "second_brain_bundle.json"
             if not bundle_file.exists():
                 try:
-                    script_path = Path("~/NullAITech/zoth-os/bin/zoth-second-brain").expanduser()
+                    script_path = Path("/usr/local/bin/zoth-second-brain")
                     if script_path.exists() and os.access(script_path, os.X_OK):
                         subprocess.run([str(script_path), "bundle"], capture_output=True, timeout=10)
                 except Exception:
@@ -2296,7 +2296,7 @@ health_score: 100
                 self._send_json({"ok": False, "error": err_msg or "Invalid topic"}, status=400)
                 return
 
-            cli_path = Path("~/NullAITech/zoth-os/bin/zoth-second-brain").expanduser()
+            cli_path = Path("/usr/local/bin/zoth-second-brain")
             if cli_path.exists():
                 try:
                     subprocess.run([str(cli_path), "wiki", clean_name], capture_output=True, text=True, timeout=25)
@@ -2345,7 +2345,7 @@ health_score: 100
                 self._send_json({"ok": False, "error": err_msg or "Invalid topic"}, status=400)
                 return
 
-            cli_path = Path("~/NullAITech/zoth-os/bin/zoth-second-brain").expanduser()
+            cli_path = Path("/usr/local/bin/zoth-second-brain")
             if cli_path.exists():
                 try:
                     subprocess.run([str(cli_path), "canvas", clean_name], capture_output=True, text=True, timeout=30)
@@ -2545,7 +2545,7 @@ health_score: 100
             telemetry_dir.mkdir(parents=True, exist_ok=True)
 
             cmd_output = ""
-            script_path = Path("~/NullAITech/zoth-os/bin/zoth-second-brain").expanduser()
+            script_path = Path("/usr/local/bin/zoth-second-brain")
             if script_path.exists() and os.access(script_path, os.X_OK):
                 try:
                     proc = subprocess.run(

@@ -33,7 +33,7 @@ tags:
 ### Part A — Developer & ZothOS CLI Verification (Steps 01–05)
 
 #### Step 01: Developer Perspective — Package Architecture & Pytest Suite (`23/23 PASS`)
-Inspecting `~/NullAITech/agent-flight-recorder/src/agent_flight_recorder` (`storage.py`, `recorder.py`, `ingestion.py`, `exporter.py`, `server.py`, `cli.py`) and executing `pytest -v` (`23 passed in 1.61s`), covering SQLite time-series lifecycles, subprocess capture, single-file HTML bundle generation, CSRF Origin guards, and static traversal hardening.
+Inspecting `/opt/agent-flight-recorder/src/agent_flight_recorder` (`storage.py`, `recorder.py`, `ingestion.py`, `exporter.py`, `server.py`, `cli.py`) and executing `pytest -v` (`23 passed in 1.61s`), covering SQLite time-series lifecycles, subprocess capture, single-file HTML bundle generation, CSRF Origin guards, and static traversal hardening.
 ![[Studio/Assets/Screenshots/Gallery/agent-flight-recorder/agent-flight-recorder_01_dev_pytest_suite.jpg]]
 
 #### Step 02: ZothOS Native User — Global CLI Discovery, JSON Manifest & Daemon Health (`:8104`)

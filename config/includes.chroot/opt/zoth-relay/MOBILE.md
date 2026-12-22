@@ -120,7 +120,7 @@ journalctl --user -u zoth-relay-mobile -f
 cd ~/.local/share/zoth-relay-mobile/app
 R="../venv/bin/python -m zoth_relay --config ~/.config/zoth-relay/mobile/config.yaml"
 $R agent list
-$R agent rotate pixel-mobile --token-file ~/.config/zoth-relay/pixel-mobile.token && ~/NullAITech/zoth-relay/scripts/mobile-pair-qr.sh
+$R agent rotate pixel-mobile --token-file ~/.config/zoth-relay/pixel-mobile.token && /opt/zoth-relay/scripts/mobile-pair-qr.sh
 $R agent revoke pixel-mobile                           # lost phone: immediate
 ```
 Add a target: append to `ask_targets` in config.yaml (any OpenAI-compatible `/chat/completions`

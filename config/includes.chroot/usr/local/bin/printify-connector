@@ -10,7 +10,7 @@ from __future__ import annotations
 # zothos-repo-shim: run the canonical repo copy so repo-relative paths resolve
 import os as _os, sys as _sys
 _here = _os.path.realpath(__file__)
-_repo = _os.environ.get("ZOTH_REPO_DIR") or '/home/zoth/NullAITech' + "/" + 'printify-connector'
+_repo = _os.environ.get("ZOTH_REPO_DIR") or next((c for c in (_os.path.join((_os.environ.get("ZOTH_DEV_ROOT") or "/mnt/zoth-dev").strip() or "/mnt/zoth-dev", "printify-connector"), "/opt/printify-connector", "/opt/zoth/printify-connector") if _os.path.isdir(c)), "/opt/printify-connector")
 _real = _os.path.join(_repo, "bin", 'printify-connector')
 if _os.path.exists(_real) and _os.path.realpath(_real) != _here:
     _os.execv(_sys.executable, [_sys.executable, _real] + _sys.argv[1:])

@@ -14,7 +14,7 @@ Image CLI `bolt-diy` at `/usr/local/bin/bolt-diy` (executable, 5,350 bytes).
 
 **Shebang / kind:** `/usr/bin/env bash`
 
-TUI for Zoth WebGen. Prefers ~/NullAITech/bolt.diy. Menu: dev :5173, ollama :11434, electron:dev, edit .env.local, git pull.
+TUI for Zoth WebGen. Prefers /opt/bolt.diy. Menu: dev :5173, ollama :11434, electron:dev, edit .env.local, git pull.
 
 Live host also has `/usr/local/bin/bolt-diy` after the repo↔OS sync.
 

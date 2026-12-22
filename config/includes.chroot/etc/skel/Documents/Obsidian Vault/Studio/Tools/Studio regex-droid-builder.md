@@ -6,7 +6,7 @@ category: Automation
 local_port: 8101
 studio_url: http://127.0.0.1:3000/tools/regex-droid-builder
 standalone_url: http://127.0.0.1:8101
-repo_path: ~/NullAITech/regex-droid-builder
+repo_path: /opt/regex-droid-builder
 cli_binary: /usr/local/bin/regex-droid-builder
 status: VERIFIED_100_PERCENT_OPEN_ACCESS
 step_screenshots: 12
@@ -34,7 +34,7 @@ tags:
 ## 🛠️ Part 1: Developer Perspective (Architecture, 90-Test Suite & REST API Contracts)
 
 ### Step 1: Repository Architecture & System Diagnostics (`regex-droid-builder doctor`)
-Developers inspecting `~/NullAITech/regex-droid-builder` can verify the modular zero-dependency Python package (`src/regex_droid_builder/` containing `ast_engine.py`, `automaton_engine.py`, `redos_detector.py`, `formal_verifier.py`, `dialect_transpiler.py`, `codegen.py`, `mcp_server.py`, and `ui_server.py`), the 12 test modules in `tests/`, and run `regex-droid-builder doctor`.
+Developers inspecting `/opt/regex-droid-builder` can verify the modular zero-dependency Python package (`src/regex_droid_builder/` containing `ast_engine.py`, `automaton_engine.py`, `redos_detector.py`, `formal_verifier.py`, `dialect_transpiler.py`, `codegen.py`, `mcp_server.py`, and `ui_server.py`), the 12 test modules in `tests/`, and run `regex-droid-builder doctor`.
 
 ![Step 01 — Developer Repo & System Diagnostics](Artifacts/regex-droid-builder/regex-droid-builder_01_dev_repo_architecture.jpg)
 

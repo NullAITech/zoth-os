@@ -8,7 +8,7 @@ local_port: 8144
 local_url: http://127.0.0.1:8144
 studio_url: http://127.0.0.1:3000/tools/zela-glasses-guide
 github_url: https://github.com/1nc0gn30/zela-glasses-guide
-repo_path: ~/NullAITech/zela-glasses-guide
+repo_path: /opt/zela-glasses-guide
 status: verified
 access: 100% Free & Open Access
 stripe_coffee: https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X
@@ -34,7 +34,7 @@ tags:
 
 ## Architecture & Operational Overview
 
-1. **Developer Architecture (`~/NullAITech/zela-glasses-guide`)**:
+1. **Developer Architecture (`/opt/zela-glasses-guide`)**:
    - `server.py`: Wearable mission preset engine (`SCENES` across Repair, Hardware, Daily, Security, DevOps, and Mobility), `SAMPLE_CONFIG_YAML` exporter for `~/.config/zoth-relay/mobile/config.yaml`, and `/health`, `/api/status`, `/api/presets`, `/api/config` endpoints on port `8144`.
    - `public/index.html` & `public/possibilities.html`: Interactive Ray-Ban Meta Optical HUD Viewfinder simulator, `MarkerParser` clause splitter (`zoth_relay/markers.py`), Moondream `sanitize_caption()` regex/token-ratio filter (`zoth_relay/guide.py`), and 12-Minute Soak Benchmark table (`zgbench/after.json`).
    - `tests/test_zela_glasses_guide.py`: Automated `pytest` suite verifying all 6 wearable presets, YAML configuration invariants, and HTTP JSON endpoints.
@@ -50,12 +50,12 @@ tags:
 ## Part I — Developer Perspective (Architecture, Automated Pytest Suite & API Contracts)
 
 ### Step 1: Repository Structure & Wearable Mission Presets (`server.py`)
-Inspecting `~/NullAITech/zela-glasses-guide` directory layout, `public/` HUD simulator assets, and the `SCENES` wearable coaching preset catalog in `server.py`:
+Inspecting `/opt/zela-glasses-guide` directory layout, `public/` HUD simulator assets, and the `SCENES` wearable coaching preset catalog in `server.py`:
 
 ![Step 01 - Developer Architecture & Wearable Mission Relay](Artifacts/zela-glasses-guide/zela-glasses-guide_01_dev_repo_architecture.jpg)
 
 ### Step 2: Running the Automated `pytest -v` Verification Suite
-Executing `pytest -v` in `~/NullAITech/zela-glasses-guide` to verify wearable scene presets, YAML relay configuration, and `/health`, `/api/status`, `/api/presets`, `/api/config` endpoints (`2 passed in 0.54s`):
+Executing `pytest -v` in `/opt/zela-glasses-guide` to verify wearable scene presets, YAML relay configuration, and `/health`, `/api/status`, `/api/presets`, `/api/config` endpoints (`2 passed in 0.54s`):
 
 ![Step 02 - Developer Automated Test Suite](Artifacts/zela-glasses-guide/zela-glasses-guide_02_dev_pytest_suite.jpg)
 

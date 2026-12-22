@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ZOTHOS-LITE v1.2 — Tails-Style Amnesic Monotone Linux OS (Debian 13 Live · RAM-Only)</title>
+  <title>ZOTHOS-LITE v1.3 — Dual-Boot Sandbox &amp; ZothNet Privacy Edition (Debian 13 Live · RAM-Only)</title>
 
   <!-- OpenGraph & Twitter Meta Tags -->
-  <meta name="description" content="ZothOS-Lite v1.2: Ultra-lightweight Tails-style amnesic RAM-only Linux OS (Debian 13 Live · toram noswap). Pre-configured for 56 curated AI models across 8 cloud & LAN providers, first-boot onboarding, ZothNet encrypted P2P mesh, and external USB/cloud persistence.">
+  <meta name="description" content="ZothOS-Lite v1.3: Dual-Boot Sandbox &amp; ZothNet Privacy Edition (Debian 13 Live · toram noswap). Volatile RAM Ed25519/X25519 ephemeral identity, 3/5-hop Sphinx routing with cover traffic, 58 curated AI models across 9 providers, and zero-write sandbox isolation.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="ZOTHOS-LITE v1.2 — Tails-Style Amnesic Monotone Linux OS">
-  <meta property="og:description" content="Boots entirely into volatile RAM (toram noswap) with zero disk forensics. Run AI agents across 56 curated models & 8 providers (cloud or LAN), chat over ZothNet P2P, and sync builds to external drives or cloud.">
+  <meta property="og:title" content="ZOTHOS-LITE v1.3 — Dual-Boot Sandbox &amp; ZothNet Privacy Edition">
+  <meta property="og:description" content="ZothOS-Lite v1.3 workstation and Debian 13 live profile. The booted image targets toram noswap. This checkout is the source, with 58 models, 9 providers, and a process-local .zoth identity.">
   <meta property="og:url" content="https://zothos-lite.nullai.tech">
   <meta property="og:image" content="https://zothos-lite.nullai.tech/og-banner.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@1nc0gn30">
   <meta name="twitter:creator" content="@1nc0gn30">
-  <meta name="twitter:title" content="ZOTHOS-LITE v1.2 — Tails-Style Amnesic Monotone Linux OS">
-  <meta name="twitter:description" content="Debian 13 Live RAM-only OS (toram noswap): 56 curated AI models across 8 providers, volatile RAM key enclave, ZothNet P2P mesh, and external USB/cloud persistence.">
+  <meta name="twitter:title" content="ZOTHOS-LITE v1.3 — Dual-Boot Sandbox &amp; ZothNet Privacy Edition">
+  <meta name="twitter:description" content="Debian 13 Live RAM-only OS (toram noswap): volatile RAM .zoth identity + 3/5-hop Sphinx routing, dual-boot sandbox telemetry, 58 curated AI models across 9 providers, and external USB/cloud persistence.">
   <meta name="twitter:image" content="https://zothos-lite.nullai.tech/og-banner.jpg">
   <meta name="theme-color" content="#F7F7F4">
 
@@ -26,6 +26,62 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+  <style>
+    .zoth-return-bar {
+      background: #000000;
+      color: #F7F7F4;
+      border-bottom: 2px solid #000000;
+      padding: 8px 16px;
+      font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
+      font-size: 12px;
+      position: relative;
+      z-index: 50;
+    }
+    .zoth-return-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .zoth-return-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #F7F7F4;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .zoth-return-ctx {
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #F7F7F4;
+      border: 1px solid #F7F7F4;
+      color: #000000;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .zoth-return-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .zoth-return-link {
+      min-height: 36px;
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+    }
+    .zoth-return-link--primary { background: #F7F7F4; color: #000000; }
+    .zoth-return-link--ghost { background: #000000; color: #F7F7F4; border: 1px solid #F7F7F4; }
+  </style>
 
   <!-- AEO & SEO Schema.org Graph (1nc0gn30 & NullAI Platform Only) -->
   <script type="application/ld+json">
@@ -33,13 +89,13 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "SoftwareApplication",
-        "name": "ZOTHOS-LITE v1.2 (Amnesic Monotone Linux OS)",
+        "@type": ["WebApplication", "SoftwareApplication"],
+        "name": "ZOTHOS-LITE v1.3 (Dual-Boot Sandbox & ZothNet Privacy Edition)",
         "url": "https://zothos-lite.nullai.tech",
         "applicationCategory": "OperatingSystem",
         "operatingSystem": "Linux (Debian 13 Trixie Live RAM-Only / x86_64)",
-        "softwareVersion": "1.2.0",
-        "description": "Ultra-lightweight Tails-style RAM-only amnesic Linux operating system (toram noswap) designed in Paper Ivory (#F7F7F4) and Black Ink (#000000). Ships with 56 curated AI models across 8 cloud & LAN providers, interactive first-boot onboarding, ZothNet P2P mesh, and external USB/cloud persistence.",
+        "softwareVersion": "1.3.0",
+        "description": "Ultra-lightweight Tails-style RAM-only amnesic Linux operating system (toram noswap) designed in Paper Ivory (#F7F7F4) and Black Ink (#000000). Ships with ZothNet volatile RAM Ed25519/X25519 .zoth ephemeral identity rotation, 3/5-hop Sphinx routing with cover traffic, dual-boot /mnt/zoth-dev sandbox readiness telemetry, 58 curated AI models across 9 cloud, CLI, and LAN providers, interactive first-boot onboarding, and external USB/cloud persistence.",
         "offers": {
           "@type": "Offer",
           "price": "0.00",
@@ -59,15 +115,15 @@
             "name": "What happens when I shut off or reboot a machine running ZothOS-Lite?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "ZothOS-Lite boots entirely into volatile system RAM using Debian Live toram noswap flags. Internal host drives are never mounted automatically, and swap is disabled. When you shut off, reboot, or lose power, volatile RAM physically discharges—wiping session files, history, and RAM-stored API keys with zero forensic trace left on host disks."
+              "text": "The ZothOS-Lite v1.3 profile targets a Debian 13 live image that boots with toram and noswap. This repository is the source. A finished zothos-lite-1.3.0-monotone-amd64.iso is produced by live-build, and this checkout does not currently contain that file."
             }
           },
           {
             "@type": "Question",
-            "name": "How many AI models and providers does ZothOS-Lite v1.2 support?",
+            "name": "How many AI models and providers does ZothOS-Lite v1.3 support?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "ZothOS-Lite v1.2 comes pre-configured with 56 curated frontier and open-weight models across 8 providers: Ollama Local, Hermes / Nous Research (featuring DeepSeek Flash via Hermes Agent as the recommended lightweight cloud path), DeepSeek, OpenRouter, OpenAI, Anthropic Claude, Google Gemini, and Groq LPU, managed via the built-in zoth-lite-models CLI and browser console."
+              "text": "ZothOS-Lite v1.3 comes pre-configured with 58 curated frontier and open-weight models across 9 providers: Ollama Local, Hermes / Nous Research (featuring DeepSeek Flash via Hermes Agent as the recommended lightweight cloud path), AGY CLI (gemini-4-neon-high and claude-sonnet-5-5-medium), DeepSeek, OpenRouter, OpenAI, Anthropic Claude, Google Gemini, and Groq LPU, managed via the built-in zoth-lite-models CLI and browser console."
             }
           },
           {
@@ -85,6 +141,23 @@
   </script>
 </head>
 <body>
+  <!-- Unified Zoth by NullAI Product Return Bar -->
+  <nav class="zoth-return-bar" aria-label="Zoth by NullAI Product Navigation">
+    <div class="zoth-return-inner">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <a class="zoth-return-brand" href="https://zoth.tech" target="_blank" rel="noopener noreferrer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" role="img" aria-label="Zoth" viewBox="0 0 100 100"><title>Zoth</title><path fill="#F7F7F4" d="M20 6H69L46 27H2ZM77 6H98V25L23 94H2V75ZM54 73H98L80 94H31Z"/></svg>
+          <span>Zoth</span>
+        </a>
+        <span class="zoth-return-ctx">Portable · ZothOS-Lite</span>
+        <a href="https://nullai.tech" target="_blank" rel="noopener noreferrer" style="color:#9CA3AF;text-decoration:none;font-size:11px;">by NullAI · nullai.sns</a>
+      </div>
+      <div class="zoth-return-actions">
+        <a class="zoth-return-link zoth-return-link--primary" href="https://zoth.tech/app" target="_blank" rel="noopener noreferrer">Open Zoth</a>
+        <a class="zoth-return-link zoth-return-link--ghost" href="https://zoth.tech/get" target="_blank" rel="noopener noreferrer">Get Zoth</a>
+      </div>
+    </div>
+  </nav>
 
   <!-- Paper Ivory Graph Grid Backdrop -->
   <div class="bg-grid" aria-hidden="true"></div>
@@ -93,9 +166,9 @@
   <aside class="amnesic-top-hud" aria-label="Amnesic OS Status Bar">
     <div class="wrapper hud-inner">
       <div class="hud-left">
-        <span class="hud-badge">● TORAM NOSWAP: ARMED</span>
-        <span>Volatile RAM: <strong id="shellRamDisplay">2.42 GB / 32.0 GB (toram)</strong></span>
-        <span>⚡ <strong id="hudModelCountLabel">56 Models · 8 Providers (Cloud + LAN)</strong></span>
+        <span class="hud-badge">● TORAM CHECK PENDING</span>
+        <span>Host RAM: <strong id="shellRamDisplay">pending</strong></span>
+        <span>⚡ <strong id="hudModelCountLabel">58 Models · 9 Providers (Cloud + CLI + LAN)</strong></span>
       </div>
       <div class="hud-right">
         <span>⏱ <span id="shellClockDisplay">00:00:00 UTC</span> · <strong id="shellBeatsDisplay">@000.beats</strong></span>
@@ -111,15 +184,15 @@
     <div class="wrapper nav-inner">
       <div class="brand">
         <span>🛡️ ZOTHOS-LITE</span>
-        <span class="brand-badge">v1.2 · MONOTONE OS</span>
+        <span class="brand-badge">v1.3 · PRIVACY OS</span>
       </div>
 
       <ul class="nav-links">
         <li><a href="#about">The OS</a></li>
-        <li><a href="#guide">Onboarding Guide</a></li>
-        <li><a href="#tools">Live OS Tools</a></li>
-        <li><a href="#architecture">Architecture</a></li>
-        <li><a href="#download">Get ISO</a></li>
+        <li><a href="#privacy-enclave">Privacy Enclave</a></li>
+        <li><a href="#guide">Onboarding</a></li>
+        <li><a href="#tools">Live Tools</a></li>
+        <li><a href="#download">Build ISO</a></li>
       </ul>
 
       <div class="nav-actions">
@@ -127,7 +200,7 @@
           📖 First-Boot Tour
         </button>
         <a href="#download" class="btn-nav-action btn-nav-iso">
-          ⬇ Download ISO
+          ⬇ Build ISO
         </a>
       </div>
     </div>
@@ -146,19 +219,18 @@
       </h1>
 
       <p class="hero-desc">
-        <strong>ZothOS-Lite v1.2</strong> boots entirely into volatile RAM (<code>toram noswap</code>) from a USB stick or VM with zero internal disk writes.
-        Run autonomous AI agents across <strong>56 curated models &amp; 8 providers</strong> (cloud APIs or local LAN servers), collaborate peer-to-peer on <strong>ZothNet</strong>, and save finished builds to external drives or cloud storage whenever you choose. Shut off the machine and RAM wipes clean.
+        <strong>ZothOS-Lite v1.3</strong> is the Debian 13 live profile in this repository. A booted image is meant to use <code>toram noswap</code>. This checkout has no finished <code>zothos-lite-1.3.0-monotone-amd64.iso</code>. The workstation on this page reports host RAM and kernel flags, keeps <strong>58 curated models and 9 providers</strong>, and rotates an Ed25519/X25519 <code>.zoth</code> identity in the daemon process.
       </p>
 
       <div class="hero-buttons">
         <a href="#download" class="btn-monotone-primary">
-          <span>⬇</span> Get ZothOS-Lite v1.2 ISO
+          <span>⬇</span> Build the v1.3 ISO from source
         </a>
         <a href="#guide" class="btn-monotone-secondary">
           <span>📖</span> How the OS Works (5-Step Guide)
         </a>
         <a href="#tools" class="btn-monotone-secondary">
-          <span>⚡</span> Try 56-Model Console &amp; Quick Tools
+          <span>⚡</span> Try 58-Model Console &amp; Quick Tools
         </a>
       </div>
 
@@ -170,15 +242,15 @@
         </div>
         <div class="spec-item">
           <div class="spec-label">Shutdown Hygiene</div>
-          <div class="spec-val">toram noswap (0 Disk Trace)</div>
+          <div class="spec-val">toram noswap on a booted image</div>
         </div>
         <div class="spec-item">
           <div class="spec-label">AI Compatibility</div>
-          <div class="spec-val">56 Curated Models · 8 Providers</div>
+          <div class="spec-val">58 Curated Models · 9 Providers</div>
         </div>
         <div class="spec-item">
           <div class="spec-label">OS CLI Utilities</div>
-          <div class="spec-val">welcome · models · storage · pkg</div>
+          <div class="spec-val">net · welcome · models · storage · pkg</div>
         </div>
         <div class="spec-item">
           <div class="spec-label">Hardware Support</div>
@@ -201,6 +273,7 @@
             <button type="button" class="azoth-mood-btn" data-mood="ALERT">GUARD</button>
             <button type="button" class="azoth-mood-btn" data-mood="AMNESIC">TORAM</button>
             <button type="button" class="azoth-mood-btn" data-mood="TRANSMITTING">ZOTHNET</button>
+            <button type="button" class="azoth-mood-btn" id="btn-copy-view" title="Copy shareable view link" style="border-style:dashed">⧉ LINK</button>
           </div>
         </div>
         <div>
@@ -209,13 +282,71 @@
             <span style="font-family:var(--font-mono); font-size:10.5px; font-weight:700; background:#000; color:#F7F7F4; padding:2px 7px;">● TAILS-STYLE MONOTONE</span>
           </div>
           <p style="font-size:13px; color:var(--ink-secondary); margin-bottom:10px;">
-            What you see on this website matches the actual ZothOS-Lite v1.2 Openbox/GTK3 desktop, Electron shell, and Unicode <code>U+2800</code> Braille TUI inside the Live ISO—crisp high-contrast e-ink typography, 2px borders, Bayer halftones, and zero heavy GPU bloat.
+            This page uses the paper palette and Openbox/GTK3 profile stored in this repository, plus the Unicode <code>U+2800</code> Braille TUI. Crisp high-contrast type, 2px borders, and Bayer halftones are the workstation look.
           </p>
           <div id="azothThoughtText" class="azoth-readout-box">
-            <strong>[ZOTH-LITE KERNEL]</strong> Volatile tmpfs initialized. 56 models across 8 providers indexed. First-boot guide ready via <code>zoth-lite-welcome</code>.
+            <strong>[ZOTH-LITE]</strong> Workstation ready. 58 models across 9 providers indexed. First-boot guide ready via <code>zoth-lite-welcome</code>.
           </div>
         </div>
       </div>
+
+      <!-- v1.3 Sovereign Privacy & Dual-Boot Sandbox Enclave Panel -->
+      <article class="privacy-enclave-card" id="privacy-enclave" aria-label="Sovereign Privacy and Dual-Boot Sandbox Enclave">
+        <div class="privacy-enclave-head">
+          <div>
+            <div class="privacy-badge-row">
+              <span class="privacy-badge is-inverted" id="privacyToramBadge">● TORAM CHECK PENDING</span>
+              <span class="privacy-badge" id="privacyThermalBadge">THERMAL GUARD: 80°C / 85°C SERVER-SIDE</span>
+              <span class="privacy-badge" id="privacyCircuitBadge">3-HOP SPHINX + CHAFF</span>
+            </div>
+            <h2 class="privacy-enclave-title">⣿⣿⣿⣿⣿⣿⣿⣿ Sovereign Privacy &amp; Sandbox Enclave (<code>zoth-lite-net</code>)</h2>
+          </div>
+          <div class="privacy-enclave-actions">
+            <button type="button" class="btn-pill-ctrl is-dark" id="btnCircuit3Hop" data-hops="3" title="Use 3-Hop Sphinx + Adaptive Chaff">3-Hop Sphinx + Chaff</button>
+            <button type="button" class="btn-pill-ctrl" id="btnCircuit5Hop" data-hops="5" title="Use 5-Hop Paranoid Constant-Rate Chaff">5-Hop Paranoid</button>
+            <button type="button" class="btn-monotone-primary" id="btnRotateIdentity" style="padding:7px 14px; font-size:11.5px;">
+              <span>⟳</span> ROTATE IDENTITY / RAM SCRUB
+            </button>
+          </div>
+        </div>
+
+        <div class="privacy-grid">
+          <div class="privacy-cell">
+            <span class="privacy-cell-label">Ephemeral .zoth Identity (RAM-Only)</span>
+            <span class="privacy-cell-val" id="privacyZothAddress">initializing.zoth</span>
+            <span class="privacy-cell-sub" id="privacyFingerprint">FP: — · Rotations: 0</span>
+          </div>
+
+          <div class="privacy-cell">
+            <span class="privacy-cell-label">Sphinx Onion &amp; Chaff Posture</span>
+            <span class="privacy-cell-val" id="privacyCircuitMode">3-Hop Sphinx + Chaff</span>
+            <span class="privacy-cell-sub" id="privacyCircuitMeta">Chaff: adaptive-poisson · 1024B Sphinx · Tor :9050</span>
+          </div>
+
+          <div class="privacy-cell">
+            <span class="privacy-cell-label">Zero-Disk &amp; RAM Headroom</span>
+            <span class="privacy-cell-val" id="privacyRamHeadroom">Checking volatile RAM…</span>
+            <span class="privacy-cell-sub" id="privacyDiskTraceMeta">Private keys on disk: 0 · Backing: volatile RAM</span>
+          </div>
+
+          <div class="privacy-cell">
+            <span class="privacy-cell-label">Dual-Boot Sandbox (/mnt/zoth-dev)</span>
+            <span class="privacy-cell-val" id="privacySandboxHeadroom">Checking /mnt/zoth-dev…</span>
+            <span class="privacy-cell-sub" id="privacyIsoReadinessMeta">ISO builds dir &amp; primary / isolation pending…</span>
+          </div>
+        </div>
+
+        <div class="privacy-circuit-bar" id="privacyCircuitBar">
+          <div>
+            <strong>CIRCUIT PATH:</strong>
+            <code id="privacyRelayChain">[RAM ENCLAVE] ══⣿══▶ [entry-guard] ══⣿══▶ [sphinx-mix-1] ══⣿══▶ [rendezvous-exit]</code>
+          </div>
+          <div id="privacyWipeFeedback" style="font-weight:700;">
+            RAM ENCLAVE ARMED · ZERO PERSISTENT KEY WRITES
+          </div>
+        </div>
+        <div class="privacy-bayer-rule" aria-hidden="true"></div>
+      </article>
     </div>
   </section>
 
@@ -225,13 +356,13 @@
       <div class="section-head">
         <span class="section-tag">FIRST-BOOT ONBOARDING · ZOTH-LITE-WELCOME</span>
         <h2 class="section-title">Learn ZothOS-Lite in 5 Practical Steps</h2>
-        <p class="section-sub">Every Live ISO boots into this interactive guide automatically so new users know exactly what happens on shutdown, how to connect 56+ cloud or LAN models, install extra tools, chat on ZothNet, and save work outside RAM.</p>
+        <p class="section-sub">The first-boot guide in this repository covers shutdown, the 58-model catalog, extra packages, ZothNet chat, and saving work outside the session. It is included in the live profile when that image is built.</p>
       </div>
 
       <div class="guide-container">
         <div class="guide-tabs-col">
           <button type="button" class="guide-tab-link is-active" data-tab="tabAmnesic">1. Shutdown &amp; RAM Wipe</button>
-          <button type="button" class="guide-tab-link" data-tab="tabAI">2. 56 AI Models &amp; API Keys</button>
+          <button type="button" class="guide-tab-link" data-tab="tabAI">2. 58 AI Models &amp; API Keys</button>
           <button type="button" class="guide-tab-link" data-tab="tabPersistence">3. External Drives &amp; Cloud</button>
           <button type="button" class="guide-tab-link" data-tab="tabZothNet">4. Talk on ZothNet P2P</button>
           <button type="button" class="guide-tab-link" data-tab="tabModular">5. Install Extra Tools</button>
@@ -260,21 +391,25 @@ $ zoth-lite-models --wipe-keys</pre>
             </div>
           </div>
 
-          <!-- Step 2: 56 AI Models & API Keys -->
+          <!-- Step 2: 58 AI Models & API Keys -->
           <div class="guide-pane-item" id="tabAI">
-            <h3>2. Connecting 56 Curated Models Across 8 Cloud &amp; LAN Providers</h3>
+            <h3>2. Connecting 58 Curated Models Across 9 Cloud &amp; LAN Providers</h3>
             <p>
-              ZothOS-Lite runs fast on any lightweight laptop or thin client because inference routes either to <strong>DeepSeek Flash via Hermes Agent (Nous Research)</strong> and 7 other cloud gateways, or to a <strong>local/LAN Ollama server</strong> on your subnet. Keys set via <code>zoth-lite-models</code> live strictly in volatile RAM (<code>/run/user/$UID/zoth-keys.env</code> or <code>/dev/shm</code>, mode <code>0600</code>)—never touching internal disks.
+              ZothOS-Lite runs fast on any lightweight laptop or thin client because inference routes to <strong>DeepSeek Flash via Hermes Agent (Nous Research)</strong>, to the <strong>AGY CLI</strong> (<code>agy</code>, <code>gemini-4-neon-high</code> and <code>claude-sonnet-5-5-medium</code>), to the other cloud gateways, or to a <strong>local/LAN Ollama server</strong> on your subnet. Bearer keys set via <code>zoth-lite-models</code> live strictly in volatile RAM (<code>/run/user/$UID/zoth-keys.env</code> or <code>/dev/shm</code>, mode <code>0600</code>). AGY signs in with <code>agy login</code>.
             </p>
             <div class="code-terminal-box">
-              <pre># List all 56 curated models across 8 providers (Ollama Local, Hermes / Nous,
-# DeepSeek, OpenRouter, OpenAI, Anthropic, Google Gemini, and Groq):
+              <pre># List all 58 curated models across 9 providers (Ollama Local, Hermes / Nous,
+# AGY CLI, DeepSeek, OpenRouter, OpenAI, Anthropic, Google Gemini, and Groq):
 $ zoth-lite-models --providers
 $ zoth-lite-models --list
 
 # Store an API key in volatile RAM (wiped on shutdown):
 $ zoth-lite-models --set-key hermes
 $ zoth-lite-models --set-key openrouter
+
+# AGY uses the local binary. Sign in once, then run a curated model:
+$ agy login
+$ zoth-lite-models --run agy:gemini-4-neon-high "Review this workspace"
 
 # Point to an Ollama server on your local network (zero cloud needed):
 $ zoth-lite-models --set-endpoint ollama http://192.168.1.50:11434/v1/chat/completions
@@ -380,13 +515,13 @@ $ chmod +x ./Cursor.AppImage &amp;&amp; ./Cursor.AppImage --appimage-extract-and
       <div class="section-head" id="agent-swarm">
         <span class="section-tag">LIVE OS UTILITIES · ZERO BLOAT</span>
         <h2 class="section-title">Interactive Workstation &amp; Quick Dev Tools</h2>
-        <p class="section-sub">Matched 1:1 to ZothOS-Lite v1.2: test all 56 curated models across 8 providers, simulate ZothNet P2P envelopes, package builds for external drives, and inspect media locally in your browser.</p>
+        <p class="section-sub">Matched 1:1 to ZothOS-Lite v1.3: test all 58 curated models across 9 providers, rotate ephemeral ZothNet RAM identities, package builds for external drives, and inspect media locally in your browser.</p>
       </div>
 
       <!-- Tools Tab Bar -->
       <div class="tools-tab-bar" role="tablist" aria-label="ZothOS-Lite Utilities">
         <button type="button" class="tool-tab is-active" data-tool="toolAgentConsole">
-          <span>⚡</span> 56-Model AI Runner (8 Providers)
+          <span>⚡</span> 58-Model AI Runner (9 Providers)
         </button>
         <button type="button" class="tool-tab" data-tool="toolZothNet">
           <span>🌐</span> ZothNet P2P Chat &amp; Peers
@@ -405,11 +540,11 @@ $ chmod +x ./Cursor.AppImage &amp;&amp; ./Cursor.AppImage --appimage-extract-and
         </button>
       </div>
 
-      <!-- TOOL 1: 56-Model AI Agent Runner -->
+      <!-- TOOL 1: 58-Model AI Agent Runner -->
       <div class="tool-pane is-active" id="toolAgentConsole">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:10px;">
           <div>
-            <h3 style="font-family:var(--font-mono); font-size:17px; font-weight:800;">Multi-Provider AI Agent Console (<span id="modelDropdownCountBadge">56 Models in Dropdown</span>)</h3>
+            <h3 style="font-family:var(--font-mono); font-size:17px; font-weight:800;">Multi-Provider AI Agent Console (<span id="modelDropdownCountBadge">58 Models in Dropdown</span>)</h3>
             <p style="font-size:12.5px; color:var(--ink-secondary);">Every model below is directly selectable across <strong>Ollama Local</strong>, <strong>Hermes / Nous</strong> (featuring <code>deepseek-flash</code> via Hermes Agent), <strong>DeepSeek</strong>, <strong>OpenRouter</strong>, <strong>OpenAI</strong>, <strong>Anthropic</strong>, <strong>Google Gemini</strong>, and <strong>Groq</strong>.</p>
           </div>
           <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
@@ -435,14 +570,14 @@ $ chmod +x ./Cursor.AppImage &amp;&amp; ./Cursor.AppImage --appimage-extract-and
           <button type="button" class="btn-pill-ctrl" id="btnPickLocalOllama">🏠 Local Zero-Cloud: Ollama qwen2.5-coder:7b</button>
         </div>
 
-        <!-- Provider Filter Chips (Defaults to ALL 8 Providers = 56 Models) -->
+        <!-- Provider Filter Chips (Defaults to ALL 9 Providers = 58 Models) -->
         <div class="provider-chips-row" id="providerChips"></div>
 
         <!-- Model, Search, Endpoint, Role, Key Grid -->
         <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap:10px; margin-bottom:12px;">
           <div>
             <div style="display:flex; justify-content:space-between; margin-bottom:3px;">
-              <label for="modelSelect" style="font-size:11px; font-weight:700; font-family:var(--font-mono);">SELECT AI MODEL (<span id="visibleModelCount">56</span>)</label>
+              <label for="modelSelect" style="font-size:11px; font-weight:700; font-family:var(--font-mono);">SELECT AI MODEL (<span id="visibleModelCount">58</span>)</label>
               <span id="activeProviderLabel" style="font-size:10px; color:var(--ink-muted); font-family:var(--font-mono);">hermes</span>
             </div>
             <select id="modelSelect" class="monotone-input" style="width:100%;"></select>
@@ -450,7 +585,7 @@ $ chmod +x ./Cursor.AppImage &amp;&amp; ./Cursor.AppImage --appimage-extract-and
 
           <div>
             <label for="modelSearchInput" style="font-size:11px; font-weight:700; font-family:var(--font-mono); display:block; margin-bottom:3px;">FILTER DROPDOWN</label>
-            <input type="text" id="modelSearchInput" class="monotone-input" placeholder="Filter 56 models (e.g. deepseek-flash, hermes, qwen, claude, o3)..." style="width:100%;">
+            <input type="text" id="modelSearchInput" class="monotone-input" placeholder="Filter 58 models (e.g. deepseek-flash, hermes, qwen, claude, o3)..." style="width:100%;">
           </div>
 
           <div>
@@ -487,8 +622,8 @@ $ chmod +x ./Cursor.AppImage &amp;&amp; ./Cursor.AppImage --appimage-extract-and
           </button>
         </div>
 
-        <div id="agentConsoleOutput" class="monotone-console">[ZOTH-LITE v1.2 // 56-MODEL ROUTER READY]
-• All 56 curated models across 8 providers are loaded in the SELECT AI MODEL dropdown above.
+        <div id="agentConsoleOutput" class="monotone-console">[ZOTH-LITE v1.3 // 58-MODEL ROUTER READY]
+• All 58 curated models across 9 providers are loaded in the SELECT AI MODEL dropdown above.
 • Supply a provider API key (or point Ollama/LAN Endpoint URL to your local server) for live responses, or click "Run Agent" with no key to test offline execution.
 • Session keys stay in volatile tab memory (sessionStorage) and clear automatically when you close the tab.</div>
       </div>
@@ -765,7 +900,7 @@ Click "Seal &amp; Encrypt P2P Packet" to generate a genuine WebCrypto AES-256-GC
             </div>
             <p style="font-size:12px; color:var(--ink-secondary); margin-bottom:8px;">Generate deterministic SHA-256 digests &amp; Unicode <code>U+2800</code> Braille RandomArt seals offline.</p>
             <div class="input-block-row">
-              <input type="text" id="coldSignInput" aria-label="Payload to sign" class="monotone-input" value="Verify release zothos-lite-1.2.0-monotone-amd64.iso (@1nc0gn30)">
+              <input type="text" id="coldSignInput" aria-label="Payload to sign" class="monotone-input" value="Verify release zothos-lite-1.3.0-monotone-amd64.iso (@1nc0gn30)">
               <button type="button" id="btnColdSign" class="btn-monotone-primary" style="white-space:nowrap; padding:8px 14px;">🔐 Sign</button>
             </div>
             <pre id="coldSignSeal" class="monotone-console" style="min-height:165px;">Press "Sign" to compute SHA-256 digest and Unicode U+2800 Braille RandomArt seal.</pre>
@@ -796,9 +931,9 @@ Click "Seal &amp; Encrypt P2P Packet" to generate a genuine WebCrypto AES-256-GC
 
         <div class="pillar-card">
           <div class="pillar-icon">⚡</div>
-          <h3 class="pillar-title">56 AI Models · 8 Providers</h3>
+          <h3 class="pillar-title">58 AI Models · 9 Providers</h3>
           <p class="pillar-text">
-            Pre-wired via <code>zoth-lite-models</code> for Ollama Local, Hermes / Nous (<code>deepseek-flash</code> via Hermes Agent), DeepSeek, OpenRouter, OpenAI, Anthropic, Gemini, and Groq—so even 4 GB laptops orchestrate frontier agents.
+            Pre-wired via <code>zoth-lite-models</code> for Ollama Local, Hermes / Nous (<code>deepseek-flash</code> via Hermes Agent), AGY CLI, DeepSeek, OpenRouter, OpenAI, Anthropic, Gemini, and Groq—so even 4 GB laptops orchestrate frontier agents.
           </p>
         </div>
 
@@ -842,14 +977,14 @@ Click "Seal &amp; Encrypt P2P Packet" to generate a genuine WebCrypto AES-256-GC
     <div class="wrapper">
       <div class="download-card-monotone">
         <span class="section-tag">BOOTABLE LIVE ISO &amp; SOURCE BUILDER</span>
-        <h2 style="font-family:var(--font-mono); font-size:24px; font-weight:800; margin-bottom:10px;">Get ZothOS-Lite v1.2 (Amnesic Monotone ISO)</h2>
+        <h2 style="font-family:var(--font-mono); font-size:24px; font-weight:800; margin-bottom:10px;">Get ZothOS-Lite v1.3 (Dual-Boot Sandbox &amp; Privacy ISO)</h2>
         <p style="font-size:13.5px; color:var(--ink-secondary); max-width:660px; margin:0 auto 18px;">
           Flash to any USB stick with BalenaEtcher or <code>dd</code>, boot in QEMU/KVM or VirtualBox with zero virtual hard disks attached, or build reproducibly from source using <code>build-zothos-lite-iso.sh</code>.
         </p>
 
         <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-bottom:18px;">
-          <a href="https://github.com/1nc0gn30/zothos-lite/releases" target="_blank" rel="noopener" class="btn-monotone-primary" style="font-size:13px; padding:12px 24px;">
-            <span>⬇</span> Download zothos-lite-1.2.0-monotone-amd64.iso
+          <a href="https://github.com/1nc0gn30/zothos-lite" target="_blank" rel="noopener" class="btn-monotone-primary" style="font-size:13px; padding:12px 24px;">
+            <span>⬇</span> Build zothos-lite-1.3.0-monotone-amd64.iso from source
           </a>
           <a href="https://github.com/1nc0gn30/zothos-lite" target="_blank" rel="noopener" class="btn-monotone-secondary">
             <span>📦</span> Source &amp; ISO Builder on GitHub
@@ -859,11 +994,12 @@ Click "Seal &amp; Encrypt P2P Packet" to generate a genuine WebCrypto AES-256-GC
         <div class="code-terminal-box" style="text-align:left; max-width:720px; margin:0 auto;">
           <pre># Build &amp; verify the Live ISO or QEMU RAM image directly from source:
 $ git clone https://github.com/1nc0gn30/zothos-lite.git &amp;&amp; cd zothos-lite
-$ ./build/build-zothos-lite-iso.sh --stage-chroot   # Debian 13 Live-Build chroot + Monotone desktop
-$ ./vm/build-vm-image.sh &amp;&amp; ./vm/launch-vm.sh        # Instant QEMU/KVM RAM-only bootable ISO (:8145)
+$ ./build/build-zothos-lite-iso.sh --stage-chroot   # writes the live-build config, then stops
+$ sudo lb build                                    # run inside build/live-work; this tree has no finished 1.3 ISO
+$ ./vm/build-vm-image.sh &amp;&amp; ./vm/launch-vm.sh        # QEMU launcher expects the ISO under vm/ (:8145)
 
 # Flash ISO to external boot USB (replace /dev/sdX with target USB stick):
-$ sudo dd if=zothos-lite-1.2.0-monotone-amd64.iso of=/dev/sdX bs=4M status=progress oflag=sync</pre>
+$ sudo dd if=zothos-lite-1.3.0-monotone-amd64.iso of=/dev/sdX bs=4M status=progress oflag=sync</pre>
         </div>
       </div>
     </div>
@@ -908,7 +1044,7 @@ $ sudo dd if=zothos-lite-1.2.0-monotone-amd64.iso of=/dev/sdX bs=4M status=progr
     <div class="wrapper footer-inner">
       <div>
         <div style="font-weight:800; font-size:15px; margin-bottom:4px;">
-          🛡️ ZOTHOS-LITE v1.2 · AMNESIC MONOTONE OS
+          🛡️ ZOTHOS-LITE v1.3 · DUAL-BOOT SANDBOX &amp; ZOTHNET PRIVACY OS
         </div>
         <p style="color:var(--ink-muted); font-size:12px;">
           Engineered by <a href="https://github.com/1nc0gn30" target="_blank" rel="noopener" style="text-decoration:none; font-weight:700;">1nc0gn30 (@1nc0gn30)</a> • <a href="https://nullai.tech" target="_blank" rel="noopener" style="text-decoration:none; font-weight:700;">NullAI Platform</a>
@@ -932,6 +1068,7 @@ $ sudo dd if=zothos-lite-1.2.0-monotone-amd64.iso of=/dev/sdX bs=4M status=progr
   </footer>
 
   <script src="sovereign_tutorial.js"></script>
+  <script src="lite_share.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

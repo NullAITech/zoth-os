@@ -169,13 +169,13 @@ def main():
         if len(sys.argv) < 3: usage()
         preset_name = sys.argv[2]
         plat = sys.argv[3] if len(sys.argv) > 3 else "auto"
-        preset_dir = os.path.expanduser(f"~/NullAITech/zoth-cursorz/training/presets/{preset_name}")
+        preset_dir = os.path.expanduser(f"/opt/zoth-cursorz/training/presets/{preset_name}")
         from training.preset_runner import PresetRunner
         runner = PresetRunner(preset_path=preset_dir, platform=plat)
         runner.run()
 
     elif cmd == "presets":
-        presets_dir = os.path.expanduser("~/NullAITech/zoth-cursorz/training/presets")
+        presets_dir = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "zoth-cursorz/training/presets"), "/opt/zoth-cursorz/training/presets", "/opt/zoth/zoth-cursorz/training/presets") if os.path.exists(p)), "/opt/zoth-cursorz/training/presets")
         if os.path.exists(presets_dir):
             ps = [d for d in os.listdir(presets_dir) if os.path.isdir(os.path.join(presets_dir, d))]
             print(f"Saved Presets ({len(ps)}):")
@@ -186,7 +186,7 @@ def main():
 
     elif cmd == "daemon":
         import subprocess
-        repo_root = Path(os.environ.get("ZOTH_CURSORZ_DIR", str(Path.home() / "NullAITech" / "zoth-cursorz")))
+        repo_root = Path(os.environ.get("ZOTH_CURSORZ_DIR", str(Path((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "zoth-cursorz")))
         if not repo_root.exists() and Path("/opt/zoth-cursorz").exists():
             repo_root = Path("/opt/zoth-cursorz")
         daemon_script = str(repo_root / "daemon" / "server.py")
@@ -194,7 +194,7 @@ def main():
 
     elif cmd == "overlay":
         import subprocess
-        repo_root = Path(os.environ.get("ZOTH_CURSORZ_DIR", str(Path.home() / "NullAITech" / "zoth-cursorz")))
+        repo_root = Path(os.environ.get("ZOTH_CURSORZ_DIR", str(Path((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "zoth-cursorz")))
         if not repo_root.exists() and Path("/opt/zoth-cursorz").exists():
             repo_root = Path("/opt/zoth-cursorz")
         overlay_main = str(repo_root / "overlay" / "main.js")
@@ -202,7 +202,7 @@ def main():
 
     elif cmd == "dashboard":
         import subprocess
-        repo_root = Path(os.environ.get("ZOTH_CURSORZ_DIR", str(Path.home() / "NullAITech" / "zoth-cursorz")))
+        repo_root = Path(os.environ.get("ZOTH_CURSORZ_DIR", str(Path((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "zoth-cursorz")))
         if not repo_root.exists() and Path("/opt/zoth-cursorz").exists():
             repo_root = Path("/opt/zoth-cursorz")
         dash_main = str(repo_root / "launch_dashboard.js")
@@ -214,7 +214,7 @@ def main():
             print("Usage: zoth-cursorz android [build|install|devices]")
             sys.exit(1)
         sub = sys.argv[2]
-        repo_root = Path(os.environ.get("ZOTH_CURSORZ_DIR", str(Path.home() / "NullAITech" / "zoth-cursorz")))
+        repo_root = Path(os.environ.get("ZOTH_CURSORZ_DIR", str(Path((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "zoth-cursorz")))
         if sub == "build":
             import subprocess
             subprocess.run(["bash", str(repo_root / "android" / "package_apk.sh")])

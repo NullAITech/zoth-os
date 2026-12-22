@@ -6,7 +6,7 @@ port: 8118
 subsystem: "Commerce & POD"
 status: "standby"
 health_url: "http://127.0.0.1:8118/health"
-repo: "~/NullAITech/digital-asset-forge"
+repo: "/opt/digital-asset-forge"
 ---
 
 # digital-asset-forge
@@ -17,7 +17,7 @@ repo: "~/NullAITech/digital-asset-forge"
 - **Ports:** 8118
 - **Health:** `http://127.0.0.1:8118/health`
 - **Stats:** `http://127.0.0.1:8118/api/stats`
-- **Repo:** `~/NullAITech/digital-asset-forge`
+- **Repo:** `/opt/digital-asset-forge`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

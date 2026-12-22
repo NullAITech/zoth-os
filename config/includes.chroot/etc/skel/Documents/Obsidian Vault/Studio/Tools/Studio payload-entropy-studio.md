@@ -6,7 +6,7 @@ local_port: 8195
 studio_route: http://127.0.0.1:3000/tools/payload-entropy-studio
 standalone_url: http://127.0.0.1:8195
 cli_binary: /usr/local/bin/payload-entropy-studio
-repo_path: ~/NullAITech/payload-entropy-studio
+repo_path: /opt/payload-entropy-studio
 test_status: PASS (12-Step Gallery Verified)
 zero_paywalls: true
 updated_at: '2026-10-31'

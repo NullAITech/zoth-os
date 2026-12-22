@@ -8,7 +8,7 @@ port: 9990
 subsystem: "Multi-Agent Virtual Cursor Engine"
 status: "active"
 health_url: "http://127.0.0.1:9990/health"
-repo: "~/NullAITech/zoth-cursorz"
+repo: "/opt/zoth-cursorz"
 ---
 
 # ⚡ zoth-cursorz-daemon (`:9990`)
@@ -19,8 +19,8 @@ Sovereign Multi-Agent Virtual Cursor Engine, 3D Dithered Braille Hologram Trails
 - **Ports:** `9990`
 - **Health:** `http://127.0.0.1:9990/health`
 - **Shared Memory:** `/dev/shm/zoth_cursorz.json`
-- **Repo:** `~/NullAITech/zoth-cursorz` (`https://github.com/1nc0gn30/zoth-cursorz`)
-- **Android APK:** `~/NullAITech/zoth-cursorz/android/dist/zoth-cursorz-arm64.apk`
+- **Repo:** `/opt/zoth-cursorz` (`https://github.com/1nc0gn30/zoth-cursorz`)
+- **Android APK:** `/opt/zoth-cursorz/android/dist/zoth-cursorz-arm64.apk`
 
 ## See also
 

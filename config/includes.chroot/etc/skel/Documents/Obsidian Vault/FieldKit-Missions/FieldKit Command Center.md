@@ -374,8 +374,8 @@ Pre-event state is frozen at git tag **`baseline/pre-event-2026-10-26`**.
 
 | Piece | Working copy (this folder) | Original | HEAD at tag |
 |---|---|---|---|
-| zoth-relay core (incl. Zoth Live / Relay Live module) | `zoth-relay/` | `~/NullAITech/zoth-relay` | `778cb33` (`feat/mobile-api`) |
-| zela-glasses-guide (demo/site) | `zela-glasses-guide/` | `~/NullAITech/zela-glasses-guide` | `ad37ac2` (`main`) |
+| zoth-relay core (incl. Zoth Live / Relay Live module) | `zoth-relay/` | `/opt/zoth-relay` | `778cb33` (`feat/mobile-api`) |
+| zela-glasses-guide (demo/site) | `zela-glasses-guide/` | `/opt/zela-glasses-guide` | `ad37ac2` (`main`) |
 
 Note: Guide app imports are partially embedded in the relay repo (see below); where
 standalone app checkouts were not recoverable, this note + the tag are the record.
@@ -403,7 +403,7 @@ standalone app checkouts were not recoverable, this note + the tag are the recor
   deployed copy, not a repo; no baseline tag (recorded here instead).
 - **Demo/site**: `zela-glasses-guide` static Netlify site (tagged above; tree had
   uncommitted `public/` changes at tag time, left untouched).
-- **zoth-bot** (`~/NullAITech/zoth-bot` @ `d12615f`): watch app etc. NOT the
+- **zoth-bot** (`/opt/zoth-bot` @ `d12615f`): watch app etc. NOT the
   entry; out of scope per roadmap.
 - **Tests**: `tests/test_{relay,guide,stream,live,mobile,sanitizer,install,dev_profile}.py`
   (baseline run Oct 25: 129 passed, 2 pre-existing `test_install` env failures).

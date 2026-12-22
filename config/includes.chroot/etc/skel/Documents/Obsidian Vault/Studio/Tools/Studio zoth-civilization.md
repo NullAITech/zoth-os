@@ -5,7 +5,7 @@ category: Swarm & Core
 local_port: 9393
 studio_route: http://127.0.0.1:3000/tools/zoth-civilization
 cli_binary: /usr/local/bin/zoth-civilization
-repo_path: ~/NullAITech/zoth-civilization
+repo_path: /opt/zoth-civilization
 status: VERIFIED_12_STEP_GALLERY
 updated: '2026-10-31'
 tags:
@@ -21,12 +21,12 @@ tags:
 ## Part 1: Developer Architecture & Verification Walkthrough
 
 ### Step 1: Repository Structure & Sovereign Server Architecture
-Developers cloning or inspecting `~/NullAITech/zoth-civilization` can verify the Express/Node.js backend (`server.js` on port `9393`), the 23-agent Pantheon simulation engine (`public/app.js`), the B.O.T.A. Tarot Adytum Chamber (`tarot_knowledge.js`), and the automated pytest suite (`tests/test_zoth_civilization.py`).
+Developers cloning or inspecting `/opt/zoth-civilization` can verify the Express/Node.js backend (`server.js` on port `9393`), the 23-agent Pantheon simulation engine (`public/app.js`), the B.O.T.A. Tarot Adytum Chamber (`tarot_knowledge.js`), and the automated pytest suite (`tests/test_zoth_civilization.py`).
 
 ![Step 1: Developer Repository Architecture](~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/zoth-civilization/zoth-civilization_01_dev_repo_architecture.jpg)
 
 ### Step 2: Automated Pytest Verification Suite (`pytest -v`)
-Running `pytest -v` in `~/NullAITech/zoth-civilization` verifies live `/api/state` and `/api/adytum` endpoints on port `9393`, confirming 23 active Pantheon sovereigns and 22 Hermetic B.O.T.A. Tarot keys (`2 passed in 0.73s`).
+Running `pytest -v` in `/opt/zoth-civilization` verifies live `/api/state` and `/api/adytum` endpoints on port `9393`, confirming 23 active Pantheon sovereigns and 22 Hermetic B.O.T.A. Tarot keys (`2 passed in 0.73s`).
 
 ![Step 2: Developer Pytest Verification Suite](~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/zoth-civilization/zoth-civilization_02_dev_pytest_suite.jpg)
 

@@ -32,6 +32,19 @@ WallpaperItem {
     property bool xhrInFlight: false
     property bool askOpen: false
     property string askStatus: ""
+    property bool isActiveScreen: true
+
+    function updateActiveFromGlobal(gx, gy) {
+        if (typeof gx !== "number" || typeof gy !== "number" || root.width <= 0 || root.height <= 0) return;
+        var origin = root.mapToGlobal(0, 0);
+        var inside = (gx >= origin.x && gx < origin.x + root.width && gy >= origin.y && gy < origin.y + root.height);
+        if (inside !== root.isActiveScreen) {
+            root.isActiveScreen = inside;
+            if (fieldLoader.item && fieldLoader.item.setActive) {
+                fieldLoader.item.setActive(inside);
+            }
+        }
+    }
 
     function submitRealityPrompt(sentence) {
         var text = String(sentence || "").trim();
@@ -405,394 +418,398 @@ WallpaperItem {
             root.spawnShockwave(cx, cy, 1.15);
             backdropCanvas.requestPaint();
         }
+        if (root.isHermeticMode(root.currentMode) && fieldLoader.item)
+            fieldLoader.item.sync(root.currentMode);
     }
 
     // Eight hermetic rooms. The four original realities keep their own passes.
+    // A hermetic room owns this frame: sky, architecture, and motion. The
+    // shared ZOTHOS stage is only for gold, ghost, matrix, and incognito.
+    function isHermeticMode(mode) {
+        return mode === "orrery" || mode === "eclipse" || mode === "vault"
+            || mode === "marble" || mode === "comet" || mode === "temple"
+            || mode === "abyss" || mode === "zodiac";
+    }
+
     function paintHermeticScene(ctx, pal, sc, t, mx, my, W, H, cx, cy) {
         var prof = root.modeProfiles[root.currentMode] || root.modeProfiles["gold"];
         var scene = prof.scene || "orrery";
-        var pullX = (mx - cx) * 0.04;
-        var pullY = (my - cy) * 0.04;
+        var pullX = (mx - cx) * 0.06;
+        var pullY = (my - cy) * 0.05;
         var span = Math.min(W, H);
+        var i;
+
+        var sky = ctx.createLinearGradient(0, 0, 0, H);
+        sky.addColorStop(0.0, root.rgbaArr(pal.bgTop, 1.0));
+        sky.addColorStop(0.55, root.rgbaArr(pal.bgMid, 1.0));
+        sky.addColorStop(1.0, root.rgbaArr(pal.bgBot, 1.0));
+        ctx.fillStyle = sky;
+        ctx.fillRect(0, 0, W, H);
+
+        var glow = ctx.createRadialGradient(cx + pullX * 0.3, cy + pullY * 0.2, span * 0.02, cx, cy, span * 0.72);
+        glow.addColorStop(0.0, root.rgbaArr(pal.nebulaA, 0.28));
+        glow.addColorStop(0.45, root.rgbaArr(pal.nebulaB, 0.10));
+        glow.addColorStop(1.0, "rgba(0,0,0,0)");
+        ctx.fillStyle = glow;
+        ctx.fillRect(0, 0, W, H);
+
+        if (scene !== "marble") {
+            ctx.fillStyle = root.rgbaArr(pal.specular, 0.85);
+            for (i = 0; i < 48; i++) {
+                var depth = 0.25 + (i % 5) * 0.15;
+                var sx = ((i * 97) % 1000) / 1000 * W + pullX * depth;
+                var sy = ((i * 53) % 780) / 1000 * H * 0.72 + pullY * depth * 0.6;
+                var tw = 0.35 + 0.65 * Math.abs(Math.sin(t * 1.4 + i));
+                var sz = (i % 7 === 0 ? 2.4 : 1.3) * sc * tw;
+                ctx.globalAlpha = 0.25 + tw * 0.75;
+                ctx.fillRect(sx, sy, sz, sz);
+            }
+            ctx.globalAlpha = 1.0;
+        }
+
         if (scene === "eclipse") {
-            var diskY = H * 0.38;
-            var diskR = span * 0.155;
-            ctx.fillStyle = root.rgbaArr(pal.shadow, 0.78);
-            ctx.fillRect(0, H * 0.68, W, H * 0.32);
-            ctx.strokeStyle = root.rgbaArr(pal.specular, 0.40);
-            ctx.lineWidth = 1.3 * sc;
-            ctx.beginPath();
-            ctx.moveTo(0, H * 0.68);
-            ctx.lineTo(W, H * 0.68);
-            ctx.stroke();
-            ctx.fillStyle = "rgba(0,0,0,0.92)";
-            ctx.beginPath();
-            ctx.arc(cx, diskY, diskR, 0, Math.PI * 2);
-            ctx.fill();
-            ctx.lineWidth = 1.2 * sc;
-            for (var ray = 0; ray < 72; ray++) {
-                var ang = ray * (Math.PI * 2 / 72) + t * 0.04;
-                var inner = diskR + 12 * sc;
-                var outer = inner + (ray % 2 === 0 ? span * 0.11 : span * 0.045) + Math.sin(t * 0.8 + ray) * 8 * sc;
-                ctx.strokeStyle = root.rgbaArr(ray % 3 === 0 ? pal.accent : pal.specular, ray % 2 === 0 ? 0.36 : 0.14);
+            ctx.fillStyle = root.rgbaArr(pal.shadow, 1.0);
+            ctx.fillRect(0, H * 0.62, W, H * 0.38);
+            ctx.fillStyle = root.rgbaArr(pal.secondary, 0.55);
+            ctx.fillRect(0, H * 0.62, W, 3 * sc);
+            var diskR = span * 0.20;
+            var diskY = H * 0.36 + pullY * 0.15;
+            var diskX = cx + pullX * 0.12;
+            for (var ray = 0; ray < 64; ray++) {
+                var ang = ray * (Math.PI * 2 / 64) + t * 0.05;
+                var inner = diskR + 8 * sc;
+                var outer = inner + (ray % 2 === 0 ? span * 0.22 : span * 0.09);
+                ctx.strokeStyle = root.rgbaArr(ray % 3 === 0 ? pal.accent : pal.specular, ray % 2 === 0 ? 0.55 : 0.22);
+                ctx.lineWidth = (ray % 2 === 0 ? 3.2 : 1.4) * sc;
                 ctx.beginPath();
-                ctx.moveTo(cx + Math.cos(ang) * inner, diskY + Math.sin(ang) * inner);
-                ctx.lineTo(cx + Math.cos(ang) * outer, diskY + Math.sin(ang) * outer);
+                ctx.moveTo(diskX + Math.cos(ang) * inner, diskY + Math.sin(ang) * inner);
+                ctx.lineTo(diskX + Math.cos(ang) * outer, diskY + Math.sin(ang) * outer);
                 ctx.stroke();
             }
-            ctx.strokeStyle = root.rgbaArr(pal.specular, 0.92);
-            ctx.lineWidth = 2.6 * sc;
+            ctx.fillStyle = "rgba(0,0,0,0.96)";
             ctx.beginPath();
-            ctx.arc(cx, diskY, diskR + 8 * sc, -0.5, Math.PI + 0.35);
+            ctx.arc(diskX, diskY, diskR, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.strokeStyle = root.rgbaArr(pal.specular, 0.95);
+            ctx.lineWidth = 4 * sc;
+            ctx.beginPath();
+            ctx.arc(diskX, diskY, diskR + 6 * sc, -0.6, Math.PI + 0.4);
             ctx.stroke();
-            for (var shrine = -2; shrine <= 2; shrine++) {
-                var sx = cx + shrine * W * 0.095;
-                var stoneH = H * (shrine === 0 ? 0.12 : 0.20);
-                var stoneW = Math.max(6 * sc, W * (shrine === 0 ? 0.010 : 0.016));
-                ctx.fillStyle = root.rgbaArr(pal.secondary, shrine === 0 ? 0.62 : 0.40);
-                ctx.fillRect(sx - stoneW, H * 0.68 - stoneH, stoneW * 2, stoneH);
+            for (var shrine = -3; shrine <= 3; shrine++) {
+                var stoneH = H * (shrine === 0 ? 0.16 : 0.10 + Math.abs(shrine) * 0.025);
+                var stoneW = (shrine === 0 ? 18 : 11) * sc;
+                var stoneX = cx + shrine * W * 0.11;
+                ctx.fillStyle = root.rgbaArr(pal.secondary, shrine === 0 ? 0.85 : 0.55);
+                ctx.fillRect(stoneX - stoneW, H * 0.62 - stoneH, stoneW * 2, stoneH);
+                ctx.fillStyle = root.rgbaArr(pal.specular, 0.35);
+                ctx.fillRect(stoneX - stoneW, H * 0.62 - stoneH, stoneW * 2, 4 * sc);
             }
         } else if (scene === "vault") {
-            var domeY = H * 0.80;
-            var domeR = span * 0.48;
-            ctx.strokeStyle = root.rgbaArr(pal.primary, 0.30);
-            ctx.lineWidth = 1.5 * sc;
+            var domeY = H * 0.78;
+            var domeR = span * 0.62;
+            ctx.fillStyle = root.rgbaArr(pal.shadow, 0.55);
+            ctx.beginPath();
+            ctx.arc(cx, domeY, domeR, Math.PI, 0);
+            ctx.lineTo(cx + domeR, H);
+            ctx.lineTo(cx - domeR, H);
+            ctx.closePath();
+            ctx.fill();
+            ctx.strokeStyle = root.rgbaArr(pal.primary, 0.45);
+            ctx.lineWidth = 2 * sc;
             ctx.beginPath();
             ctx.arc(cx, domeY, domeR, Math.PI, 0);
             ctx.stroke();
-            ctx.strokeStyle = root.rgbaArr(pal.primary, 0.12);
-            ctx.lineWidth = 0.8 * sc;
+            ctx.strokeStyle = root.rgbaArr(pal.primary, 0.22);
+            ctx.lineWidth = 1.2 * sc;
             for (var rib = 0; rib <= 8; rib++) {
                 var ribX = cx - domeR + (rib / 8) * domeR * 2;
                 ctx.beginPath();
                 ctx.moveTo(ribX, domeY);
-                ctx.lineTo(cx + (ribX - cx) * 0.12, domeY - domeR * 0.92);
+                ctx.lineTo(cx + (ribX - cx) * 0.08, domeY - domeR * 0.96);
                 ctx.stroke();
             }
-            ctx.strokeStyle = root.rgbaArr(pal.primary, 0.18);
+            ctx.strokeStyle = root.rgbaArr(pal.secondary, 0.35);
             ctx.beginPath();
-            for (var gx = 0; gx <= 10; gx++) {
-                var x = W * (0.08 + gx * 0.084);
-                ctx.moveTo(x, H);
-                ctx.lineTo(cx + (x - cx) * 0.18, domeY);
-            }
-            for (var gy = 0; gy < 6; gy++) {
-                var y = domeY + gy * H * 0.035;
-                var inset = (y - domeY) * 0.55;
-                ctx.moveTo(cx - domeR + inset, y);
-                ctx.lineTo(cx + domeR - inset, y);
+            for (var gx = 0; gx <= 12; gx++) {
+                var floorX = W * (0.04 + gx * 0.076);
+                ctx.moveTo(floorX, H);
+                ctx.lineTo(cx + (floorX - cx) * 0.12, domeY);
             }
             ctx.stroke();
             var aimX = cx + pullX;
-            var aimY = domeY - domeR * 0.46 + pullY;
-            ctx.strokeStyle = root.rgbaArr(pal.specular, 0.7);
-            ctx.lineWidth = 1.2 * sc;
+            var aimY = domeY - domeR * 0.55 + pullY;
+            ctx.strokeStyle = pal.cssSpecular;
+            ctx.lineWidth = 1.6 * sc;
             ctx.beginPath();
-            ctx.arc(aimX, aimY, 16 * sc, 0, Math.PI * 2);
-            ctx.moveTo(aimX - 36 * sc, aimY);
-            ctx.lineTo(aimX + 36 * sc, aimY);
-            ctx.moveTo(aimX, aimY - 36 * sc);
-            ctx.lineTo(aimX, aimY + 36 * sc);
+            ctx.arc(aimX, aimY, 22 * sc, 0, Math.PI * 2);
+            ctx.moveTo(aimX - 48 * sc, aimY);
+            ctx.lineTo(aimX + 48 * sc, aimY);
+            ctx.moveTo(aimX, aimY - 48 * sc);
+            ctx.lineTo(aimX, aimY + 48 * sc);
             ctx.stroke();
-            ctx.strokeStyle = root.rgbaArr(pal.accent, 0.55);
             ctx.fillStyle = pal.cssSpecular;
+            ctx.strokeStyle = root.rgbaArr(pal.accent, 0.8);
+            ctx.lineWidth = 1.4 * sc;
             ctx.beginPath();
             for (var star = 0; star < 7; star++) {
-                var sang = Math.PI + 0.4 + star * ((Math.PI - 0.8) / 6);
-                var sx = cx + Math.cos(sang) * domeR * 0.68;
-                var sy = domeY + Math.sin(sang) * domeR * 0.68;
-                if (star === 0) ctx.moveTo(sx, sy);
-                else ctx.lineTo(sx, sy);
+                var sang = Math.PI + 0.35 + star * ((Math.PI - 0.7) / 6) + t * 0.02;
+                var spx = cx + Math.cos(sang) * domeR * 0.72;
+                var spy = domeY + Math.sin(sang) * domeR * 0.72;
+                if (star === 0) ctx.moveTo(spx, spy);
+                else ctx.lineTo(spx, spy);
             }
             ctx.stroke();
             for (var dot = 0; dot < 7; dot++) {
-                var dang = Math.PI + 0.4 + dot * ((Math.PI - 0.8) / 6);
-                var dx = cx + Math.cos(dang) * domeR * 0.68;
-                var dy = domeY + Math.sin(dang) * domeR * 0.68;
-                ctx.fillRect(dx - 2 * sc, dy - 2 * sc, 4 * sc, 4 * sc);
+                var dang = Math.PI + 0.35 + dot * ((Math.PI - 0.7) / 6) + t * 0.02;
+                var dx = cx + Math.cos(dang) * domeR * 0.72;
+                var dy = domeY + Math.sin(dang) * domeR * 0.72;
+                ctx.beginPath();
+                ctx.arc(dx, dy, (dot === 3 ? 7 : 4) * sc, 0, Math.PI * 2);
+                ctx.fill();
             }
         } else if (scene === "marble") {
-            var entab = H * 0.34;
-            ctx.strokeStyle = root.rgbaArr(pal.secondary, 0.55);
-            ctx.lineWidth = 1.5 * sc;
+            var entab = H * 0.32;
+            ctx.fillStyle = root.rgbaArr(pal.secondary, 0.92);
             ctx.beginPath();
-            ctx.moveTo(W * 0.12, entab);
-            ctx.lineTo(cx, H * 0.13);
-            ctx.lineTo(W * 0.88, entab);
+            ctx.moveTo(W * 0.08, entab);
+            ctx.lineTo(cx, H * 0.08);
+            ctx.lineTo(W * 0.92, entab);
             ctx.closePath();
-            ctx.stroke();
-            ctx.beginPath();
-            ctx.moveTo(W * 0.10, entab);
-            ctx.lineTo(W * 0.90, entab);
-            ctx.moveTo(W * 0.10, entab + 12 * sc);
-            ctx.lineTo(W * 0.90, entab + 12 * sc);
-            ctx.stroke();
-            for (var tri = 0; tri < 11; tri++) {
-                var tx = W * (0.18 + tri * 0.064);
-                ctx.beginPath();
-                ctx.moveTo(tx, entab);
-                ctx.lineTo(tx, entab - 16 * sc);
-                ctx.stroke();
-            }
-            ctx.fillStyle = root.rgbaArr(pal.secondary, 0.7);
-            ctx.beginPath();
-            ctx.arc(cx, H * 0.20, 11 * sc, 0, Math.PI * 2);
             ctx.fill();
-            var shafts = [0.16, 0.26, 0.36, 0.64, 0.74, 0.84];
+            ctx.fillStyle = root.rgbaArr(pal.primary, 0.95);
+            ctx.fillRect(W * 0.06, entab, W * 0.88, 16 * sc);
+            ctx.fillStyle = root.rgbaArr(pal.specular, 0.9);
+            ctx.beginPath();
+            ctx.arc(cx, H * 0.18, 16 * sc, 0, Math.PI * 2);
+            ctx.fill();
+            var shafts = [0.14, 0.26, 0.38, 0.62, 0.74, 0.86];
             for (var col = 0; col < shafts.length; col++) {
                 var bx = W * shafts[col];
-                var top = entab + 14 * sc;
-                var base = H * 0.74;
-                ctx.fillStyle = root.rgbaArr(pal.primary, 0.10);
-                ctx.fillRect(bx, top, 12 * sc, base - top);
-                ctx.strokeStyle = root.rgbaArr(pal.primary, 0.55);
-                ctx.lineWidth = 1.3 * sc;
+                var top = entab + 16 * sc;
+                var base = H * 0.78;
+                var sway = pullX * (0.15 + col * 0.02);
+                ctx.fillStyle = root.rgbaArr(pal.primary, 0.88);
                 ctx.beginPath();
-                ctx.moveTo(bx, top);
-                ctx.lineTo(bx, base);
-                ctx.moveTo(bx + 11 * sc, top);
-                ctx.lineTo(bx + 11 * sc, base);
-                ctx.moveTo(bx - 6 * sc, top);
-                ctx.lineTo(bx + 18 * sc, top);
-                ctx.moveTo(bx - 8 * sc, base);
-                ctx.lineTo(bx + 20 * sc, base);
-                ctx.stroke();
+                ctx.moveTo(bx - 16 * sc + sway, top);
+                ctx.lineTo(bx + 16 * sc + sway, top);
+                ctx.lineTo(bx + 22 * sc, base);
+                ctx.lineTo(bx - 22 * sc, base);
+                ctx.closePath();
+                ctx.fill();
+                ctx.fillStyle = root.rgbaArr(pal.specular, 0.55);
+                ctx.fillRect(bx - 20 * sc, top, 10 * sc, base - top);
+                ctx.fillStyle = root.rgbaArr(pal.secondary, 1.0);
+                ctx.fillRect(bx - 28 * sc, top - 8 * sc, 56 * sc, 10 * sc);
+                ctx.fillRect(bx - 32 * sc, base - 8 * sc, 64 * sc, 12 * sc);
             }
-            ctx.strokeStyle = root.rgbaArr(pal.secondary, 0.45);
-            ctx.beginPath();
-            ctx.moveTo(W * 0.08, H * 0.76);
-            ctx.lineTo(W * 0.92, H * 0.76);
-            ctx.stroke();
-            root.strokeEllipse(ctx, cx, H * 0.84, W * 0.30, H * 0.035, 0, 0, Math.PI * 2);
+            ctx.fillStyle = root.rgbaArr(pal.shadow, 0.85);
+            ctx.fillRect(0, H * 0.80, W, H * 0.20);
+            ctx.fillStyle = root.rgbaArr(pal.secondary, 0.7);
+            root.fillEllipse(ctx, cx, H * 0.86, W * 0.28, H * 0.035);
         } else if (scene === "comet") {
-            ctx.strokeStyle = root.rgbaArr(pal.accent, 0.28);
-            ctx.lineWidth = 1.3 * sc;
+            ctx.strokeStyle = root.rgbaArr(pal.accent, 0.35);
+            ctx.lineWidth = 2 * sc;
             ctx.beginPath();
-            ctx.moveTo(W * 0.04, H * 0.92);
-            ctx.lineTo(cx - span * 0.12, H * 0.56);
-            ctx.moveTo(W * 0.96, H * 0.92);
-            ctx.lineTo(cx + span * 0.12, H * 0.56);
+            ctx.moveTo(W * 0.02, H * 0.94);
+            ctx.lineTo(cx - span * 0.16, H * 0.48);
+            ctx.moveTo(W * 0.98, H * 0.94);
+            ctx.lineTo(cx + span * 0.16, H * 0.48);
             ctx.stroke();
             ctx.beginPath();
-            ctx.arc(cx, H * 0.56, span * 0.20, Math.PI, 0);
+            ctx.arc(cx, H * 0.48, span * 0.28, Math.PI, 0);
             ctx.stroke();
-            ctx.fillStyle = root.rgbaArr(pal.specular, 0.40);
-            for (var dust = 0; dust < 36; dust++) {
-                var dustX = W * ((dust * 37 % 100) / 100);
-                var dustY = H * (0.06 + (dust * 19 % 42) / 100);
-                if ((dust + Math.floor(t * 2)) % 4 !== 0) ctx.fillRect(dustX, dustY, 1.6 * sc, 1.6 * sc);
-            }
             for (var tail = 0; tail < 4; tail++) {
-                var headU = (t * (0.06 + tail * 0.015) + tail * 0.23) % 1.0;
-                var lane = (tail - 1.5) * W * 0.06;
-                var hx = W * (0.08 + headU * 0.84) + lane * (1.0 - headU) + pullX * 0.2;
-                var hy = H * (0.58 + headU * 0.30) + Math.sin(t * 0.7 + tail) * 6 * sc;
-                for (var seg = 5; seg >= 1; seg--) {
-                    ctx.strokeStyle = root.rgbaArr(tail % 2 === 0 ? pal.primary : pal.accent, 0.08 + seg * 0.07);
-                    ctx.lineWidth = (0.7 + seg * 0.45) * sc;
+                var headU = (t * (0.045 + tail * 0.012) + tail * 0.22) % 1.0;
+                var lane = (tail - 1.5) * H * 0.16;
+                var hx = W * (0.06 + headU * 0.88) + pullX * 0.2;
+                var hy = H * (0.18 + tail * 0.16) + lane * 0.2 + Math.sin(t * 0.8 + tail) * 10 * sc + pullY * 0.15;
+                for (var seg = 14; seg >= 1; seg--) {
+                    ctx.strokeStyle = root.rgbaArr(tail % 2 === 0 ? pal.primary : pal.accent, 0.05 + seg * 0.045);
+                    ctx.lineWidth = (1.2 + seg * 0.85) * sc;
                     ctx.beginPath();
-                    ctx.moveTo(hx - seg * 34 * sc, hy - seg * 4 * sc);
-                    ctx.lineTo(hx - (seg - 1) * 34 * sc, hy - (seg - 1) * 4 * sc);
+                    ctx.moveTo(hx - seg * 28 * sc, hy - seg * (6 + tail) * sc);
+                    ctx.lineTo(hx - (seg - 1) * 28 * sc, hy - (seg - 1) * (6 + tail) * sc);
                     ctx.stroke();
                 }
                 ctx.fillStyle = pal.cssSpecular;
                 ctx.beginPath();
-                ctx.arc(hx, hy, (3.5 + headU * 2) * sc, 0, Math.PI * 2);
+                ctx.arc(hx, hy, (7 + headU * 6) * sc, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.fillStyle = root.rgbaArr(pal.primary, 0.85);
+                ctx.beginPath();
+                ctx.arc(hx - 4 * sc, hy, (3 + headU * 2) * sc, 0, Math.PI * 2);
                 ctx.fill();
             }
         } else if (scene === "temple") {
-            var beam = H * 0.40;
-            var foot = H * 0.76;
-            ctx.strokeStyle = root.rgbaArr(pal.primary, 0.40);
-            ctx.lineWidth = 1.4 * sc;
-            for (var step = 0; step < 3; step++) {
-                var inset = step * W * 0.03;
-                var stepY = foot + H * 0.035 * (step + 1);
-                ctx.beginPath();
-                ctx.moveTo(W * 0.08 + inset, stepY);
-                ctx.lineTo(W * 0.92 - inset, stepY);
-                ctx.stroke();
-            }
+            var moonY = H * 0.16 + pullY * 0.1;
+            var moonX = cx + pullX * 0.08;
+            var moonR = span * 0.09;
+            var moonGlow = ctx.createRadialGradient(moonX, moonY, moonR * 0.2, moonX, moonY, moonR * 3.2);
+            moonGlow.addColorStop(0.0, root.rgbaArr(pal.specular, 0.55));
+            moonGlow.addColorStop(1.0, "rgba(0,0,0,0)");
+            ctx.fillStyle = moonGlow;
+            ctx.fillRect(moonX - moonR * 3.2, moonY - moonR * 3.2, moonR * 6.4, moonR * 6.4);
+            ctx.fillStyle = pal.cssSpecular;
             ctx.beginPath();
-            ctx.moveTo(W * 0.22, beam);
-            ctx.lineTo(cx, H * 0.15);
-            ctx.lineTo(W * 0.78, beam);
-            ctx.closePath();
-            ctx.stroke();
-            ctx.strokeStyle = root.rgbaArr(pal.secondary, 0.75);
-            ctx.beginPath();
-            ctx.moveTo(cx, beam - H * 0.16);
-            ctx.lineTo(cx - W * 0.028, beam - H * 0.07);
-            ctx.lineTo(cx, beam - H * 0.02);
-            ctx.lineTo(cx + W * 0.028, beam - H * 0.07);
-            ctx.closePath();
-            ctx.stroke();
-            ctx.fillStyle = root.rgbaArr(pal.specular, 0.92);
-            ctx.beginPath();
-            ctx.arc(cx, H * 0.09, span * 0.028, 0, Math.PI * 2);
+            ctx.arc(moonX, moonY, moonR, 0, Math.PI * 2);
             ctx.fill();
-            ctx.strokeStyle = root.rgbaArr(pal.primary, 0.55);
+            ctx.fillStyle = root.rgbaArr(pal.bgTop, 0.35);
             ctx.beginPath();
-            ctx.arc(cx, H * 0.09, span * 0.040, 0, Math.PI * 2);
-            ctx.stroke();
+            ctx.arc(moonX + moonR * 0.35, moonY - moonR * 0.15, moonR * 0.82, 0, Math.PI * 2);
+            ctx.fill();
+            var beam = H * 0.40;
+            var foot = H * 0.74;
+            ctx.fillStyle = root.rgbaArr(pal.secondary, 0.9);
+            ctx.beginPath();
+            ctx.moveTo(W * 0.16, beam);
+            ctx.lineTo(cx, H * 0.22);
+            ctx.lineTo(W * 0.84, beam);
+            ctx.closePath();
+            ctx.fill();
+            for (var step = 0; step < 4; step++) {
+                var inset = step * W * 0.04;
+                ctx.fillStyle = root.rgbaArr(pal.primary, 0.35 + step * 0.12);
+                ctx.fillRect(W * 0.06 + inset, foot + step * H * 0.045, W * 0.88 - inset * 2, H * 0.04);
+            }
             for (var pillar = 0; pillar < 5; pillar++) {
-                var px = cx + (pillar - 2) * W * 0.13;
-                var colTop = beam;
-                var colBot = foot;
-                if (pillar === 2) colTop = foot - H * 0.10;
-                ctx.fillStyle = root.rgbaArr(pal.secondary, 0.14);
-                ctx.fillRect(px - 7 * sc, colTop, 14 * sc, colBot - colTop);
-                ctx.strokeStyle = root.rgbaArr(pal.secondary, 0.7);
-                ctx.lineWidth = 1.5 * sc;
-                ctx.beginPath();
-                ctx.moveTo(px - 7 * sc, colTop);
-                ctx.lineTo(px - 7 * sc, colBot);
-                ctx.moveTo(px + 7 * sc, colTop);
-                ctx.lineTo(px + 7 * sc, colBot);
-                ctx.moveTo(px - 12 * sc, colTop);
-                ctx.lineTo(px + 12 * sc, colTop);
-                ctx.moveTo(px - 14 * sc, colBot);
-                ctx.lineTo(px + 14 * sc, colBot);
-                ctx.stroke();
+                var px = cx + (pillar - 2) * W * 0.15;
+                var colTop = pillar === 2 ? foot - H * 0.08 : beam;
+                var colW = 18 * sc;
+                ctx.fillStyle = root.rgbaArr(pal.primary, 0.9);
+                ctx.fillRect(px - colW, colTop, colW * 2, foot - colTop);
+                ctx.fillStyle = root.rgbaArr(pal.specular, 0.45);
+                ctx.fillRect(px - colW, colTop, 6 * sc, foot - colTop);
+                ctx.fillStyle = root.rgbaArr(pal.secondary, 1.0);
+                ctx.fillRect(px - colW - 8 * sc, colTop - 8 * sc, colW * 2 + 16 * sc, 10 * sc);
             }
         } else if (scene === "abyss") {
-            var spring = H * 0.74;
-            var archR = span * 0.40;
-            ctx.fillStyle = root.rgbaArr(pal.shadow, 0.45);
-            ctx.fillRect(0, H * 0.50, W, H * 0.50);
-            ctx.strokeStyle = root.rgbaArr(pal.primary, 0.28);
-            ctx.lineWidth = 1.5 * sc;
+            ctx.fillStyle = root.rgbaArr(pal.shadow, 0.65);
+            ctx.fillRect(0, H * 0.42, W, H * 0.58);
+            var archR = span * 0.42;
+            var spring = H * 0.70;
+            ctx.strokeStyle = root.rgbaArr(pal.primary, 0.4);
+            ctx.lineWidth = 3 * sc;
             ctx.beginPath();
             ctx.arc(cx, spring, archR, Math.PI, 0);
-            ctx.moveTo(cx - archR, spring);
-            ctx.lineTo(cx - archR, H * 0.94);
-            ctx.moveTo(cx + archR, spring);
-            ctx.lineTo(cx + archR, H * 0.94);
             ctx.stroke();
-            for (var drowned = -1; drowned <= 2; drowned++) {
-                var columnX = cx + drowned * W * 0.09;
-                var breakAt = H * (0.46 + (drowned + 2) * 0.035);
-                ctx.fillStyle = root.rgbaArr(pal.secondary, 0.16);
-                ctx.fillRect(columnX - 6 * sc, breakAt, 12 * sc, H * 0.92 - breakAt);
-                ctx.strokeStyle = root.rgbaArr(pal.secondary, 0.55);
+            for (var drowned = -2; drowned <= 2; drowned++) {
+                var columnX = cx + drowned * W * 0.12 + pullX * 0.05;
+                var breakAt = H * (0.40 + Math.abs(drowned) * 0.04);
+                var lean = drowned * 8 * sc;
+                ctx.fillStyle = root.rgbaArr(pal.secondary, 0.75);
                 ctx.beginPath();
-                ctx.moveTo(columnX - 6 * sc, H * 0.92);
-                ctx.lineTo(columnX - 6 * sc, breakAt);
-                ctx.lineTo(columnX + 10 * sc, breakAt - 14 * sc);
-                ctx.moveTo(columnX + 6 * sc, H * 0.92);
-                ctx.lineTo(columnX + 6 * sc, breakAt);
-                ctx.stroke();
+                ctx.moveTo(columnX - 10 * sc, H);
+                ctx.lineTo(columnX + 10 * sc, H);
+                ctx.lineTo(columnX + 8 * sc + lean, breakAt);
+                ctx.lineTo(columnX + lean + 16 * sc, breakAt - 22 * sc);
+                ctx.lineTo(columnX - 4 * sc, breakAt);
+                ctx.closePath();
+                ctx.fill();
             }
-            for (var band = 0; band < 5; band++) {
-                ctx.strokeStyle = root.rgbaArr(pal.primary, 0.16 + band * 0.06);
-                ctx.lineWidth = (2.8 - band * 0.3) * sc;
+            for (var band = 0; band < 6; band++) {
+                ctx.strokeStyle = root.rgbaArr(band % 2 === 0 ? pal.primary : pal.accent, 0.28 + band * 0.08);
+                ctx.lineWidth = (7 - band * 0.6) * sc;
                 ctx.beginPath();
-                var base = H * (0.48 + band * 0.08);
-                for (var wave = 0; wave <= 28; wave++) {
-                    var u = wave / 28;
+                var baseY = H * (0.46 + band * 0.08);
+                for (var wave = 0; wave <= 36; wave++) {
+                    var u = wave / 36;
                     var waveX = u * W;
-                    var waveY = base + Math.sin(u * 5.2 + t * (0.28 + band * 0.05)) * (18 + band * 4) * sc
-                        + Math.sin(u * 11 + t * 0.6) * 4 * sc;
+                    var waveY = baseY
+                        + Math.sin(u * 6.0 + t * (0.35 + band * 0.07) + pullX * 0.002) * (16 + band * 5) * sc
+                        + Math.sin(u * 13 + t * 0.8) * 4 * sc;
                     if (wave === 0) ctx.moveTo(waveX, waveY);
                     else ctx.lineTo(waveX, waveY);
                 }
                 ctx.stroke();
             }
         } else if (scene === "zodiac") {
-            var ring = span * 0.34;
-            var house = Math.floor((t * 0.12) % 12);
-            ctx.strokeStyle = root.rgbaArr(pal.secondary, 0.35);
-            ctx.lineWidth = 1.3 * sc;
+            var ring = span * 0.36;
+            var house = Math.floor((t * 0.15) % 12);
+            ctx.strokeStyle = root.rgbaArr(pal.secondary, 0.85);
+            ctx.lineWidth = 14 * sc;
             ctx.beginPath();
-            ctx.moveTo(W * 0.06, H * 0.84);
-            ctx.lineTo(W * 0.94, H * 0.84);
+            ctx.arc(cx + pullX * 0.1, cy + pullY * 0.1, ring, 0, Math.PI * 2);
             ctx.stroke();
-            root.strokeEllipse(ctx, cx, H * 0.84, ring * 1.35, H * 0.04, 0, 0, Math.PI * 2);
-            ctx.strokeStyle = root.rgbaArr(pal.primary, 0.5);
-            ctx.lineWidth = 1.4 * sc;
+            ctx.strokeStyle = root.rgbaArr(pal.primary, 0.9);
+            ctx.lineWidth = 3 * sc;
             ctx.beginPath();
-            ctx.arc(cx, cy, ring, 0, Math.PI * 2);
-            ctx.stroke();
-            ctx.strokeStyle = root.rgbaArr(pal.secondary, 0.45);
-            ctx.beginPath();
-            ctx.arc(cx, cy, ring * 0.72, 0, Math.PI * 2);
+            ctx.arc(cx + pullX * 0.1, cy + pullY * 0.1, ring * 0.72, 0, Math.PI * 2);
             ctx.stroke();
             for (var mark = 0; mark < 12; mark++) {
-                var zang = mark * (Math.PI * 2 / 12) - Math.PI / 2;
-                var outer = mark === house ? ring * 1.06 : ring;
-                var inner = mark === house ? ring * 0.72 : ring * 0.86;
-                ctx.strokeStyle = mark === house ? pal.cssSpecular : root.rgbaArr(pal.primary, 0.4);
-                ctx.lineWidth = mark === house ? 2.4 * sc : 1.1 * sc;
+                var zang = mark * (Math.PI * 2 / 12) - Math.PI / 2 + t * 0.02;
+                var outer = mark === house ? ring * 1.18 : ring * 1.02;
+                var inner = ring * 0.62;
+                ctx.strokeStyle = mark === house ? pal.cssSpecular : root.rgbaArr(pal.accent, 0.8);
+                ctx.lineWidth = mark === house ? 4 * sc : 1.6 * sc;
                 ctx.beginPath();
-                ctx.moveTo(cx + Math.cos(zang) * outer, cy + Math.sin(zang) * outer);
-                ctx.lineTo(cx + Math.cos(zang) * inner, cy + Math.sin(zang) * inner);
+                ctx.moveTo(cx + Math.cos(zang) * inner, cy + Math.sin(zang) * inner);
+                ctx.lineTo(cx + Math.cos(zang) * outer, cy + Math.sin(zang) * outer);
                 ctx.stroke();
+                if (mark === house) {
+                    ctx.fillStyle = pal.cssSpecular;
+                    ctx.beginPath();
+                    ctx.arc(cx + Math.cos(zang) * outer, cy + Math.sin(zang) * outer, 6 * sc, 0, Math.PI * 2);
+                    ctx.fill();
+                }
             }
-            root.strokeEllipse(ctx, cx, cy, ring * 1.2, ring * 0.36, 0.4, 0, Math.PI * 2);
-            var sunA = t * 0.25;
+            var sunA = t * 0.35;
+            var sunR = ring * 0.88;
             ctx.fillStyle = pal.cssPrimary;
             ctx.beginPath();
-            ctx.arc(cx + Math.cos(sunA) * ring * 1.05, cy + Math.sin(sunA) * ring * 0.32, 6 * sc, 0, Math.PI * 2);
+            ctx.arc(cx + Math.cos(sunA) * sunR, cy + Math.sin(sunA) * sunR * 0.42, 10 * sc, 0, Math.PI * 2);
             ctx.fill();
+            ctx.fillStyle = root.rgbaArr(pal.shadow, 0.8);
+            ctx.fillRect(0, H * 0.82, W, H * 0.18);
         } else {
-            var instY = H * 0.40 + pullY;
-            var ringR = span * 0.23;
-            ctx.strokeStyle = root.rgbaArr(pal.primary, 0.28);
-            ctx.lineWidth = 1.3 * sc;
+            var instY = H * 0.42 + pullY * 0.2;
+            var ringR = span * 0.26;
+            ctx.fillStyle = root.rgbaArr(pal.shadow, 0.75);
+            ctx.fillRect(0, H * 0.72, W, H * 0.28);
+            ctx.fillStyle = root.rgbaArr(pal.secondary, 0.9);
             ctx.beginPath();
-            ctx.moveTo(W * 0.07, H * 0.20);
-            ctx.lineTo(W * 0.07, H * 0.86);
-            ctx.lineTo(W * 0.93, H * 0.86);
-            ctx.lineTo(W * 0.93, H * 0.20);
-            ctx.stroke();
-            root.strokeEllipse(ctx, cx, H * 0.86, W * 0.32, H * 0.035, 0, 0, Math.PI * 2);
-            var plinthTop = instY + ringR * 0.55;
-            ctx.fillStyle = root.rgbaArr(pal.secondary, 0.20);
-            ctx.beginPath();
-            ctx.moveTo(cx - span * 0.05, plinthTop);
-            ctx.lineTo(cx + span * 0.05, plinthTop);
-            ctx.lineTo(cx + span * 0.13, H * 0.86);
-            ctx.lineTo(cx - span * 0.13, H * 0.86);
+            ctx.moveTo(cx - span * 0.06, instY + ringR * 0.45);
+            ctx.lineTo(cx + span * 0.06, instY + ringR * 0.45);
+            ctx.lineTo(cx + span * 0.16, H * 0.86);
+            ctx.lineTo(cx - span * 0.16, H * 0.86);
             ctx.closePath();
             ctx.fill();
-            ctx.strokeStyle = root.rgbaArr(pal.secondary, 0.65);
+            ctx.strokeStyle = root.rgbaArr(pal.primary, 0.85);
+            ctx.lineWidth = 3 * sc;
+            ctx.beginPath();
+            ctx.arc(cx, instY, ringR, 0, Math.PI * 2);
             ctx.stroke();
-            ctx.lineWidth = 1.15 * sc;
+            ctx.lineWidth = 1.3 * sc;
             for (var tick = 0; tick < 72; tick++) {
-                var tang = tick * (Math.PI * 2 / 72) + t * 0.02;
-                var tInner = ringR * (tick % 6 === 0 ? 0.88 : 0.93);
-                ctx.strokeStyle = root.rgbaArr(pal.primary, tick % 6 === 0 ? 0.6 : 0.24);
+                var tang = tick * (Math.PI * 2 / 72) + t * 0.03;
+                var tInner = ringR * (tick % 6 === 0 ? 0.82 : 0.90);
+                ctx.strokeStyle = root.rgbaArr(pal.specular, tick % 6 === 0 ? 0.9 : 0.35);
                 ctx.beginPath();
                 ctx.moveTo(cx + Math.cos(tang) * tInner, instY + Math.sin(tang) * tInner);
                 ctx.lineTo(cx + Math.cos(tang) * ringR, instY + Math.sin(tang) * ringR);
                 ctx.stroke();
             }
-            for (var orbit = 1; orbit <= 3; orbit++) {
-                ctx.strokeStyle = root.rgbaArr(pal.primary, 0.16 + orbit * 0.07);
-                var orx = ringR * (0.28 + orbit * 0.22);
-                var ory = orx * (0.36 + orbit * 0.04);
-                var tilt = orbit === 2 ? -0.65 : 0.4;
-                root.strokeEllipse(ctx, cx + pullX * 0.25, instY, orx, ory, tilt, 0, Math.PI * 2);
-            }
-            ctx.fillStyle = root.rgbaArr(pal.secondary, 0.95);
-            ctx.beginPath();
-            ctx.arc(cx, instY, 12 * sc, 0, Math.PI * 2);
-            ctx.fill();
-            var spin = t * 0.35;
-            var belts = [0.50, 0.72, 0.94];
+            var spin = t * 0.4;
+            var belts = [0.42, 0.66, 0.90];
+            var radii = [7, 11, 8];
             for (var planet = 0; planet < belts.length; planet++) {
-                var pang = spin * (0.7 + planet * 0.35) + planet;
+                var pang = spin * (0.65 + planet * 0.4) + planet * 1.7;
                 var pr = ringR * belts[planet];
-                var planetX = cx + Math.cos(pang) * pr + pullX * 0.15;
-                var planetY = instY + Math.sin(pang) * pr * 0.40;
+                var planetX = cx + Math.cos(pang) * pr + pullX * 0.12;
+                var planetY = instY + Math.sin(pang) * pr * 0.38;
+                ctx.strokeStyle = root.rgbaArr(pal.primary, 0.35);
+                ctx.lineWidth = 1.2 * sc;
+                root.strokeEllipse(ctx, cx, instY, pr, pr * 0.38, planet === 1 ? -0.5 : 0.35, 0, Math.PI * 2);
                 ctx.fillStyle = planet === 1 ? pal.cssSpecular : pal.cssPrimary;
                 ctx.beginPath();
-                ctx.arc(planetX, planetY, (3.2 + planet) * sc, 0, Math.PI * 2);
+                ctx.arc(planetX, planetY, radii[planet] * sc, 0, Math.PI * 2);
                 ctx.fill();
             }
+            ctx.fillStyle = root.rgbaArr(pal.secondary, 1.0);
+            ctx.beginPath();
+            ctx.arc(cx, instY, 14 * sc, 0, Math.PI * 2);
+            ctx.fill();
         }
     }
-
     onWidthChanged: {
         root.backdropDirty = true;
     }
@@ -1053,6 +1070,11 @@ WallpaperItem {
             bgGrad.addColorStop(1.0, root.rgbaArr(pal.bgBot, 1.0));
             ctx.fillStyle = bgGrad;
             ctx.fillRect(0, 0, W, H);
+
+            if (root.isHermeticMode(mode)) {
+                root.backdropDirty = false;
+                return;
+            }
 
             // Primary Sanctuary Volumetric Glow behind 3D Z
             var sanctumR = 460 * sc;
@@ -1360,6 +1382,22 @@ WallpaperItem {
         }
     }
 
+    // Generated loop plus the Three.js plasma field. House realities skip this.
+    Loader {
+        id: fieldLoader
+        anchors.fill: parent
+        z: 2
+        active: root.isHermeticMode(root.currentMode)
+        asynchronous: true
+        source: "HermeticField.qml"
+        onLoaded: {
+            if (item) {
+                item.sync(root.currentMode);
+                if (item.setActive) item.setActive(root.isActiveScreen);
+            }
+        }
+    }
+
     // ── 7B. Dynamic 3D Interactive Scene Canvas (0.42x GPU-Scaled Transparent Overlay) ──
     Canvas {
         id: sceneCanvas
@@ -1406,6 +1444,8 @@ WallpaperItem {
             ctx.lineCap = "butt";
             ctx.lineJoin = "miter";
 
+            var hermeticRoom = root.isHermeticMode(mode);
+            if (!hermeticRoom) {
             // ════════════════════════════════════════════════════════════════
             // PASS 2: MODE-EXCLUSIVE DYNAMIC 3D WORLD ARCHITECTURE
             // ════════════════════════════════════════════════════════════════
@@ -2285,6 +2325,7 @@ WallpaperItem {
                 }
             }
 
+            }
             // ════════════════════════════════════════════════════════════════
             // PASS 7: INTERACTIVE CURSOR RETICLE, COMET TRAIL & SHOCKWAVE RINGS
             // ════════════════════════════════════════════════════════════════
@@ -2308,7 +2349,7 @@ WallpaperItem {
                 ctx.lineWidth = (2.4 * vortexBurst) * sc;
                 ctx.strokeStyle = pal.spec55;
                 ctx.beginPath();
-                ctx.arc(centerX, zBobY, vRad, 0, Math.PI * 2.0);
+                ctx.arc(centerX, (typeof zBobY === "number" ? zBobY : centerY), vRad, 0, Math.PI * 2.0);
                 ctx.stroke();
             }
 
@@ -2458,12 +2499,13 @@ WallpaperItem {
         font.family: "monospace"
         font.pixelSize: Math.max(8, Math.round(9.5 * sc))
         renderType: Text.QtRendering
-        visible: root.width >= 64 && root.height >= 64
+        visible: root.width >= 64 && root.height >= 64 && !root.isHermeticMode(root.currentMode)
         z: 10
     }
 
     // ── 8. Non-Intrusive Local Desktop Hover & Click Tracking ───────────────
     MouseArea {
+        z: 30
         anchors.fill: parent
         hoverEnabled: true
         acceptedButtons: Qt.LeftButton | Qt.RightButton
@@ -2472,6 +2514,10 @@ WallpaperItem {
             root.rawMouseX = mouse.x;
             root.rawMouseY = mouse.y;
             root.lastLocalMouseTime = Date.now();
+            if (!root.isActiveScreen) {
+                root.isActiveScreen = true;
+                if (fieldLoader.item && fieldLoader.item.setActive) fieldLoader.item.setActive(true);
+            }
             mouse.accepted = false;
         }
 
@@ -2479,6 +2525,10 @@ WallpaperItem {
             root.rawMouseX = mouse.x;
             root.rawMouseY = mouse.y;
             root.lastLocalMouseTime = Date.now();
+            if (!root.isActiveScreen) {
+                root.isActiveScreen = true;
+                if (fieldLoader.item && fieldLoader.item.setActive) fieldLoader.item.setActive(true);
+            }
             root.cursorActivity = 1.0;
             root.spawnShockwave(mouse.x, mouse.y, 1.25);
             mouse.accepted = false;
@@ -2592,9 +2642,13 @@ WallpaperItem {
                             if (data && data.mode) {
                                 root.applyModeSwitch(data.mode);
                             }
-                            if (!localFresh && data && typeof data.x === "number" && typeof data.y === "number" && root.width > 0 && root.height > 0) {
-                                var lx = ((data.x % root.width) + root.width) % root.width;
-                                var ly = ((data.y % root.height) + root.height) % root.height;
+                            if (data && typeof data.x === "number" && typeof data.y === "number") {
+                                root.updateActiveFromGlobal(data.x, data.y);
+                            }
+                            if (!localFresh && root.isActiveScreen && data && typeof data.x === "number" && typeof data.y === "number" && root.width > 0 && root.height > 0) {
+                                var origin = root.mapToGlobal(0, 0);
+                                var lx = data.x - origin.x;
+                                var ly = data.y - origin.y;
                                 if (Math.abs(lx - root.rawMouseX) > 2.0 || Math.abs(ly - root.rawMouseY) > 2.0) {
                                     root.cursorActivity = Math.max(root.cursorActivity, 0.14);
                                 }
@@ -2612,8 +2666,8 @@ WallpaperItem {
     // ── 10. Adaptive Zero-GC Physics & Frame Scheduler ──────────────────────
     Timer {
         id: frameTimer
-        interval: (root.cursorActivity > 0.28 || root.modeMorph < 1.0) ? 75 : 185
-        running: true
+        interval: !root.isActiveScreen ? 1000 : ((root.cursorActivity > 0.28 || root.modeMorph < 1.0) ? 75 : 185)
+        running: root.isActiveScreen || root.backdropDirty || root.modeMorph < 1.0
         repeat: true
 
         onTriggered: {
@@ -2647,6 +2701,9 @@ WallpaperItem {
             var damp = 1.0 - Math.exp(-14.0 * dt);
             root.smoothMouseX += (root.rawMouseX - root.smoothMouseX) * damp;
             root.smoothMouseY += (root.rawMouseY - root.smoothMouseY) * damp;
+            if (root.isHermeticMode(root.currentMode) && fieldLoader.item && root.width > 8 && (root.frameTickCount & 1) === 0) {
+                fieldLoader.item.pointer(root.smoothMouseX / root.width, root.smoothMouseY / root.height);
+            }
 
             var dx = root.smoothMouseX - root.prevSmoothX;
             var dy = root.smoothMouseY - root.prevSmoothY;
@@ -2716,7 +2773,7 @@ WallpaperItem {
             }
 
             if (root.backdropDirty) backdropCanvas.requestPaint();
-            sceneCanvas.requestPaint();
+            if (!root.isHermeticMode(root.currentMode)) sceneCanvas.requestPaint();
         }
     }
 

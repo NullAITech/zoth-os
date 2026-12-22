@@ -42,7 +42,7 @@ DEFAULT_VAELOR_RPC = os.environ.get("VAELOR_RPC_URL", "http://127.0.0.1:8140")
 DEFAULT_NEURO_RPC = os.environ.get("NEURO_MEMORY_URL", "http://127.0.0.1:8094")
 VAELOR_STATE_PATH = Path(os.environ.get(
     "VAELOR_STATE_FILE",
-    str(Path.home() / "NullAITech" / "vaelor-network" / "data" / "vaelor_lattice_state.json")
+    str(Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "vaelor-network" / "data" / "vaelor_lattice_state.json")
 ))
 
 

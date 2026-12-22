@@ -8,7 +8,7 @@ socket: "~/.hermes/gateway.sock"
 subsystem: "Autonomous Agent Gateway"
 status: "active"
 health_url: "http://127.0.0.1:<discovered-port>/api/health"
-repo: "~/NullAITech/hermes-zoth"
+repo: "/opt/hermes-zoth"
 optional: false
 ---
 
@@ -25,8 +25,8 @@ Hermes Agent Gateway — User Systemd Daemon (`hermes-gateway.service`)
   - `GET /api/studio/hermes/status`
   - `POST /api/studio/hermes/analyze`
   - Wired into `/api/studio/status`, `/api/studio/connectors`, `/api/studio/fleet`, `/workstations/connectors`, and `/workstations/mission-control`
-- **CLI Wrapper:** `/usr/local/bin/hermes-gateway` & `~/.local/bin/hermes-gateway` (4-way parity with `~/NullAITech/hermes-zoth/bin/hermes-gateway`)
-- **Opt-In Maintenance Runbook:** `~/NullAITech/zoth-os/docs/HERMES_GATEWAY_MAINTENANCE.md`
+- **CLI Wrapper:** `/usr/local/bin/hermes-gateway` & `~/.local/bin/hermes-gateway` (4-way parity with `/opt/hermes-zoth/bin/hermes-gateway`)
+- **Opt-In Maintenance Runbook:** `/opt/zoth-os/docs/HERMES_GATEWAY_MAINTENANCE.md`
 
 ## Safe Read-Only Operator Commands
 

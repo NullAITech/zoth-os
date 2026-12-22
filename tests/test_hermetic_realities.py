@@ -96,6 +96,21 @@ def test_wallpaper_and_switcher_name_every_reality():
     mode = MODE.read_text(encoding="utf-8")
     daemon = DAEMON.read_text(encoding="utf-8")
     assert "function paintHermeticScene" in qml
+    assert "function isHermeticMode" in qml
+    assert "hermetic room owns this frame" in qml
+    assert 'source: "HermeticField.qml"' in qml
+    field = QML.parent / "field" / "field.js"
+    page = field.read_text(encoding="utf-8")
+    assert "THREE.VideoTexture" in page
+    assert "rain" in page
+    assert "braille" in page
+    assert "ascii" in page
+    videos = QML.parent / "field" / "videos"
+    for room in EXPECTED:
+        clip = videos / f"{room}.mp4"
+        assert clip.is_file()
+        assert clip.stat().st_size > 100_000
+        assert f"{room}:" in page
     assert "id: askPlate" in qml
     assert "submitRealityPrompt" in qml
     assert "http://127.0.0.1:9989/reality" in qml

@@ -57,7 +57,7 @@ cli_shot: "audiocipher-stego-engine_04_tui_bfsk_modem_morse_and_json.jpg"
 ## Complete 12-Step Developer & User Walkthrough Gallery
 
 ### Step 1/12 — Developer Perspective: DSP/Crypto Source Modules & Pytest Suite (`66 passed`)
-- **Action**: Inspect `~/NullAITech/audiocipher-stego-engine/src/audiocipher_stego_engine/` (`acoustic_modem.py`, `crypto_core.py`, `spectrogram.py`, `steganalysis.py`, `stego_engine.py`, `wav_codec.py`, `mcp_server.py`) and run `pytest -v tests` (66/66 tests passing).
+- **Action**: Inspect `/opt/audiocipher-stego-engine/src/audiocipher_stego_engine/` (`acoustic_modem.py`, `crypto_core.py`, `spectrogram.py`, `steganalysis.py`, `stego_engine.py`, `wav_codec.py`, `mcp_server.py`) and run `pytest -v tests` (66/66 tests passing).
 ![[audiocipher-stego-engine_01_dev_install_and_pytest.jpg]]
 
 ### Step 2/12 — End-User Perspective: Global Binary Resolution, Diagnostic Doctor, Self-Test & CLI Help
@@ -110,7 +110,7 @@ cli_shot: "audiocipher-stego-engine_04_tui_bfsk_modem_morse_and_json.jpg"
 
 ```bash
 # 1. Developer Pytest Suite (66 tests)
-pytest -v ~/NullAITech/audiocipher-stego-engine/tests
+pytest -v /opt/audiocipher-stego-engine/tests
 
 # 2. Diagnostics & Internal Self-Verification
 audiocipher-stego-engine doctor

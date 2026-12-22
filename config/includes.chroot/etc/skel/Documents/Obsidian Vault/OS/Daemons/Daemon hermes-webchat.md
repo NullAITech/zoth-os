@@ -7,7 +7,7 @@ port: "8178 (Tailscale 100.x)"
 subsystem: "Tailnet Agent Console"
 status: "active"
 health_url: "http://<tailnet-ip>:8178/api/health"
-repo: "~/NullAITech/hermes-webchat"
+repo: "/opt/hermes-webchat"
 optional: false
 ---
 
@@ -24,7 +24,7 @@ Hermes WebChat (`Zoth Console` v2.1.0) — Tailnet-Only User Systemd Daemon (`zo
   - `GET /api/studio/status` (`services.hermesWebchat`)
   - `GET /api/studio/connectors` (`bridges` entry `hermes-webchat`, port `8178`)
   - `GET /api/studio/fleet` (`hermes-webchat`, port `8178`)
-- **CLI Wrapper:** `/usr/local/bin/hermes-webchat` & `~/.local/bin/hermes-webchat` (4-way parity with `~/NullAITech/hermes-webchat/bin/hermes-webchat` and ZothOS chroot)
+- **CLI Wrapper:** `/usr/local/bin/hermes-webchat` & `~/.local/bin/hermes-webchat` (4-way parity with `/opt/hermes-webchat/bin/hermes-webchat` and ZothOS chroot)
 
 ## Safe Read-Only Operator Commands
 
@@ -43,7 +43,7 @@ Apply permission tightening and the `%h`-portable hardened unit during a planned
 ```bash
 chmod 0700 ~/.config/zoth-webchat ~/.hermes/webchat
 chmod 0600 ~/.config/zoth-webchat/token ~/.hermes/webchat/history.jsonl
-cp ~/NullAITech/zoth-os/config/includes.chroot/etc/systemd/user/zoth-webchat.service \
+cp /opt/zoth-os/config/includes.chroot/etc/systemd/user/zoth-webchat.service \
    ~/.config/systemd/user/zoth-webchat.service
 systemctl --user daemon-reload
 systemctl --user restart zoth-webchat.service

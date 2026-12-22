@@ -6,7 +6,7 @@ local_port: 8148
 studio_route: http://127.0.0.1:3000/tools/pixel-cast
 standalone_url: http://127.0.0.1:8148
 cli_binary: /usr/local/bin/pixel-cast
-repo_path: ~/NullAITech/pixel-cast
+repo_path: /opt/pixel-cast
 test_status: PASS (12-Step Gallery Verified)
 zero_paywalls: true
 updated_at: '2026-10-31'
@@ -23,7 +23,7 @@ tags:
 ## Part 1: Developer Perspective — Architecture, Unit Tests & REST API Contracts
 
 ### Step 1: Repository Architecture & Global ZothOS Binary Installation
-Developers inspecting `~/NullAITech/pixel-cast` can review the core Tailscale/ADB/Scrcpy manager (`src/pixel_cast/core.py`), the FastAPI + WebSocket server (`src/pixel_cast/server.py`), and the global CLI binary (`bin/pixel-cast` linked to `/usr/local/bin/pixel-cast`).
+Developers inspecting `/opt/pixel-cast` can review the core Tailscale/ADB/Scrcpy manager (`src/pixel_cast/core.py`), the FastAPI + WebSocket server (`src/pixel_cast/server.py`), and the global CLI binary (`bin/pixel-cast` linked to `/usr/local/bin/pixel-cast`).
 
 ![Step 01 — Developer Repo & Architecture](~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/pixel-cast/pixel-cast_01_dev_repo_and_install.jpg)
 

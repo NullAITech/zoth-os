@@ -53,7 +53,7 @@ yara-sigma-forge --entropy /path/to/binary
 yara-sigma-forge --scan "POST /index.php?%ADd+allow_url_include=1"
 
 # Launch sovereign web workstation daemon
-python3 ~/NullAITech/yara-sigma-forge/server.py --port 8133
+python3 /opt/yara-sigma-forge/server.py --port 8133
 ```
 
 ---

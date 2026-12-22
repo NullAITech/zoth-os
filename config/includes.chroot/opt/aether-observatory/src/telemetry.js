@@ -10,7 +10,15 @@ import { promisify } from 'node:util';
 
 const execFileAsync = promisify(execFile);
 
-export const NULLAI_ROOT = process.env.NULLAI_ROOT || path.join(os.homedir(), 'NullAITech');
+function productRoot() {
+  if (process.env.NULLAI_ROOT) return process.env.NULLAI_ROOT;
+  const dev = (process.env.ZOTH_SRC_ROOT || process.env.ZOTH_DEV_ROOT || '/mnt/zoth-dev').trim() || '/mnt/zoth-dev';
+  if (fs.existsSync(path.join(dev, 'zoth-studio-v2'))) return dev;
+  if (fs.existsSync('/opt/zoth-studio-v2')) return '/opt';
+  return '/opt/zoth';
+}
+
+export const NULLAI_ROOT = productRoot();
 const TOOLS_DATA = path.join(NULLAI_ROOT, 'zoth-studio-v2/src/data/toolsData.js');
 
 // ---------- helpers ----------

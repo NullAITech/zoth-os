@@ -34,7 +34,7 @@ _SELF_ROOT = Path(__file__).resolve().parent.parent
 _CANDIDATES = [
     _SELF_ROOT,
     Path("/opt/ghidra-mcp-bridge"),
-    Path.home() / "NullAITech" / "ghidra-mcp-bridge",
+    Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "ghidra-mcp-bridge",
 ]
 REPO_DIR = Path("/opt/ghidra-mcp-bridge")
 for _cand in _CANDIDATES:

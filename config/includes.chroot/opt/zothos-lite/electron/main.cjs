@@ -13,7 +13,7 @@ app.commandLine.appendSwitch('ozone-platform', 'x11');
 
 const IS_SMOKE = process.argv.includes('--smoke-test');
 const TOOL_ID = "zothos-lite";
-const TOOL_NAME = "ZothOS-Lite v1.2 Amnesic Monotone OS";
+const TOOL_NAME = "ZothOS-Lite v1.3 Amnesic Monotone OS";
 const BACKEND_PORT = Number(process.env.PORT || 8145);
 const BACKEND_URL = `http://127.0.0.1:${BACKEND_PORT}`;
 

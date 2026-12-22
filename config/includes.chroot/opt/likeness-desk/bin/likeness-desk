@@ -36,7 +36,7 @@ def resolve_repo_dir() -> Path:
     if env_dir:
         candidates.append(Path(env_dir).expanduser())
     candidates.extend([
-        Path.home() / "NullAITech" / "likeness-desk",
+        Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "likeness-desk",
         Path("/opt/likeness-desk"),
         Path(__file__).resolve().parents[1],
     ])

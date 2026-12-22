@@ -13,7 +13,7 @@ aliases: ["konsole-relay", "CLI konsole-relay"]
 The portable wrapper script resolves `$HOME/konsole-relay/konsole_relay.py` first and falls back to `/opt/konsole-relay/konsole_relay.py`, installed bit-identically at:
 
 1. `~/konsole-relay/konsole-relay`
-2. `~/NullAITech/zoth-os/config/includes.chroot/usr/local/bin/konsole-relay`
+2. `/opt/zoth-os/config/includes.chroot/usr/local/bin/konsole-relay`
 3. `~/.local/bin/konsole-relay`
 4. `/usr/local/bin/konsole-relay`
 

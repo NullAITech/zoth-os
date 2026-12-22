@@ -3,7 +3,7 @@
 import os as _z_os, sys as _z_sys, shutil as _z_sh, subprocess as _z_sp
 if '--electron' in _z_sys.argv[1:] or (_z_sys.argv[1:] and _z_sys.argv[1] in ('desktop', 'electron')):
     _z_rem = [a for a in _z_sys.argv[1:] if a not in ('--electron', 'desktop', 'electron')]
-    _z_rdir = _z_os.path.expanduser('~/NullAITech/pixel-cast')
+    _z_rdir = next((p for p in (_z_os.path.join((_z_os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'pixel-cast'), '/opt/pixel-cast', '/opt/zoth/pixel-cast') if _z_os.path.exists(p)), '/opt/pixel-cast')
     _z_el = _z_sh.which('electron') or '/usr/local/bin/electron'
     _z_sys.exit(_z_sp.run([_z_el, _z_os.path.join(_z_rdir, 'electron', 'main.cjs')] + _z_rem, cwd=_z_rdir).returncode)
 if '--tui' in _z_sys.argv[1:] or (_z_sys.argv[1:] and _z_sys.argv[1] == 'tui'):
@@ -23,7 +23,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_DIR = SCRIPT_DIR.parent
 SRC_DIR = PROJECT_DIR / "src"
 if not (SRC_DIR / "pixel_cast").exists():
-    for _cand in (Path.home() / "NullAITech" / "pixel-cast", Path("/opt/pixel-cast")):
+    for _cand in (Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "pixel-cast", Path("/opt/pixel-cast")):
         if (_cand / "src" / "pixel_cast").exists():
             PROJECT_DIR = _cand
             SRC_DIR = PROJECT_DIR / "src"

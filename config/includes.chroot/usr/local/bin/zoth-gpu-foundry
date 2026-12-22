@@ -2,7 +2,7 @@
 """⚡ ZOTH GPU FOUNDRY — Local-to-A100 (80GB HBM2e) Autonomous Orchestrator & Process Recorder
 Engineered by 1nc0gn30 • NullAI Platform
 =============================================================================
-Pipes ~/NullAITech (99 repositories) to the remote NVIDIA A100 80GB PCIe server:
+Pipes /opt (99 repositories) to the remote NVIDIA A100 80GB PCIe server:
   • Local :8188  -> Remote ComfyUI (FLUX.1-schnell FP8/BF16 4K Hero & OG Engine)
   • Local :18000 -> Remote Ollama A100 (Qwen2.5-Coder-32B UI/Shader Architect)
   • Local :8085  -> Remote 3D GLB & Motion Foundry (Watertight PBR .glb Meshes)
@@ -22,7 +22,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-FOUNDRY_DIR = Path.home() / "NullAITech" / "zoth-gpu-foundry"
+FOUNDRY_DIR = Path((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "zoth-gpu-foundry"
 PUBLIC_DIR = FOUNDRY_DIR / "public"
 NULLAI_ROOT = Path.home() / "NullAITech"
 MANIFEST_PATH = FOUNDRY_DIR / "repo_manifest_72.json"
@@ -60,7 +60,7 @@ def resolve_archetype(repo_name: str) -> tuple[str, str, str]:
 
 
 def build_manifest() -> Dict[str, Any]:
-    """Scan ~/NullAITech and generate deterministic A100 80GB GPU creative briefs for every repo."""
+    """Scan /opt and generate deterministic A100 80GB GPU creative briefs for every repo."""
     repos = []
     for d in sorted(NULLAI_ROOT.iterdir()):
         if not d.is_dir() or d.name.startswith(".") or d.name == "zoth-gpu-foundry":
@@ -490,7 +490,7 @@ def check_tunnel_status() -> Dict[str, Any]:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Zoth GPU Foundry — A100 (80GB) Autonomous Pipeline & Process Recorder")
-    parser.add_argument("--build-manifest", action="store_true", help="Generate repo_manifest_72.json for all repos in ~/NullAITech")
+    parser.add_argument("--build-manifest", action="store_true", help="Generate repo_manifest_72.json for all repos in /opt")
     parser.add_argument("--status", action="store_true", help="Check SSH tunnel & remote A100 80GB service health (:8188, :18000, :8085)")
     parser.add_argument("--dry-run", action="store_true", help="Preview execution schedule and per-repo deliverables")
     parser.add_argument("--run-all", action="store_true", help="Execute autonomous GPU asset & UI upgrade loop across all 99 repos")

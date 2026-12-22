@@ -18,7 +18,7 @@ tags: [android-apk, mobile, wear-os, zothbot, fdroid, play-store]
 
 # ⌚ Zoth-Bot Wear OS (`com.nullai.zothbot`)
 
-- **Source**: `~/NullAITech/zoth-bot/wear`
+- **Source**: `/opt/zoth-bot/wear`
 - **APK Binary**: `~/Documents/Archives/zoth-bot-wear.apk` (`169 KB`, SHA-256: `6ee6d02a9cf3dd59573f7c96777e7f2ee69274fc3d373f3a3c5e4d5f8cded641`)
 - **Permissions**: `INTERNET`, `RECORD_AUDIO` (`android.hardware.type.watch`).
 - **Release Checklist**:

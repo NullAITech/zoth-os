@@ -19,13 +19,13 @@ VERSION = "2.6.0"
 
 def _resolve_repo_dir() -> str:
     for path in (
-        os.path.expanduser("~/NullAITech/agent-flight-recorder"),
+        next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "agent-flight-recorder"), "/opt/agent-flight-recorder", "/opt/zoth/agent-flight-recorder") if os.path.exists(p)), "/opt/agent-flight-recorder"),
         "/opt/agent-flight-recorder",
         os.path.abspath(os.path.join(os.path.dirname(os.path.realpath(__file__)), "..")),
     ):
         if os.path.isdir(os.path.join(path, "src", "agent_flight_recorder")):
             return path
-    return os.path.expanduser("~/NullAITech/agent-flight-recorder")
+    return next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "agent-flight-recorder"), "/opt/agent-flight-recorder", "/opt/zoth/agent-flight-recorder") if os.path.exists(p)), "/opt/agent-flight-recorder")
 
 
 REPO_DIR = _resolve_repo_dir()

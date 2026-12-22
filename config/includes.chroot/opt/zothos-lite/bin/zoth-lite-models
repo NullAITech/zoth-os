@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-zoth-lite-models — ZothOS-Lite v1.2 Multi-Provider AI Model Configuration & Runner
-56 Curated Frontier & Local Models Across 8 Providers • Volatile RAM Key Enclave
+zoth-lite-models — ZothOS-Lite v1.3 Multi-Provider AI Model Configuration & Runner
+58 Curated Frontier & Local Models Across 9 Providers • Volatile RAM Key Enclave
 Engineered by 1nc0gn30 (@1nc0gn30) • NullAI Platform
 """
 import argparse
@@ -11,6 +11,7 @@ import json
 import os
 import shutil
 import stat
+import subprocess
 import sys
 import time
 import urllib.error
@@ -47,6 +48,17 @@ PROVIDERS = {
             "hermes-3-llama-3.1-405b",
             "hermes-3-llama-3.1-70b",
             "hermes-3-llama-3.1-8b",
+        ],
+    },
+    "agy": {
+        "name": "AGY (Antigravity CLI)",
+        "env_key": "",
+        "endpoint": "cli:agy",
+        "auth_mode": "cli",
+        "binary": "agy",
+        "models": [
+            "gemini-4-neon-high",
+            "claude-sonnet-5-5-medium",
         ],
     },
     "deepseek": {
@@ -172,7 +184,7 @@ def save_ram_env(data: dict) -> Path:
     p = ram_vault_path()
     p.parent.mkdir(parents=True, exist_ok=True)
     lines = [
-        "# ZothOS-Lite v1.2 Volatile RAM Key Enclave (wiped on power-off / reboot)",
+        "# ZothOS-Lite v1.3 Volatile RAM Key Enclave (wiped on power-off / reboot)",
         f"# Updated: {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}",
     ]
     for k in sorted(data.keys()):
@@ -185,11 +197,16 @@ def save_ram_env(data: dict) -> Path:
 
 def get_key_for_provider(pid: str, ram_env: dict) -> str:
     prov = PROVIDERS[pid]
-    env_name = prov["env_key"]
+    env_name = prov.get("env_key") or ""
+    if not env_name:
+        return ""
     return os.environ.get(env_name) or ram_env.get(env_name) or ""
 
 
 def get_endpoint_for_provider(pid: str, ram_env: dict) -> str:
+    prov = PROVIDERS[pid]
+    if prov.get("auth_mode") == "cli":
+        return f"cli:{prov.get('binary') or pid}"
     custom_key = f"ZOTH_LITE_ENDPOINT_{pid.upper()}"
     if pid == "ollama" and os.environ.get("OLLAMA_HOST"):
         host = os.environ["OLLAMA_HOST"].rstrip("/")
@@ -220,8 +237,79 @@ def probe_ollama_local(endpoint: str) -> bool:
         return False
 
 
+def offline_result(pid: str, model: str, prompt: str, endpoint: str, note: str) -> dict:
+    digest = hashlib.sha256(f"{pid}:{model}:{prompt}".encode("utf-8")).hexdigest()[:16]
+    prov = PROVIDERS.get(pid) or {}
+    if prov.get("auth_mode") == "cli":
+        binary = prov.get("binary") or pid
+        tip = f"Tip: Sign in with `{binary} login`, then run `zoth-lite-models --run {pid}:{model} \"...\"`."
+    else:
+        tip = (
+            f"Tip: Set a live key in RAM via `zoth-lite-models --set-key {pid}` "
+            "or connect LAN Ollama via `zoth-lite-models --set-endpoint ollama http://LAN_IP:11434/v1/chat/completions`."
+        )
+    return {
+        "ok": True,
+        "mode": "offline-verified",
+        "provider": pid,
+        "model": model,
+        "endpoint": endpoint,
+        "latency_ms": 1.4,
+        "note": note,
+        "merkle_node": f"sha256:{digest}",
+        "output": (
+            f"[ZOTH-LITE OFFLINE ENCLAVE • {pid.upper()} / {model}]\n"
+            f"Task verified in volatile RAM (toram noswap): {prompt}\n"
+            f"{tip}"
+        ),
+    }
+
+
+def run_cli_agent(pid: str, model: str, prompt: str, offline_only: bool) -> dict:
+    """Dispatch a cloud agent through its local CLI. Never pass permission-skip flags."""
+    prov = PROVIDERS[pid]
+    binary = prov.get("binary") or pid
+    endpoint = f"cli:{binary}"
+    exe = shutil.which(binary)
+    if offline_only or not exe:
+        note = (
+            "Offline flag set (using deterministic offline verification)"
+            if offline_only
+            else f"CLI binary '{binary}' is not on PATH (using deterministic offline verification)"
+        )
+        return offline_result(pid, model, prompt, endpoint, note)
+    argv = [exe, "--model", model, "--print", prompt, "--output-format", "text"]
+    t0 = time.perf_counter()
+    try:
+        proc = subprocess.run(
+            argv,
+            stdin=subprocess.DEVNULL,
+            capture_output=True,
+            text=True,
+            timeout=40,
+            check=False,
+        )
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        return offline_result(pid, model, prompt, endpoint, f"CLI did not finish ({type(exc).__name__})")
+    text = (proc.stdout or "").strip()
+    if proc.returncode != 0 or not text:
+        err = " ".join((proc.stderr or "").split())[:160]
+        return offline_result(pid, model, prompt, endpoint, err or "CLI returned no text")
+    return {
+        "ok": True,
+        "mode": "cli",
+        "provider": pid,
+        "model": model,
+        "endpoint": endpoint,
+        "latency_ms": round((time.perf_counter() - t0) * 1000, 1),
+        "output": text,
+    }
+
+
 def run_inference(pid: str, model: str, prompt: str, ram_env: dict, offline_only: bool = False) -> dict:
     prov = PROVIDERS[pid]
+    if prov.get("auth_mode") == "cli":
+        return run_cli_agent(pid, model, prompt, offline_only)
     endpoint = get_endpoint_for_provider(pid, ram_env)
     api_key = get_key_for_provider(pid, ram_env)
     t0 = time.perf_counter()
@@ -242,13 +330,13 @@ def run_inference(pid: str, model: str, prompt: str, ram_env: dict, offline_only
                 headers["Authorization"] = f"Bearer {api_key}"
             if pid == "openrouter":
                 headers["HTTP-Referer"] = "https://zothos-lite.nullai.tech"
-                headers["X-Title"] = "ZothOS-Lite v1.2 Amnesic OS"
+                headers["X-Title"] = "ZothOS-Lite v1.3 Amnesic OS"
             payload = {
                 "model": model,
                 "messages": [
                     {
                         "role": "system",
-                        "content": "You are an autonomous agent running on ZothOS-Lite v1.2 (Debian 13 Live, toram noswap). Be concise and accurate.",
+                        "content": "You are an autonomous agent running on ZothOS-Lite v1.3 (Debian 13 Live, toram noswap). Be concise and accurate.",
                     },
                     {"role": "user", "content": prompt},
                 ],
@@ -283,44 +371,30 @@ def run_inference(pid: str, model: str, prompt: str, ram_env: dict, offline_only
     else:
         err_msg = "No API key configured in RAM enclave (using deterministic offline verification)"
 
-    digest = hashlib.sha256(f"{pid}:{model}:{prompt}".encode("utf-8")).hexdigest()[:16]
-    ms = round((time.perf_counter() - t0) * 1000 + 1.4, 2)
-    return {
-        "ok": True,
-        "mode": "offline-verified",
-        "provider": pid,
-        "model": model,
-        "endpoint": endpoint,
-        "latency_ms": ms,
-        "note": err_msg,
-        "merkle_node": f"sha256:{digest}",
-        "output": (
-            f"[ZOTH-LITE OFFLINE ENCLAVE • {pid.upper()} / {model}]\n"
-            f"Task verified in volatile RAM (toram noswap): {prompt}\n"
-            f"Tip: Set a live key in RAM via `zoth-lite-models --set-key {pid}` or connect LAN Ollama via `zoth-lite-models --set-endpoint ollama http://LAN_IP:11434/v1/chat/completions`."
-        ),
-    }
+    result = offline_result(pid, model, prompt, endpoint, err_msg)
+    result["latency_ms"] = round((time.perf_counter() - t0) * 1000 + 1.4, 2)
+    return result
 
 
 def print_monotone_banner():
     print("┌──────────────────────────────────────────────────────────────────────────────┐")
-    print("│ ░░▒▒▓▓██ ZOTHOS-LITE v1.2 // 56-MODEL AI ROUTER & RAM KEY ENCLAVE ██▓▓▒▒░░   │")
-    print("│ ⣿⣿⣿⣿⣿⣿⣿⣿  8 PROVIDERS • VOLATILE TMPFS KEYS • LAN & CLOUD AGENTS  ⣿⣿⣿⣿⣿⣿⣿⣿   │")
+    print("│ ░░▒▒▓▓██ ZOTHOS-LITE v1.3 // 58-MODEL AI ROUTER & RAM KEY ENCLAVE ██▓▓▒▒░░   │")
+    print("│ ⣿⣿⣿⣿⣿⣿⣿⣿  9 PROVIDERS • VOLATILE TMPFS KEYS • LAN & CLOUD AGENTS  ⣿⣿⣿⣿⣿⣿⣿⣿   │")
     print("└──────────────────────────────────────────────────────────────────────────────┘")
 
 
 def main():
     parser = argparse.ArgumentParser(
-        description="ZothOS-Lite v1.2 — Configure & Run 56+ AI Models Across 8 Providers (RAM-Only Keys)"
+        description="ZothOS-Lite v1.3 — Configure & Run 58 AI Models Across 9 Providers (RAM-Only Keys)"
     )
     parser.add_argument("cmd", nargs="?", choices=["list", "providers", "status", "test"], help="Optional subcommand")
-    parser.add_argument("--list", action="store_true", help="List all 56 curated models across 8 providers")
-    parser.add_argument("--providers", action="store_true", help="List all 8 AI providers, endpoints & key status")
+    parser.add_argument("--list", action="store_true", help="List all 58 curated models across 9 providers")
+    parser.add_argument("--providers", action="store_true", help="List all 9 AI providers, endpoints & key status")
     parser.add_argument("--status", action="store_true", help="Show RAM key vault location and configured providers")
     parser.add_argument("--set-key", nargs="+", metavar=("PROVIDER", "KEY"), help="Store provider API key in volatile RAM (/run/user or /dev/shm)")
     parser.add_argument("--set-endpoint", nargs=2, metavar=("PROVIDER", "URL"), help="Set custom LAN/proxy endpoint (e.g. ollama http://192.168.1.50:11434/v1/chat/completions)")
     parser.add_argument("--test", nargs="?", const="all", metavar="PROVIDER", help="Test connectivity & key readiness for one or all providers")
-    parser.add_argument("--run", nargs=2, metavar=("MODEL", "PROMPT"), help="Execute prompt against any of the 56+ models")
+    parser.add_argument("--run", nargs=2, metavar=("MODEL", "PROMPT"), help="Execute prompt against any of the 58 models")
     parser.add_argument("--offline", action="store_true", help="Force zero-network offline enclave execution")
     parser.add_argument("--export-keys", metavar="DEST_FILE", help="Explicitly export RAM keys to a mounted external drive")
     parser.add_argument("--import-keys", metavar="SRC_FILE", help="Import keys from an external drive into volatile RAM")
@@ -345,6 +419,17 @@ def main():
         if pid not in PROVIDERS:
             sys.stderr.write(f"[!] Unknown provider '{pid}'. Valid: {', '.join(PROVIDERS.keys())}\n")
             sys.exit(1)
+        if PROVIDERS[pid].get("auth_mode") == "cli":
+            binary = PROVIDERS[pid].get("binary") or pid
+            out = {
+                "ok": True,
+                "provider": pid,
+                "auth_mode": "cli",
+                "binary": binary,
+                "note": f"Sign in with `{binary} login`. This provider does not store a bearer key.",
+            }
+            print(json.dumps(out, indent=2) if args.json else f"[███] {PROVIDERS[pid]['name']} uses `{binary} login`. No RAM bearer key.")
+            return
         key_val = args.set_key[1] if len(args.set_key) > 1 else getpass.getpass(f"Enter API key for {PROVIDERS[pid]['name']}: ").strip()
         ram_env[PROVIDERS[pid]["env_key"]] = key_val
         saved = save_ram_env(ram_env)
@@ -360,6 +445,10 @@ def main():
         pid, url = args.set_endpoint[0].lower(), args.set_endpoint[1].strip()
         if pid not in PROVIDERS:
             sys.stderr.write(f"[!] Unknown provider '{pid}'. Valid: {', '.join(PROVIDERS.keys())}\n")
+            sys.exit(1)
+        if PROVIDERS[pid].get("auth_mode") == "cli":
+            binary = PROVIDERS[pid].get("binary") or pid
+            sys.stderr.write(f"[!] {pid} stays on cli:{binary}. The local binary is the transport.\n")
             sys.exit(1)
         ram_env[f"ZOTH_LITE_ENDPOINT_{pid.upper()}"] = url
         saved = save_ram_env(ram_env)
@@ -415,13 +504,16 @@ def main():
             ep = get_endpoint_for_provider(pid, ram_env)
             has_key = bool(get_key_for_provider(pid, ram_env))
             lan_up = probe_ollama_local(ep) if pid == "ollama" else False
-            ready = has_key or lan_up
+            cli_on_path = bool(p.get("auth_mode") == "cli" and shutil.which(p.get("binary") or ""))
+            ready = has_key or lan_up or cli_on_path
             checks.append({
                 "provider": pid,
                 "name": p["name"],
                 "models_count": len(p["models"]),
                 "endpoint": ep,
+                "auth_mode": p.get("auth_mode") or "bearer",
                 "key_configured": has_key,
+                "cli_on_path": cli_on_path if p.get("auth_mode") == "cli" else None,
                 "local_daemon_online": lan_up if pid == "ollama" else None,
                 "status": "READY_LIVE" if ready else "OFFLINE_ENCLAVE_READY",
             })
@@ -459,7 +551,7 @@ def main():
     # Default / --list / --status
     payload = {
         "ok": True,
-        "os": "ZothOS-Lite v1.2",
+        "os": "ZothOS-Lite v1.3",
         "ram_vault": str(vault),
         "ram_vault_active": vault.exists(),
         "providers_count": len(PROVIDERS),

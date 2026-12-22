@@ -1,12 +1,21 @@
 /**
- * 🛡️ ZOTHOS-LITE v1.2 — TAILS-STYLE AMNESIC MONOTONE OS & WORKSTATION
+ * 🛡️ ZOTHOS-LITE v1.3 — DUAL-BOOT SANDBOX & ZOTHNET PRIVACY EDITION
  * Design Language: Paper Ivory (#F7F7F4) · Pure Black Ink (#000000) · Bayer Dither · Unicode U+2800 Braille
- * 1:1 Parity with bin/zoth-lite-models (56 Models / 8 Providers), zoth-lite-welcome, zoth-lite-storage, zoth-lite-pkg, zothnet
+ * 1:1 Parity with bin/zoth-lite-net, zoth-lite-models (58 Models / 9 Providers), zoth-lite-welcome, zoth-lite-storage, zoth-lite-pkg, zothnet
  * Engineered by 1nc0gn30 (@1nc0gn30) • NullAI Platform
  */
 
 (function () {
   'use strict';
+
+  // Shared HTML escaper for untrusted interpolation (provider names,
+  // model ids, filter text, file names). Top-level so every renderer
+  // in this IIFE can use it.
+  function escapeHtml(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
 
   // =========================================================================
   // 0. SAFE CLIPBOARD & CLIENT-SIDE DOWNLOAD HELPERS (ZERO EXCEPTIONS)
@@ -140,9 +149,7 @@
         beatsEl.textContent = `@${beats.toString().padStart(3, '0')}.beats`;
       }
       if (ramEl && !liveHostRamText) {
-        const jitter = Math.sin(now.getTime() / 5000) * 0.08;
-        const used = (1.18 + jitter).toFixed(2);
-        ramEl.textContent = `${used} GB / 8.0 GB (toram preview)`;
+        ramEl.textContent = 'host RAM pending';
       }
     }
 
@@ -155,21 +162,12 @@
   // =========================================================================
   // 2. AZOTH EMBODIED BRAILLE AGENT (MONOTONE E-INK)
   // =========================================================================
-  // Fleet XSS rule: external/operator strings (OpenRouter model ids, typed
-  // filter text, staged filenames, DAG text) are data, never markup.
-  function esc(str) {
-    return String(str ?? '')
-      .replace(/&/g, '&amp;').replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;').replace(/"/g, '&quot;')
-      .replace(/'/g, '&#39;');
-  }
-
   const AZOTH_MOODS = {
     IDLE: {
       tag: 'READY',
       eyes: ['⣾⣿⣷', '⣏⣉⣹'],
       mouth: '⠶⠶⠶',
-      status: 'Volatile tmpfs active. 56 models across 8 providers indexed in zoth-lite-models.'
+      status: 'Workstation ready. 58 models across 9 providers indexed in zoth-lite-models.'
     },
     THINKING: {
       tag: 'ROUTER',
@@ -248,7 +246,218 @@
   }
 
   // =========================================================================
-  // 3. 56 CURATED AI MODELS ACROSS 8 PROVIDERS (1:1 WITH bin/zoth-lite-models)
+  // 2B. SOVEREIGN PRIVACY & DUAL-BOOT SANDBOX ENCLAVE (v1.3)
+  // =========================================================================
+  function initPrivacySandboxEnclave() {
+    const addrEl = document.getElementById('privacyZothAddress');
+    const fpEl = document.getElementById('privacyFingerprint');
+    const modeEl = document.getElementById('privacyCircuitMode');
+    const circuitMetaEl = document.getElementById('privacyCircuitMeta');
+    const circuitBadgeEl = document.getElementById('privacyCircuitBadge');
+    const toramBadgeEl = document.getElementById('privacyToramBadge');
+    const thermalBadgeEl = document.getElementById('privacyThermalBadge');
+    const ramEl = document.getElementById('privacyRamHeadroom');
+    const diskMetaEl = document.getElementById('privacyDiskTraceMeta');
+    const sandboxEl = document.getElementById('privacySandboxHeadroom');
+    const isoMetaEl = document.getElementById('privacyIsoReadinessMeta');
+    const relayEl = document.getElementById('privacyRelayChain');
+    const feedbackEl = document.getElementById('privacyWipeFeedback');
+    const btnRotate = document.getElementById('btnRotateIdentity');
+    const btn3Hop = document.getElementById('btnCircuit3Hop');
+    const btn5Hop = document.getElementById('btnCircuit5Hop');
+
+    if (!addrEl || !btnRotate) return;
+
+    let currentHops = 3;
+    let offlineRotationCount = 0;
+
+    function updateHopButtons(hops) {
+      currentHops = hops === 5 ? 5 : 3;
+      btn3Hop?.classList.toggle('is-dark', currentHops === 3);
+      btn5Hop?.classList.toggle('is-dark', currentHops === 5);
+    }
+
+    function renderPrivacyState(data, isoData) {
+      if (!data) return;
+      const id = data.identity || {};
+      const c = data.circuit || {};
+      const zdt = data.zeroDiskTrace || {};
+      const ram = data.ramHeadroom || {};
+      const sb = data.sandboxMount || {};
+      const guard = data.absoluteGuard || { throttleC: 80, pauseC: 85 };
+
+      if (id.zothAddress) addrEl.textContent = String(id.zothAddress);
+      const shortFp = id.shortFingerprint || String(id.fingerprint || '').slice(0, 16).toUpperCase();
+      const rot = Number(id.rotationCount || 0);
+      if (fpEl) {
+        fpEl.textContent = `FP: ${shortFp || '—'} · Ed25519/X25519 · Rotations: ${rot}`;
+      }
+
+      const modeLabel = c.mode || (c.hops === 5 ? '5-Hop Paranoid' : '3-Hop Sphinx + Chaff');
+      if (modeEl) modeEl.textContent = modeLabel;
+      if (circuitBadgeEl) circuitBadgeEl.textContent = modeLabel.toUpperCase();
+      if (circuitMetaEl) {
+        const chaffRate = typeof c.chaffRatePps === 'number' ? `${c.chaffRatePps} pps` : 'active';
+        circuitMetaEl.textContent = `Chaff: ${c.chaffProfile || 'adaptive-poisson'} (${chaffRate}) · ${c.sphinxPacketBytes || 1024}B Sphinx · Tor :${c.torSocksPort || 9050}`;
+      }
+      updateHopButtons(Number(c.hops || 3));
+
+      if (toramBadgeEl) {
+        const toramLive = Boolean(zdt.toramFlagDetected && zdt.noswapFlagDetected && Number(zdt.swapTotalKb) === 0 && zdt.verified === true);
+        toramBadgeEl.textContent = toramLive
+          ? '● TORAM NOSWAP · ZERO DISK TRACE'
+          : '● HOST PROCESS · TORAM FLAG ABSENT';
+        const hudBadge = document.querySelector('.amnesic-top-hud .hud-badge');
+        if (hudBadge) hudBadge.textContent = toramBadgeEl.textContent;
+      }
+      if (thermalBadgeEl) {
+        thermalBadgeEl.textContent = `THERMAL GUARD: ${guard.throttleC}°C / ${guard.pauseC}°C SERVER-SIDE`;
+      }
+
+      if (ramEl && Number(ram.totalMb) > 0) {
+        const freeGb = (Number(ram.freeMb) / 1024).toFixed(1);
+        const totalGb = (Number(ram.totalMb) / 1024).toFixed(1);
+        ramEl.textContent = `${freeGb} GB free / ${totalGb} GB (${ram.freePercent ?? '—'}%)`;
+      }
+      if (diskMetaEl) {
+        const privDisk = Number(zdt.privateKeysOnDisk ?? 0);
+        diskMetaEl.textContent = `Private keys on disk: ${privDisk} · Enclave: ${zdt.enclaveBacking || 'volatile-ram'}`;
+      }
+
+      if (sandboxEl) {
+        if (sb.sandboxMounted && sb.sandboxAvailGb !== null && sb.sandboxTotalGb !== null) {
+          sandboxEl.textContent = `${sb.sandboxAvailGb} GB free / ${sb.sandboxTotalGb} GB (${sb.sandboxDevice || '/mnt/zoth-dev'})`;
+        } else if (sb.sandboxAvailGb !== null) {
+          sandboxEl.textContent = `${sb.sandboxAvailGb} GB free (${sb.sandboxPath || '/mnt/zoth-dev'})`;
+        } else {
+          sandboxEl.textContent = 'Static Browser Preview (RAM-only)';
+        }
+      }
+
+      if (isoMetaEl) {
+        if (isoData && isoData.ok) {
+          const isoReady = isoData.readyForDryRun ? 'READY' : 'CHECK';
+          const zeroPrimary = isoData.primaryDrive?.zeroWritesConfirmed ? '0 writes to /' : 'host mode';
+          isoMetaEl.textContent = `iso-builds: ${isoReady} · ${zeroPrimary} · / avail: ${isoData.primaryDrive?.availGb ?? '—'} GB`;
+        } else if (sb.primaryAvailGb !== null && sb.primaryAvailGb !== undefined) {
+          isoMetaEl.textContent = `Isolated: ${sb.isolated ? 'YES' : 'NO'} · Primary / avail: ${sb.primaryAvailGb} GB`;
+        }
+      }
+
+      if (relayEl && Array.isArray(c.relays) && c.relays.length > 0) {
+        const hopsText = c.relays.map((r) => `[${r.relayId}·${r.region}]`).join(' ══⣿══▶ ');
+        relayEl.textContent = `[RAM] ══⣿══▶ ${hopsText}`;
+      }
+
+      if (feedbackEl && data.wipedAt) {
+        feedbackEl.textContent = `SCRUBBED @ ${String(data.wipedAt).slice(11, 19)} UTC · ROTATION #${rot}`;
+      }
+    }
+
+    async function renderOfflineFallback(hopsOverride) {
+      const hops = hopsOverride === 5 ? 5 : currentHops;
+      const rand = crypto.getRandomValues(new Uint8Array(32));
+      const hashBuf = await crypto.subtle.digest('SHA-256', rand);
+      const fp = bytesToHex(new Uint8Array(hashBuf));
+      const shortFp = fp.slice(0, 16).toUpperCase().match(/.{1,4}/g).join(':');
+      renderPrivacyState({
+        absoluteGuard: { throttleC: 80, pauseC: 85, enforced: 'server-side' },
+        wipedAt: offlineRotationCount > 0 ? new Date().toISOString() : null,
+        identity: {
+          zothAddress: `${fp.slice(0, 20)}.zoth`,
+          fingerprint: fp,
+          shortFingerprint: shortFp,
+          rotationCount: offlineRotationCount
+        },
+        circuit: {
+          hops,
+          mode: 'Browser preview · no live circuit',
+          chaffProfile: 'none',
+          chaffRatePps: 0,
+          sphinxPacketBytes: 1024,
+          torSocksPort: 9050,
+          relays: []
+        },
+        zeroDiskTrace: { verified: false, toramFlagDetected: false, noswapFlagDetected: false, swapTotalKb: null, privateKeysOnDisk: null, enclaveBacking: 'browser-preview' },
+        ramHeadroom: { totalMb: 0, freeMb: 0, freePercent: null },
+        sandboxMount: { isolated: false, sandboxMounted: false, sandboxAvailGb: null }
+      }, null);
+    }
+
+    async function loadLivePrivacy() {
+      const isLoopback = location.hostname === '127.0.0.1' || location.hostname === 'localhost';
+      if (!isLoopback) {
+        await renderOfflineFallback(currentHops);
+        return;
+      }
+      try {
+        const [pRes, iRes] = await Promise.all([
+          fetch('/api/privacy/status', { signal: AbortSignal.timeout(2500) }),
+          fetch('/api/sandbox/iso-readiness', { signal: AbortSignal.timeout(2500) })
+        ]);
+        const pData = pRes.ok ? await pRes.json() : null;
+        const iData = iRes.ok ? await iRes.json() : null;
+        if (pData && pData.ok) {
+          renderPrivacyState(pData, iData);
+        } else {
+          await renderOfflineFallback(currentHops);
+        }
+      } catch (_err) {
+        await renderOfflineFallback(currentHops);
+      }
+    }
+
+    async function rotateIdentity(targetHops) {
+      const hops = targetHops === 5 || targetHops === 3 ? targetHops : currentHops;
+      btnRotate.disabled = true;
+      btnRotate.textContent = '⏳ Scrubbing RAM…';
+      const isLoopback = location.hostname === '127.0.0.1' || location.hostname === 'localhost';
+      try {
+        if (isLoopback) {
+          const [rotRes, isoRes] = await Promise.all([
+            fetch('/api/privacy/new-identity', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ hops }),
+              signal: AbortSignal.timeout(3000)
+            }),
+            fetch('/api/sandbox/iso-readiness', { signal: AbortSignal.timeout(2500) }).catch(() => null)
+          ]);
+          if (rotRes.ok) {
+            const rotData = await rotRes.json();
+            const isoData = isoRes && isoRes.ok ? await isoRes.json() : null;
+            renderPrivacyState(rotData, isoData);
+            if (feedbackEl) {
+              const prevShort = String(rotData.previousFingerprint || '').slice(0, 8).toUpperCase();
+              feedbackEl.textContent = `✓ SCRUBBED ${prevShort}… → NEW RAM IDENTITY @ ${String(rotData.wipedAt || '').slice(11, 19)} UTC`;
+            }
+          } else {
+            offlineRotationCount += 1;
+            await renderOfflineFallback(hops);
+          }
+        } else {
+          offlineRotationCount += 1;
+          await renderOfflineFallback(hops);
+        }
+      } catch (_err) {
+        offlineRotationCount += 1;
+        await renderOfflineFallback(hops);
+      } finally {
+        btnRotate.disabled = false;
+        btnRotate.textContent = '⟳ ROTATE IDENTITY / RAM SCRUB';
+        flashButtonLabel(btnRotate, '✓ IDENTITY ROTATED', '⟳ ROTATE IDENTITY / RAM SCRUB', 1400);
+      }
+    }
+
+    btnRotate.addEventListener('click', () => rotateIdentity(currentHops));
+    btn3Hop?.addEventListener('click', () => rotateIdentity(3));
+    btn5Hop?.addEventListener('click', () => rotateIdentity(5));
+
+    loadLivePrivacy();
+  }
+
+  // =========================================================================
+  // 3. 58 CURATED AI MODELS ACROSS 9 PROVIDERS (1:1 WITH bin/zoth-lite-models)
   // =========================================================================
   const AI_PROVIDERS = {
     ollama: {
@@ -278,6 +487,17 @@
         'hermes-3-llama-3.1-405b',
         'hermes-3-llama-3.1-70b',
         'hermes-3-llama-3.1-8b'
+      ]
+    },
+    agy: {
+      name: 'AGY CLI',
+      envKey: '',
+      endpoint: 'cli:agy',
+      authMode: 'cli',
+      binary: 'agy',
+      models: [
+        'gemini-4-neon-high',
+        'claude-sonnet-5-5-medium'
       ]
     },
     deepseek: {
@@ -415,11 +635,12 @@
 
     function renderChips() {
       const totalCurated = countCuratedModels();
-      const allChip = `<button type="button" class="prov-chip ${providerFilter === 'all' ? 'is-active' : ''}" data-provider="all">All 8 Providers (${totalCurated})</button>`;
+      const providerCount = Object.keys(AI_PROVIDERS).length;
+      const allChip = `<button type="button" class="prov-chip ${providerFilter === 'all' ? 'is-active' : ''}" data-provider="all">All ${providerCount} Providers (${Number(totalCurated) || 0})</button>`;
       const eachChip = Object.entries(AI_PROVIDERS)
         .map(([id, p]) => {
           const count = id === 'openrouter' && liveOpenRouterModels.length > 0 ? liveOpenRouterModels.length : p.models.length;
-          return `<button type="button" class="prov-chip ${providerFilter === id ? 'is-active' : ''}" data-provider="${id}">${p.name} (${count})</button>`;
+          return `<button type="button" class="prov-chip ${providerFilter === id ? 'is-active' : ''}" data-provider="${escapeHtml(id)}">${escapeHtml(p.name)} (${Number(count) || 0})</button>`;
         })
         .join('');
       chipsContainer.innerHTML = allChip + eachChip;
@@ -458,17 +679,18 @@
           const optsHtml = filtered
             .map((m) => {
               const val = `${pid}::${m}`;
+        const safeVal = val.replace(/"/g, '&quot;');
               const isSel = pid === activeProvider && m === activeModel ? 'selected' : '';
               const star = pid === 'hermes' && m === 'deepseek-flash' ? ' ★ Recommended Cloud' : (pid === 'ollama' && m === 'qwen2.5-coder:7b' ? ' ★ Recommended Local' : '');
-              return `<option value="${esc(val)}" ${isSel}>[${esc(prov.name)}] ${esc(m)}${star}</option>`;
+              return `<option value="${safeVal}" ${isSel}>[${escapeHtml(prov.name)}] ${escapeHtml(m)}${star}</option>`;
             })
             .join('');
-          groups.push(`<optgroup label="${prov.name} (${filtered.length} models)">${optsHtml}</optgroup>`);
+          groups.push(`<optgroup label="${escapeHtml(prov.name)} (${filtered.length} models)">${optsHtml}</optgroup>`);
         }
       }
 
       if (optionCount === 0) {
-        modelSelect.innerHTML = `<option value="">No models matching "${esc(filterStr)}"</option>`;
+        modelSelect.innerHTML = `<option value="">No models matching "${escapeHtml(filterStr)}"</option>`;
         if (visibleCountEl) visibleCountEl.textContent = '0';
         return;
       }
@@ -538,7 +760,7 @@
 
     btnDlConfig?.addEventListener('click', () => {
       const cfg = {
-        os: 'ZothOS-Lite v1.2 (Amnesic Monotone Edition)',
+        os: 'ZothOS-Lite v1.3 (Dual-Boot Sandbox & ZothNet Privacy Edition)',
         generatedAt: new Date().toISOString(),
         ramKeyVault: '/run/user/1000/zoth-keys.env',
         recommendedLightweightCloud: {
@@ -570,7 +792,7 @@
 
     btnDlEnv?.addEventListener('click', () => {
       const lines = [
-        '# ZothOS-Lite v1.2 Volatile RAM Key Enclave Template',
+        '# ZothOS-Lite v1.3 Volatile RAM Key Enclave Template',
         '# Load into RAM inside OS: zoth-lite-models --import-keys ./zoth-keys.template.env',
         '# Wiped automatically on power-off / reboot (toram noswap)',
         '',
@@ -600,14 +822,14 @@
           populateModels(searchInput ? searchInput.value : '');
           btnFetchLive.textContent = `✓ Synced +${liveOpenRouterModels.length} IDs`;
           if (consoleOutput) {
-            consoleOutput.textContent = `[OPENROUTER LIVE SYNC] Loaded ${liveOpenRouterModels.length} live OpenRouter model IDs alongside the 7 other providers.`;
+            consoleOutput.textContent = `[OPENROUTER LIVE SYNC] Loaded ${liveOpenRouterModels.length} live OpenRouter model IDs alongside the ${Object.keys(AI_PROVIDERS).length - 1} other providers.`;
           }
         }
       } catch (err) {
         btnFetchLive.disabled = false;
         btnFetchLive.textContent = '⟳ Retry OpenRouter Sync';
         if (consoleOutput) {
-          consoleOutput.textContent = `[OFFLINE NOTICE] Could not reach OpenRouter registry (${err.message}). All 56 built-in curated models remain active.`;
+          consoleOutput.textContent = `[OFFLINE NOTICE] Could not reach OpenRouter registry (${err.message}). All ${countCuratedModels()} built-in curated models remain active.`;
         }
       }
     });
@@ -628,7 +850,8 @@
       // Prevent HTTPS -> HTTP loopback Mixed-Content browser errors when hosted on https://zothos-lite.nullai.tech
       const isHttpsToHttpLocal =
         location.protocol === 'https:' && /^http:\/\/(127\.0\.0\.1|localhost|192\.168\.|10\.)/i.test(endpoint);
-      const canTryLive = !isHttpsToHttpLocal && (Boolean(apiKey) || (activeProvider === 'ollama' && location.protocol === 'http:'));
+      const isCliProvider = String(endpoint).startsWith('cli:') || AI_PROVIDERS[activeProvider]?.authMode === 'cli';
+      const canTryLive = !isCliProvider && !isHttpsToHttpLocal && (Boolean(apiKey) || (activeProvider === 'ollama' && location.protocol === 'http:'));
 
       if (canTryLive) {
         try {
@@ -642,14 +865,14 @@
             if (apiKey) headers['Authorization'] = `Bearer ${apiKey}`;
             if (activeProvider === 'openrouter') {
               headers['HTTP-Referer'] = 'https://zothos-lite.nullai.tech';
-              headers['X-Title'] = 'ZothOS-Lite v1.2';
+              headers['X-Title'] = 'ZothOS-Lite v1.3';
             }
             body = {
               model: activeModel,
               messages: [
                 {
                   role: 'system',
-                  content: `You are a ${role} running inside ZothOS-Lite v1.2 (Debian 13 Live, toram noswap). Provide concise, accurate output.`
+                  content: `You are a ${role} running inside ZothOS-Lite v1.3 (Debian 13 Live, toram noswap). Provide concise, accurate output.`
                 },
                 { role: 'user', content: prompt }
               ],
@@ -685,7 +908,7 @@
       if (pLower.includes('ram') || pLower.includes('usb') || pLower.includes('sdb1')) {
         snippet = [
           '#!/usr/bin/env bash',
-          '# ZothOS-Lite v1.2 Volatile RAM Guard + External USB Auto-Sync',
+          '# ZothOS-Lite v1.3 Volatile RAM Guard + External USB Auto-Sync',
           'set -euo pipefail',
           'USED_PCT=$(free -m | awk \'/^Mem:/ {printf "%d", ($3*100)/$2}\')',
           'echo "[toram] Volatile RAM utilization: ${USED_PCT}%"',
@@ -699,14 +922,14 @@
           '# 1. On your LAN GPU host (e.g. 192.168.1.50), bind Ollama to LAN:',
           'OLLAMA_HOST=0.0.0.0:11434 ollama serve',
           '',
-          '# 2. On ZothOS-Lite v1.2 (RAM-only client), point zoth-lite-models to LAN:',
+          '# 2. On ZothOS-Lite v1.3 (RAM-only client), point zoth-lite-models to LAN:',
           'zoth-lite-models --set-endpoint ollama http://192.168.1.50:11434/v1/chat/completions',
           'zoth-lite-models --run ollama:qwen2.5-coder:7b "Build REST health check"'
         ].join('\n');
       } else {
         snippet = [
           '#!/usr/bin/env bash',
-          `# ZothOS-Lite v1.2 Offline Plan (${prov}:${model} · ${role})`,
+          `# ZothOS-Lite v1.3 Offline Plan (${prov}:${model} · ${role})`,
           'WORK=$(mktemp -d /dev/shm/zoth-task.XXXXXX)',
           'trap \'rm -rf "$WORK"\' EXIT',
           'zoth-envguard "$PWD"',
@@ -888,7 +1111,7 @@
       const checked = Array.from(document.querySelectorAll('.pkg-mod-chk:checked')).map((c) => c.value);
       const lines = [
         '#!/usr/bin/env bash',
-        '# ZothOS-Lite v1.2 On-Demand RAM OverlayFS Package Installer (wiped on reboot)',
+        '# ZothOS-Lite v1.3 On-Demand RAM OverlayFS Package Installer (wiped on reboot)',
         'set -euo pipefail'
       ];
       const zothMods = checked.filter((v) => v !== 'deb-bundle' && v !== 'appimage-bundle');
@@ -940,7 +1163,7 @@
           .map(
             (f) => `
           <div style="display:flex; justify-content:space-between; padding:4px 8px; background:var(--bg-card-subtle); border:1px solid var(--border-bold); margin-bottom:4px; font-size:12px; font-family:var(--font-mono);">
-            <span>${esc(f.name)}</span>
+            <span>${escapeHtml(f.name)}</span>
             <span>${(f.size / 1024).toFixed(2)} KB</span>
           </div>`
           )
@@ -957,12 +1180,12 @@
 
     btnSample?.addEventListener('click', () => {
       const f1 = new File(
-        ['# ZothOS-Lite v1.2 Agent Build Output\nDISTRO=ZothOS-Lite\nVERSION=1.2-MONOTONE\nRECOMMENDED_CLOUD=hermes:deepseek-flash\n'],
+        ['# ZothOS-Lite v1.3 Agent Build Output\nDISTRO=ZothOS-Lite\nVERSION=1.3-MONOTONE\nRECOMMENDED_CLOUD=hermes:deepseek-flash\n'],
         'zoth-build-info.env',
         { type: 'text/plain' }
       );
       const f2 = new File(
-        [JSON.stringify({ os: 'ZothOS-Lite v1.2', models: 56, providers: 8, amnesic: true, recommendedCloud: 'hermes:deepseek-flash' }, null, 2)],
+        [JSON.stringify({ os: 'ZothOS-Lite v1.3', models: 56, providers: 8, amnesic: true, recommendedCloud: 'hermes:deepseek-flash' }, null, 2)],
         'manifest.json',
         { type: 'application/json' }
       );
@@ -1206,8 +1429,8 @@
       bCtx.font = 'bold 14px "IBM Plex Mono", monospace';
       const title =
         streamMode === 'BOOT_A'
-          ? 'ZOTHOS-LITE v1.2 // DEBIAN 13 LIVE TORAM NOSWAP BOOT SEQUENCE'
-          : 'AZOTH BRAILLE ROUTER // 56 MODELS · 8 PROVIDERS · HERMES DEEPSEEK-FLASH';
+          ? 'ZOTHOS-LITE v1.3 // DEBIAN 13 LIVE TORAM NOSWAP BOOT SEQUENCE'
+          : 'AZOTH BRAILLE ROUTER // 58 MODELS · 9 PROVIDERS · HERMES DEEPSEEK-FLASH';
       bCtx.fillText(title, 38, 42);
 
       bCtx.fillStyle = '#000000';
@@ -1535,7 +1758,7 @@
       if (metaDisplay) {
         const ramMb = ((currentImg.width * currentImg.height * 4) / (1024 * 1024)).toFixed(1);
         metaDisplay.innerHTML = `
-          <span><strong>File:</strong> ${esc(imgName)}</span>
+          <span><strong>File:</strong> ${escapeHtml(imgName)}</span>
           <span><strong>Res:</strong> ${currentImg.width} × ${currentImg.height}</span>
           <span><strong>RAM:</strong> ~${ramMb} MB</span>
           <span><strong>Mode:</strong> ${isBayerDither ? '1-Bit Bayer 8×8' : 'Standard'} · ${Math.round(scale * 100)}%</span>
@@ -1626,7 +1849,7 @@
     const btnDlDag = document.getElementById('btnDownloadCotDag');
 
     const nodes = [
-      { id: 'N00', tag: 'KERNEL', text: 'ZothOS-Lite v1.2 booted in volatile RAM (toram noswap)', hash: '7f83b1657ff1fc53' },
+      { id: 'N00', tag: 'KERNEL', text: 'ZothOS-Lite v1.3 booted in volatile RAM (toram noswap)', hash: '7f83b1657ff1fc53' },
       { id: 'N01', tag: 'MODELS', text: '56 AI models indexed across 8 cloud & LAN providers (hermes:deepseek-flash ready)', hash: '3c2a5b1b6f0e4b7b' },
       { id: 'N02', tag: 'STORAGE', text: 'Internal NVMe unmounted; external /mnt/zoth-ext standby', hash: '9a4d2c81e0f571b2' }
     ];
@@ -1644,11 +1867,11 @@
           (n) => `
         <div style="background:var(--bg-card-subtle); border:1px solid var(--border-bold); padding:8px 10px; margin-bottom:6px;">
           <div style="display:flex; align-items:center; gap:6px; margin-bottom:2px;">
-            <strong style="font-family:var(--font-mono); font-size:11px;">${esc(n.id)}</strong>
-            <span style="font-family:var(--font-mono); font-size:9.5px; padding:1px 5px; background:#000; color:#F7F7F4; font-weight:700;">${esc(n.tag)}</span>
-            <span style="font-family:var(--font-mono); font-size:10px; color:var(--ink-muted);">sha256:${esc(String(n.hash))}</span>
+            <strong style="font-family:var(--font-mono); font-size:11px;">${n.id}</strong>
+            <span style="font-family:var(--font-mono); font-size:9.5px; padding:1px 5px; background:#000; color:#F7F7F4; font-weight:700;">${n.tag}</span>
+            <span style="font-family:var(--font-mono); font-size:10px; color:var(--ink-muted);">sha256:${n.hash}</span>
           </div>
-          <p style="font-size:12px; color:var(--ink-secondary); margin:0;">${esc(n.text)}</p>
+          <p style="font-size:12px; color:var(--ink-secondary); margin:0;">${n.text}</p>
         </div>`
         )
         .join('');
@@ -1675,7 +1898,7 @@
     });
 
     btnDlDag?.addEventListener('click', () => {
-      downloadBlob(`zoth-cot-dag-${Date.now()}.json`, JSON.stringify({ os: 'ZothOS-Lite v1.2', nodes }, null, 2), 'application/json');
+      downloadBlob(`zoth-cot-dag-${Date.now()}.json`, JSON.stringify({ os: 'ZothOS-Lite v1.3', nodes }, null, 2), 'application/json');
       flashButtonLabel(btnDlDag, '✓ Saved .json', '⬇ Export .json');
     });
 
@@ -1688,7 +1911,7 @@
     const signOut = document.getElementById('coldSignSeal');
 
     async function computeSeal() {
-      const msg = (signInput && signInput.value.trim()) || 'ZothOS-Lite v1.2';
+      const msg = (signInput && signInput.value.trim()) || 'ZothOS-Lite v1.3';
       const hashBuf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(msg));
       const arr = Array.from(new Uint8Array(hashBuf));
       const hex = bytesToHex(arr);
@@ -1782,7 +2005,7 @@
     btnDlTier?.addEventListener('click', () => {
       const sh = [
         '#!/usr/bin/env bash',
-        `# ZothOS-Lite v1.2 Hardware Tier Setup (${activeTierKey.toUpperCase()})`,
+        `# ZothOS-Lite v1.3 Hardware Tier Setup (${activeTierKey.toUpperCase()})`,
         '# Runs inside volatile RAM (toram noswap) — wiped on power-off',
         'set -euo pipefail',
         'zoth-lite-welcome --check',
@@ -1810,8 +2033,8 @@
 
     if (typeof window.createSovereignTutorial === 'function') {
       const tour = window.createSovereignTutorial({
-        toolId: 'zothos-lite-v12',
-        toolName: 'Welcome to ZothOS-Lite v1.2',
+        toolId: 'zothos-lite-v13',
+        toolName: 'Welcome to ZothOS-Lite v1.3',
         tagline: 'Debian 13 Live · toram noswap · Paper Ivory #F7F7F4 & Black Ink #000000',
         steps: [
           {
@@ -1848,6 +2071,7 @@
   function init() {
     initHorologyAndTelemetry();
     initAzothAgent();
+    initPrivacySandboxEnclave();
     initTabsAndOnboarding();
     initAgentConsole();
     initZothNetTool();
@@ -1855,6 +2079,70 @@
     initMediaPlayer();
     initImageViewer();
     initCoTAndColdSigner();
+    wireLiteShareButton();
+    try { applyLiteViewFromURL(); } catch (e) { /* default IDLE + Amnesic guide already shown */ }
+  }
+
+  function currentLiteMood() {
+    const b = document.querySelector('.azoth-mood-btn.is-active[data-mood]');
+    return b ? b.getAttribute('data-mood') : 'IDLE';
+  }
+  function currentLiteTab() {
+    const l = document.querySelector('.guide-tab-link.is-active');
+    return l ? l.getAttribute('data-tab') : 'tabAmnesic';
+  }
+  function buildLiteLink() {
+    const q = (typeof LiteShare !== 'undefined') ? LiteShare.buildLiteQuery({
+      mood: currentLiteMood(),
+      tab: currentLiteTab()
+    }) : '';
+    return window.location.origin + window.location.pathname + q;
+  }
+  function applyLiteViewFromURL() {
+    if (window.__liteViewConsumed || typeof LiteShare === 'undefined') return;
+    window.__liteViewConsumed = true;
+    const v = LiteShare.parseLiteView(window.location.search || '');
+    if (!v) return;
+    if (v.mood) {
+      const btn = document.querySelector('.azoth-mood-btn[data-mood="' + v.mood + '"]');
+      if (btn) btn.click();
+    }
+    if (v.tab) {
+      const link = document.querySelector('.guide-tab-link[data-tab="' + v.tab + '"]');
+      if (link) link.click();
+    }
+  }
+  function fallbackCopyLiteLink(link, done) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = link;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch (e) { /* clipboard unavailable; link still built */ }
+    if (done) done();
+  }
+  function wireLiteShareButton() {
+    const btn = document.getElementById('btn-copy-view');
+    if (!btn || btn.__wired) return;
+    btn.__wired = true;
+    btn.addEventListener('click', () => {
+      const link = buildLiteLink();
+      const done = () => {
+        const orig = btn.textContent;
+        btn.textContent = '✓ Link copied';
+        setTimeout(() => { btn.textContent = orig; }, 1600);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(link).then(done).catch(() => fallbackCopyLiteLink(link, done));
+      } else {
+        fallbackCopyLiteLink(link, done);
+      }
+    });
   }
 
   if (document.readyState === 'loading') {

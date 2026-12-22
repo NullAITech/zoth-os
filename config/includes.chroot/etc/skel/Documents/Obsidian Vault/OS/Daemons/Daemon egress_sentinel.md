@@ -6,7 +6,7 @@ port: 8095
 subsystem: "Security & Firewall"
 status: "standby"
 health_url: "http://127.0.0.1:8095/api/stats"
-repo: "~/NullAITech/agent-egress-sentinel"
+repo: "/opt/agent-egress-sentinel"
 ---
 
 # agent-egress-sentinel
@@ -17,7 +17,7 @@ Egress Radar & Proxy
 - **Ports:** 8095, 8096
 - **Health:** `http://127.0.0.1:8095/api/stats`
 - **Stats:** `http://127.0.0.1:8095/api/stats`
-- **Repo:** `~/NullAITech/agent-egress-sentinel`
+- **Repo:** `/opt/agent-egress-sentinel`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

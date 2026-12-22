@@ -7,7 +7,7 @@ local_port: 8115
 studio_route: http://127.0.0.1:3000/tools/printify-connector
 standalone_url: http://127.0.0.1:8115
 cli_command: printify-connector
-repo_path: ~/NullAITech/printify-connector
+repo_path: /opt/printify-connector
 status: verified
 verification_level: 12-point-real-walkthrough
 screenshots_count: 12
@@ -34,7 +34,7 @@ tags:
 ## Part 1 — Developer & Maintainer Walkthrough (Source, Tests & API Contracts)
 
 ### Step 1.1: Repository Layout & Local CLI Setup
-Developers cloning `~/NullAITech/printify-connector` inspect the pure-Python package (`src/printify_connector/catalog.py`, `margin_engine.py`, `artwork_auditor.py`, `client.py`, `mcp_server.py`, `server.py`, `cli.py`) and verify the global CLI binary at `/usr/local/bin/printify-connector`.
+Developers cloning `/opt/printify-connector` inspect the pure-Python package (`src/printify_connector/catalog.py`, `margin_engine.py`, `artwork_auditor.py`, `client.py`, `mcp_server.py`, `server.py`, `cli.py`) and verify the global CLI binary at `/usr/local/bin/printify-connector`.
 
 ![Step 1.1: Developer Repo Structure & CLI Symlink](Artifacts/printify-connector/printify-connector_01_dev_repo_and_install.jpg)
 

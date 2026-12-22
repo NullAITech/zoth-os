@@ -2742,7 +2742,7 @@
               <div style="font-family: monospace; font-size: 13px; font-weight: 800; color: var(--emerald-glow);">
                 $${app.priceUSD} <span style="font-size: 10px; color: var(--text-muted); font-weight: 400;">/ access</span>
               </div>
-              <span class="brand-badge" style="font-size: 8px; padding: 1px 6px; border-color: var(--cyan-accent); color: var(--cyan-accent);">${escapeHtml(app.status || 'Staged in ~/NullAITech')}</span>
+              <span class="brand-badge" style="font-size: 8px; padding: 1px 6px; border-color: var(--cyan-accent); color: var(--cyan-accent);">${escapeHtml(app.status || 'Staged for install')}</span>
             </div>
           </div>
           <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 11px; color: var(--text-muted);">

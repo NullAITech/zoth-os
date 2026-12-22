@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# ZothOS-Lite v1.2 (Amnesic Monotone Edition) — Debian 13 Live-Build ISO Builder
+# ZothOS-Lite v1.3 (Dual-Boot Sandbox & ZothNet Privacy Edition) — Debian 13 Live-Build ISO Builder
 # Design Invariant: Tails-Style Paper Ivory (#F7F7F4) + Black Ink (#000000)
 #                   2px Solid Borders • Hard Shadows • Bayer Dither • U+2800 Braille
 # Boot Invariant  : toram noswap slab_nomerge init_on_alloc=1 init_on_free=1
@@ -8,7 +8,7 @@
 # ==============================================================================
 set -euo pipefail
 
-VERSION="1.2.0-monotone"
+VERSION="1.3.0-monotone"
 ISO_NAME="zothos-lite-${VERSION}-amd64.iso"
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 WORK_DIR="${ZOTH_LITE_LIVE_WORK:-${ROOT_DIR}/build/live-work}"
@@ -16,15 +16,15 @@ CHROOT_INC="${WORK_DIR}/config/includes.chroot"
 
 cat << 'BANNER'
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│ ░░▒▒▓▓██ ZOTHOS-LITE v1.2 // TAILS-STYLE AMNESIC MONOTONE ISO BUILDER ██▓▓▒▒░│
-│ ⣿⣿⣿⣿⣿⣿⣿⣿  DEBIAN 13 LIVE • TORAM NOSWAP • 56 AI MODELS / 8 PROVIDERS  ⣿⣿⣿⣿⣿⣿⣿⣿│
+│ ░░▒▒▓▓██ ZOTHOS-LITE v1.3 // TAILS-STYLE AMNESIC MONOTONE ISO BUILDER ██▓▓▒▒░│
+│ ⣿⣿⣿⣿⣿⣿⣿⣿  DEBIAN 13 LIVE • TORAM NOSWAP • ZOTHNET PRIVACY • 56 MODELS  ⣿⣿⣿⣿⣿⣿⣿⣿│
 └──────────────────────────────────────────────────────────────────────────────┘
 BANNER
 
 echo "[*] Target Image  : ${ISO_NAME}"
 echo "[*] Boot Mode     : Live RAM-Only (toram noswap slab_nomerge init_on_alloc=1 init_on_free=1)"
 echo "[*] Visual Theme  : Tails-Style Amnesic Monotone (#F7F7F4 Paper Ivory / #000000 Black Ink)"
-echo "[*] OS CLI Suite  : zoth-lite-models (56/8), zoth-lite-welcome, zoth-lite-storage, zoth-lite-pkg, zothnet"
+echo "[*] OS CLI Suite  : zoth-lite-net, zoth-lite-models (56/8), zoth-lite-welcome, zoth-lite-storage, zoth-lite-pkg, zothnet"
 
 stage_chroot_overlay() {
   rm -rf "${WORK_DIR}/config"
@@ -91,15 +91,15 @@ nodejs
 chromium
 EOF
 
-  # 2. Release & Amnesic System Identity (v1.2-MONOTONE — Zero Gold/Obsidian Bleed)
+  # 2. Release & Amnesic System Identity (v1.3-MONOTONE — Zero Gold/Obsidian Bleed)
   cat > "${CHROOT_INC}/etc/zoth-lite/release" << 'EOF'
 DISTRO="ZothOS-Lite"
-VERSION="1.2-MONOTONE"
-CODENAME="AMNESIC-MONOTONE"
+VERSION="1.3-MONOTONE"
+CODENAME="DUAL-BOOT-SANDBOX-PRIVACY"
 BASE="Debian 13 (Trixie) Live amd64"
 BOOT_MODE="toram noswap slab_nomerge init_on_alloc=1 init_on_free=1"
 PALETTE="Paper Ivory (#F7F7F4) + Black Ink (#000000) + Bayer Dither + U+2800 Braille"
-AI_MODELS="56 Curated Models Across 8 Providers (OpenRouter, OpenAI, Anthropic, Gemini, DeepSeek, xAI, Groq, Ollama/LAN)"
+AI_MODELS="56 Curated Models Across 8 Providers (Ollama Local, Hermes / Nous Research, DeepSeek, OpenRouter, OpenAI, Anthropic Claude, Google Gemini, Groq LPU)"
 EOF
 
   # 3. X11 / VM Cursor Visibility Hardening (linux-iso-desktop-hardening invariant)
@@ -121,7 +121,7 @@ EOF
 
   # 4. 1:1 Tails-Style Amnesic Monotone GTK3, Openbox & Terminal Theme (#F7F7F4 / #000000 / 2px Borders)
   cat > "${CHROOT_INC}/etc/gtk-3.0/gtk.css" << 'EOF'
-/* ZothOS-Lite v1.2 — Tails-Style Amnesic Monotone GTK3 Theme */
+/* ZothOS-Lite v1.3 — Tails-Style Amnesic Monotone GTK3 Theme */
 @define-color theme_bg_color #F7F7F4;
 @define-color theme_fg_color #000000;
 @define-color theme_base_color #FFFFFF;
@@ -227,7 +227,7 @@ EOF
   <rect x="660" y="420" width="600" height="240" fill="#FFFFFF" stroke="#000000" stroke-width="4"/>
   <rect x="668" y="428" width="600" height="240" fill="none" stroke="#000000" stroke-width="2"/>
   <rect x="660" y="420" width="600" height="44" fill="#000000"/>
-  <text x="684" y="449" font-family="monospace" font-size="18" font-weight="bold" fill="#F7F7F4">ZOTHOS-LITE v1.2 // AMNESIC MONOTONE OS</text>
+  <text x="684" y="449" font-family="monospace" font-size="18" font-weight="bold" fill="#F7F7F4">ZOTHOS-LITE v1.3 // AMNESIC MONOTONE OS</text>
   <text x="684" y="505" font-family="monospace" font-size="28" font-weight="bold" fill="#000000">⣿⣿⣿⣿⣿⣿⣿⣿ TORAM • NOSWAP ⣿⣿⣿⣿⣿⣿⣿⣿</text>
   <text x="684" y="550" font-family="monospace" font-size="16" fill="#262624">56 AI Models • 8 Providers • ZothNet P2P • Zero Disk Trace</text>
   <text x="684" y="592" font-family="monospace" font-size="15" fill="#5A5A54">Run `zoth-lite-welcome` or open http://127.0.0.1:8145</text>
@@ -235,8 +235,8 @@ EOF
 </svg>
 EOF
 
-  # 6. Install ZothOS-Lite CLI/TUI Utilities + ZothNet P2P Mesh Helper + Web Workstation
-  for bin_file in zothos-lite zothos-lite-tui zoth-lite-models zoth-lite-welcome zoth-lite-storage zoth-lite-pkg zoth-cot zoth-cot-mcp zoth_cot_mcp.py; do
+  # 6. Install ZothOS-Lite CLI/TUI Utilities + ZothNet Privacy & P2P Mesh Helper + Web Workstation
+  for bin_file in zothos-lite zothos-lite-tui zoth-lite-net zoth-lite-models zoth-lite-welcome zoth-lite-storage zoth-lite-pkg zoth-cot zoth-cot-mcp zoth_cot_mcp.py; do
     if [[ -f "${ROOT_DIR}/bin/${bin_file}" ]]; then
       cp -f "${ROOT_DIR}/bin/${bin_file}" "${CHROOT_INC}/usr/local/bin/${bin_file}"
       cp -f "${ROOT_DIR}/bin/${bin_file}" "${CHROOT_INC}/opt/zothos-lite/bin/${bin_file}"
@@ -248,7 +248,7 @@ EOF
   cat > "${CHROOT_INC}/usr/local/bin/zothnet" << 'EOF'
 #!/usr/bin/env python3
 """
-zothnet — ZothOS-Lite v1.2 Encrypted P2P LAN & Mesh Node CLI
+zothnet — ZothOS-Lite v1.3 Encrypted P2P LAN & Mesh Node CLI
 Supports: zothnet status | zothnet peers | zothnet chat <peer> [message] | --json
 Engineered by 1nc0gn30 (@1nc0gn30) • NullAI Platform
 """
@@ -257,7 +257,7 @@ import argparse, hashlib, json, os, socket, sys, time
 NODE_ID = "zoth-" + hashlib.sha256(socket.gethostname().encode()).hexdigest()[:10]
 
 def main():
-    ap = argparse.ArgumentParser(description="ZothNet P2P Encrypted Mesh CLI (ZothOS-Lite v1.2)")
+    ap = argparse.ArgumentParser(description="ZothNet P2P Encrypted Mesh CLI (ZothOS-Lite v1.3)")
     ap.add_argument("cmd", nargs="?", default="status", choices=["status", "peers", "chat"])
     ap.add_argument("peer", nargs="?", help="Peer callsign or node ID for chat")
     ap.add_argument("message", nargs="*", help="Encrypted message payload")
@@ -328,9 +328,9 @@ EOF
   cat > "${CHROOT_INC}/etc/xdg/autostart/zoth-lite-welcome.desktop" << 'EOF'
 [Desktop Entry]
 Type=Application
-Name=ZothOS-Lite v1.2 Welcome & Onboarding
+Name=ZothOS-Lite v1.3 Welcome & Onboarding
 Comment=First-boot guide: 56 AI Models, RAM-Only Shutdown Hygiene, ZothNet P2P & External Storage
-Exec=xfce4-terminal --title="ZothOS-Lite v1.2 Onboarding Guide" -e "bash -lc 'zoth-lite-welcome --all; exec bash'"
+Exec=xfce4-terminal --title="ZothOS-Lite v1.3 Onboarding Guide" -e "bash -lc 'zoth-lite-welcome --all; exec bash'"
 Terminal=false
 Categories=System;Security;
 EOF
@@ -379,14 +379,14 @@ EOF
 
 if [[ "${1:-}" == "--dry-run" ]]; then
   stage_chroot_overlay
-  echo "[✓] Staged & validated ZothOS-Lite v1.2 chroot overlay at ${CHROOT_INC}"
+  echo "[✓] Staged & validated ZothOS-Lite v1.3 chroot overlay at ${CHROOT_INC}"
   echo "[✓] Dry-run profile validated. Ready for lb config && sudo lb build."
   exit 0
 fi
 
 if [[ "${1:-}" == "--stage-chroot" ]]; then
   stage_chroot_overlay
-  echo "[✓] Staged complete ZothOS-Lite v1.2 chroot at ${CHROOT_INC}"
+  echo "[✓] Staged complete ZothOS-Lite v1.3 chroot at ${CHROOT_INC}"
   exit 0
 fi
 
@@ -404,7 +404,7 @@ lb config \
   --architectures amd64 \
   --binary-images iso-hybrid \
   --bootappend-live "boot=live components toram noswap slab_nomerge init_on_alloc=1 init_on_free=1 quiet splash" \
-  --iso-application "ZothOS-Lite v1.2 Amnesic Monotone" \
-  --iso-volume "ZOTHOS_LITE_1_2"
+  --iso-application "ZothOS-Lite v1.3 Dual-Boot Sandbox & Privacy" \
+  --iso-volume "ZOTHOS_LITE_1_3"
 
 echo "[✓] Configured Debian 13 Live-Build workspace. Run 'sudo lb build' inside ${WORK_DIR} to emit ${ISO_NAME}."

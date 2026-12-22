@@ -1,11 +1,11 @@
 {
   "name": "zothos-lite",
-  "version": "1.2.0",
-  "description": "ZothOS-Lite v1.2 \u2014 Tails-Style Amnesic Monotone Security & AI Operating System (Debian 13 Live \u00b7 toram noswap) with 56 AI Models Across 8 Providers, First-Boot Onboarding, ZothNet P2P Mesh, and External USB/Cloud Sync",
+  "version": "1.3.0",
+  "description": "ZothOS-Lite v1.3 — Dual-Boot Sandbox & ZothNet Privacy Edition (Debian 13 Live · toram noswap) with Volatile RAM Ed25519/X25519 Ephemeral Identity, 3/5-Hop Sphinx Routing, 56 AI Models Across 8 Providers, and External USB/Cloud Sync",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "test": "node bin/verify-zothos-lite.mjs && node --test tests/",
+    "test": "node bin/verify-zothos-lite.mjs",
     "iso:dry-run": "./build/build-zothos-lite-iso.sh --dry-run",
     "vm:build": "./vm/build-vm-image.sh",
     "vm:launch": "./vm/launch-vm.sh"

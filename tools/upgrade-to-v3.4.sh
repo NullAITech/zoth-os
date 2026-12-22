@@ -7,8 +7,8 @@
 # needing to re-flash an ISO!
 #
 # Usage on the 3.0 laptop:
-#   git clone https://github.com/NullAITech/zoth-os.git ~/NullAITech/zoth-os 2>/dev/null || git -C ~/NullAITech/zoth-os pull
-#   bash ~/NullAITech/zoth-os/tools/upgrade-to-v3.4.sh
+#   sudo git clone https://github.com/NullAITech/zoth-os.git /opt/zoth-os
+#   sudo bash /opt/zoth-os/tools/upgrade-to-v3.4.sh
 # ==============================================================================
 set -euo pipefail
 
@@ -25,8 +25,8 @@ echo "  ║      ⚡ ZOTHOS 3.0 → 3.4.0 SOVEREIGN IN-PLACE UPGRADE ENGINE     
 echo "  ╚════════════════════════════════════════════════════════════════════╝"
 echo -e "${RESET}"
 
-REPO_DIR="${ZOTH_OS_DIR:-$HOME/NullAITech/zoth-os}"
-NULLAI_DIR="$HOME/NullAITech"
+REPO_DIR="${ZOTH_OS_DIR:-/opt/zoth-os}"
+NULLAI_DIR="${ZOTH_SRC_ROOT:-/opt/zoth}"
 mkdir -p "$NULLAI_DIR" "$HOME/.local/bin"
 
 # ------------------------------------------------------------------------------
@@ -78,7 +78,7 @@ sudo ln -sf /opt/zoth-mcp-app /opt/zoth-mcp 2>/dev/null || true
 sudo ln -sf /opt/zoth-ai-stack-app /opt/zoth-ai-stack 2>/dev/null || true
 sudo ln -sf /opt/zoth-nexus-app /opt/zoth-tools-installer 2>/dev/null || true
 
-# Synchronize Vaelor L1 to ~/NullAITech/vaelor-network and symlink vaelor-cli
+# Synchronize Vaelor L1 under $NULLAI_DIR and symlink vaelor-cli
 if [ -d "/opt/vaelor-network" ]; then
   mkdir -p "$NULLAI_DIR/vaelor-network"
   rsync -a --exclude='.git' /opt/vaelor-network/ "$NULLAI_DIR/vaelor-network/" 2>/dev/null || true
@@ -87,7 +87,7 @@ if [ -d "/opt/vaelor-network" ]; then
   chmod +x "$NULLAI_DIR/vaelor-network/bin/vaelor-cli" 2>/dev/null || true
 fi
 
-# Synchronize Neuro-Memory Daemon to ~/NullAITech/neuro-memory-daemon and symlink zoth-memory
+# Synchronize Neuro-Memory Daemon under $NULLAI_DIR and symlink zoth-memory
 if [ -d "/opt/neuro-memory-daemon" ]; then
   mkdir -p "$NULLAI_DIR/neuro-memory-daemon"
   rsync -a --exclude='.git' /opt/neuro-memory-daemon/ "$NULLAI_DIR/neuro-memory-daemon/" 2>/dev/null || true

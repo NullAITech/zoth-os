@@ -17,7 +17,7 @@ fi
 : "${ZOTH_HOME:=/home/${ZOTH_USER}}"
 : "${AZOTH_HOME:=/home/${AZOTH_USER}}"
 : "${ZOTH_ACTIVE_HOME:=${HOME:-${ZOTH_HOME}}}"
-: "${ZOTH_SRC_ROOT:=${ZOTH_ACTIVE_HOME}/NullAITech}"
+: "${ZOTH_SRC_ROOT:=/opt/zoth}"
 
 GOLD='\033[38;2;212;175;55m'
 CYAN='\033[38;2;56;189;248m'
@@ -29,9 +29,8 @@ NC='\033[0m'
 
 CANDIDATES=(
   "${ZOTH_SRC_ROOT}/bolt.diy"
-  "${HOME}/NullAITech/bolt.diy"
   "/opt/bolt.diy"
-  "${HOME}/bolt.diy"
+  "/opt/zoth-webgen"
 )
 
 REPO_DIR=""
@@ -45,7 +44,7 @@ done
 ensure_repo() {
   if [[ -z "$REPO_DIR" || ! -d "$REPO_DIR" ]]; then
     echo -e "${GOLD}${BOLD}[*] Zoth WebGen not found locally. Cloning...${NC}"
-    TARGET_DIR="${HOME}/NullAITech/bolt.diy"
+    TARGET_DIR="${ZOTH_SRC_ROOT}/bolt.diy"
     mkdir -p "$(dirname "$TARGET_DIR")"
     git clone https://github.com/1nc0gn30/zoth-webgen.git "$TARGET_DIR"
     REPO_DIR="$TARGET_DIR"

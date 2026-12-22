@@ -3,14 +3,14 @@ Version=1.0
 Type=Application
 Name=Zoth Workspaces
 GenericName=Screens and virtual desktops
-Comment=Put the Samsung on its own screen and keep 8 named virtual desktops
-Exec=/usr/local/bin/zoth-konsole --pause --title "Zoth Workspaces" -- zoth-workspaces apply
+Comment=Create, jump, and seal workspaces. Screens and the 8 named desktops stay available.
+Exec=/usr/local/bin/zoth-workspaces gui
 Icon=preferences-desktop-display
 Terminal=false
 Categories=X-Zoth-System;Settings;System;
-Keywords=workspace;desktop;monitor;samsung;pager;virtual;
+Keywords=workspace;desktop;monitor;samsung;pager;virtual;lock;seal;
 StartupNotify=true
-Actions=Status;Extend;Desktops;
+Actions=Status;Extend;Desktops;Apply;
 
 [Desktop Action Status]
 Name=Show layout
@@ -23,3 +23,7 @@ Exec=/usr/local/bin/zoth-konsole --pause --title "Zoth Workspaces" -- zoth-works
 [Desktop Action Desktops]
 Name=Restore 8 virtual desktops
 Exec=/usr/local/bin/zoth-konsole --pause --title "Zoth Workspaces" -- zoth-workspaces desktops
+
+[Desktop Action Apply]
+Name=Apply screen layout
+Exec=/usr/local/bin/zoth-konsole --pause --title "Zoth Workspaces" -- zoth-workspaces apply

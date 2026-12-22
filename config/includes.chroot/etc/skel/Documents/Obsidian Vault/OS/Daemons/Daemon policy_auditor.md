@@ -6,7 +6,7 @@ port: 8106
 subsystem: "Security & Firewall"
 status: "standby"
 health_url: "http://127.0.0.1:8106/api/health"
-repo: "~/NullAITech/agent-policy-auditor"
+repo: "/opt/agent-policy-auditor"
 ---
 
 # agent-policy-auditor
@@ -17,7 +17,7 @@ Capability Leaser & Policy Broker
 - **Ports:** 8106
 - **Health:** `http://127.0.0.1:8106/api/health`
 - **Stats:** `http://127.0.0.1:8106/api/stats`
-- **Repo:** `~/NullAITech/agent-policy-auditor`
+- **Repo:** `/opt/agent-policy-auditor`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

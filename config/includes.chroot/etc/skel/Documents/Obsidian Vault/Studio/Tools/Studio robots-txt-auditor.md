@@ -6,7 +6,7 @@ category: Growth & SEO
 local_port: 8086
 studio_url: http://127.0.0.1:3000/tools/robots-txt-auditor
 standalone_url: http://127.0.0.1:8086
-repo_path: ~/NullAITech/robots-txt-auditor
+repo_path: /opt/robots-txt-auditor
 cli_binary: /usr/local/bin/robots-txt-auditor
 status: VERIFIED_100_PERCENT_OPEN_ACCESS
 step_screenshots: 12
@@ -34,7 +34,7 @@ tags:
 ## 🛠️ Part 1: Developer Perspective (Architecture, Pytest Suite & REST API Contracts)
 
 ### Step 1: Repository Architecture & Daemon Telemetry (`:8086`)
-Developers inspecting `~/NullAITech/robots-txt-auditor` can verify the RFC 9309 Python server (`server.py`), the ZothOS CLI (`bin/robots-txt-auditor`), the standalone workstation (`public/index.html`), and the `pytest` suite (`tests/test_robots_txt_auditor.py`).
+Developers inspecting `/opt/robots-txt-auditor` can verify the RFC 9309 Python server (`server.py`), the ZothOS CLI (`bin/robots-txt-auditor`), the standalone workstation (`public/index.html`), and the `pytest` suite (`tests/test_robots_txt_auditor.py`).
 
 ![Step 01 — Developer Repo & Daemon Status](Artifacts/robots-txt-auditor/robots-txt-auditor_01_dev_repo_architecture.jpg)
 

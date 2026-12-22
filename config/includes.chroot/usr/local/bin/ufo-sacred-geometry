@@ -8,9 +8,9 @@ TOOL_DESC = '100% in-browser sacred geometry synthesizer, crop circle agro-glyph
 TOOL_VERSION = '2.5.0'
 TOOL_CATEGORY = 'Media & 3D'
 TOOL_PORT = 8083
-REPO_DIR = os.path.expanduser('~/NullAITech/ufo-sacred-geometry')
-PY_CLI = os.path.expanduser('~/NullAITech/ufo-sacred-geometry/src/ufo_sacred_geometry/cli.py')
-PKG_DIR = os.path.expanduser('~/NullAITech/ufo-sacred-geometry/src')
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'ufo-sacred-geometry'), '/opt/ufo-sacred-geometry', '/opt/zoth/ufo-sacred-geometry') if os.path.exists(p)), '/opt/ufo-sacred-geometry')
+PY_CLI = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'ufo-sacred-geometry/src/ufo_sacred_geometry/cli.py'), '/opt/ufo-sacred-geometry/src/ufo_sacred_geometry/cli.py', '/opt/zoth/ufo-sacred-geometry/src/ufo_sacred_geometry/cli.py') if os.path.exists(p)), '/opt/ufo-sacred-geometry/src/ufo_sacred_geometry/cli.py')
+PKG_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'ufo-sacred-geometry/src'), '/opt/ufo-sacred-geometry/src', '/opt/zoth/ufo-sacred-geometry/src') if os.path.exists(p)), '/opt/ufo-sacred-geometry/src')
 STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 

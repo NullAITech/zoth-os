@@ -544,9 +544,9 @@ const server = http.createServer((req, res) => {
     ];
     let vaelorL1 = { blockHeight: 871, totalSupply: 197975, totalPouwMinted: 3355 };
     try {
-      const lPath = fs.existsSync(os.path.expanduser('~/NullAITech/vaelor-network/data/vaelor_lattice_state.json')
-        ? os.path.expanduser('~/NullAITech/vaelor-network/data/vaelor_lattice_state.json'
-        : os.path.expanduser('~/NullAITech/vaelor-network/data/lattice_state.json';
+      const lPath = fs.existsSync('/opt/vaelor-network/data/vaelor_lattice_state.json')
+        ? '/opt/vaelor-network/data/vaelor_lattice_state.json'
+        : '/opt/vaelor-network/data/lattice_state.json';
       if (fs.existsSync(lPath)) {
         const lRaw = JSON.parse(fs.readFileSync(lPath, 'utf8'));
         const vaelDiv = Number(lRaw.vaelPerVlr || 1000000);

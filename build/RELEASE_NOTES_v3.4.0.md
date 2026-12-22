@@ -13,7 +13,7 @@ Debian 13 (Trixie, Kernel `6.12.111-amd64`) + KDE Plasma 6.3 Wayland live/instal
 
 ### 2. Universal Hardware AI Cockpit (`:8137`) + ZothOS-Lite v1.2 (`:8145`)
 - **ZothOS v3.4.0 Live Cockpit (`:8137`)**: Interactive Multi-Model Swarm Cockpit supporting 42+ frontier models across 8 providers (OpenRouter, Nous Hermes, Anthropic, OpenAI, Groq, Google Gemini, DeepSeek, Ollama) on universal x86_64 hardware (Intel, AMD, NVIDIA, Mesa DRM/KMS).
-- **ZothOS-Lite v1.2 (`~/NullAITech/zothos-lite` · `:8145`)**: Universal Amnesic Edition (`toram noswap`) with 4 in-browser dev utilities (Swarm Console, Image Inspector, AV Player & Spectrum, Storage Packager), ZothNet encrypted mesh communication, and comprehensive onboard interactive guide (`zoth-welcome`).
+- **ZothOS-Lite v1.2 (`/opt/zothos-lite` · `:8145`)**: Universal Amnesic Edition (`toram noswap`) with 4 in-browser dev utilities (Swarm Console, Image Inspector, AV Player & Spectrum, Storage Packager), ZothNet encrypted mesh communication, and comprehensive onboard interactive guide (`zoth-welcome`).
 
 ### 3. Deterministic 4-Folder KDE Plasma 6.3 Desktop (`83` Launchers) & Xcursor Hardening
 - **7 Root Flagship Desktop Icons**: `zoth-os`, `zoth-studio`, `zoth-civilization`, `zoth-tool-nexus`, `zoth-control-center`, `google-chrome`, and `install-zothos`.
@@ -31,8 +31,8 @@ Debian 13 (Trixie, Kernel `6.12.111-amd64`) + KDE Plasma 6.3 Wayland live/instal
 Upgrade any existing ZothOS installation directly to **v3.4.0** without reflashing USB media:
 
 ```bash
-git clone https://github.com/NullAITech/zoth-os.git ~/NullAITech/zoth-os 2>/dev/null || git -C ~/NullAITech/zoth-os pull
-bash ~/NullAITech/zoth-os/tools/upgrade-to-v3.4.sh
+git clone https://github.com/NullAITech/zoth-os.git /opt/zoth-os 2>/dev/null || git -C /opt/zoth-os pull
+bash /opt/zoth-os/tools/upgrade-to-v3.4.sh
 ```
 
 ## ⬇️ Hybrid UEFI/BIOS ISO Reassembly & USB Flash

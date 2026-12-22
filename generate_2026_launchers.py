@@ -411,8 +411,7 @@ exec bash
 #  Zoth WebGen Foundry — Autonomous Website Generator & AST Engine
 # ==============================================================================
 CANDIDATES=(
-  "${ZOTH_SRC_ROOT:-${HOME}/NullAITech}/zoth-webgen"
-  "${HOME}/NullAITech/zoth-webgen"
+  "${ZOTH_SRC_ROOT:-/opt/zoth}/zoth-webgen"
   "/opt/zoth-webgen"
   "${HOME}/zoth-webgen"
 )
@@ -425,9 +424,9 @@ for c in "${CANDIDATES[@]}"; do
 done
 if [[ -z "$REPO_DIR" || ! -d "$REPO_DIR" ]]; then
   echo -e "\\e[1;33m[*] Cloning Zoth WebGen from sovereign repo...\\e[0m"
-  mkdir -p "${HOME}/NullAITech"
-  git clone https://github.com/NullAITech/zoth-webgen.git "${HOME}/NullAITech/zoth-webgen"
-  REPO_DIR="${HOME}/NullAITech/zoth-webgen"
+  mkdir -p "${ZOTH_SRC_ROOT:-/opt/zoth}"
+  git clone https://github.com/NullAITech/zoth-webgen.git "${ZOTH_SRC_ROOT:-/opt/zoth}/zoth-webgen"
+  REPO_DIR="${ZOTH_SRC_ROOT:-/opt/zoth}/zoth-webgen"
 fi
 cd "$REPO_DIR"
 if [[ $# -gt 0 ]]; then
@@ -445,8 +444,7 @@ fi
 #  Zoth WebGen — localized full-stack site foundry
 # ==============================================================================
 CANDIDATES=(
-  "${ZOTH_SRC_ROOT:-${HOME}/NullAITech}/bolt.diy"
-  "${HOME}/NullAITech/bolt.diy"
+  "${ZOTH_SRC_ROOT:-/opt/zoth}/bolt.diy"
   "/opt/bolt.diy"
   "${HOME}/bolt.diy"
 )
@@ -459,9 +457,9 @@ for c in "${CANDIDATES[@]}"; do
 done
 if [[ -z "$REPO_DIR" || ! -d "$REPO_DIR" ]]; then
   echo -e "\\e[1;33m[*] Cloning Zoth WebGen...\\e[0m"
-  mkdir -p "${HOME}/NullAITech"
-  git clone https://github.com/1nc0gn30/zoth-webgen.git "${HOME}/NullAITech/bolt.diy"
-  REPO_DIR="${HOME}/NullAITech/bolt.diy"
+  mkdir -p "${ZOTH_SRC_ROOT:-/opt/zoth}"
+  git clone https://github.com/1nc0gn30/zoth-webgen.git "${ZOTH_SRC_ROOT:-/opt/zoth}/bolt.diy"
+  REPO_DIR="${ZOTH_SRC_ROOT:-/opt/zoth}/bolt.diy"
 fi
 cd "$REPO_DIR"
 RUNNER="npm"
@@ -481,12 +479,12 @@ import sys
 import urllib.request
 
 SERVICES = [
-    ("Zoth Studio v2 (zoth.nullai.tech)", 3000, "/", "cd ~/NullAITech/zoth-studio-v2 && nohup npm run dev -- --port 3000 >/tmp/zoth-studio.log 2>&1 &"),
-    ("Zoth Civilization (3D World)", 9393, "/api/status", "nohup node ~/NullAITech/zoth-civilization/server.js >/tmp/zoth-civ.log 2>&1 &"),
-    ("Zoth WebGen", 5173, "/", "cd ~/NullAITech/bolt.diy && nohup pnpm run dev --port 5173 >/tmp/zoth-webgen.log 2>&1 &"),
+    ("Zoth Studio v2 (zoth.nullai.tech)", 3000, "/", "cd /opt/zoth-studio-v2 && nohup npm run dev -- --port 3000 >/tmp/zoth-studio.log 2>&1 &"),
+    ("Zoth Civilization (3D World)", 9393, "/api/status", "nohup node /opt/zoth-civilization/server.js >/tmp/zoth-civ.log 2>&1 &"),
+    ("Zoth WebGen", 5173, "/", "cd /opt/bolt.diy && nohup pnpm run dev --port 5173 >/tmp/zoth-webgen.log 2>&1 &"),
     ("Ollama Local LLM Runtime", 11434, "/api/tags", "nohup ollama serve >/tmp/zoth-ollama.log 2>&1 &"),
-    ("Neuro Memory Daemon", 8094, "/health", "nohup node ~/NullAITech/zoth-studio-v2/server/daemon-runner.mjs >/tmp/zoth-daemons.log 2>&1 &"),
-    ("Sovereign Agent Bridge", 8102, "/api/health", "nohup node ~/NullAITech/zoth-studio-v2/server/daemon-runner.mjs >/tmp/zoth-daemons.log 2>&1 &"),
+    ("Neuro Memory Daemon", 8094, "/health", "nohup node /opt/zoth-studio-v2/server/daemon-runner.mjs >/tmp/zoth-daemons.log 2>&1 &"),
+    ("Sovereign Agent Bridge", 8102, "/api/health", "nohup node /opt/zoth-studio-v2/server/daemon-runner.mjs >/tmp/zoth-daemons.log 2>&1 &"),
 ]
 
 def check_port(port):

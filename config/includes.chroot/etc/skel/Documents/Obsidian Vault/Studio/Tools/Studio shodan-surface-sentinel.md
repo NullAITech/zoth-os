@@ -25,7 +25,7 @@ tags:
 ## 🛠️ Part 1 — Developer Walkthrough & Architecture Verification
 
 ### Step 1: Repository Structure & Zero-Egress InternetDB Server
-Inspecting `~/NullAITech/shodan-surface-sentinel` confirms the zero-dependency Python HTTP daemon (`server.py`), the standalone workstation (`public/index.html`), the automated test suite (`tests/test_shodan_sentinel.py`), and the global ZothOS CLI binaries.
+Inspecting `/opt/shodan-surface-sentinel` confirms the zero-dependency Python HTTP daemon (`server.py`), the standalone workstation (`public/index.html`), the automated test suite (`tests/test_shodan_sentinel.py`), and the global ZothOS CLI binaries.
 
 ![Step 1 — Developer Repo Architecture](Artifacts/shodan-surface-sentinel/shodan-surface-sentinel_01_dev_repo_architecture.jpg)
 

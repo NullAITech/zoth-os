@@ -32,7 +32,7 @@ stdp_weight: 0.99
 
 | Property | Value |
 | :--- | :--- |
-| **Primary Repository** | `~/NullAITech/zoth-studio-v2` → [https://github.com/NullAITech/zoth-studio-v2](https://github.com/NullAITech/zoth-studio-v2) |
+| **Primary Repository** | `/opt/zoth-studio-v2` → [https://github.com/NullAITech/zoth-studio-v2](https://github.com/NullAITech/zoth-studio-v2) |
 | **Public Production URL** | [https://zoth.nullai.tech](https://zoth.nullai.tech) |
 | **Local Workstation URL** | `http://127.0.0.1:3000` (bypass route intros anytime with `?intro=0`) |
 | **System Bundle Mirror** | `/opt/zoth-studio/dist/` (synced into [[Zoth OS]] chroot) |

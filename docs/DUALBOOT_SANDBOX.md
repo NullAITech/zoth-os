@@ -85,11 +85,11 @@ Checks every entry in `config/includes.chroot/usr/local/bin/` for:
 ### 5. Compare Sandbox vs. Primary Repos (Strictly Read-Only)
 
 ```bash
-zoth-sandbox diff-primary
-zoth-sandbox diff-primary --json
+zoth-sandbox diff-primary --primary-root /path/to/other/checkouts
+zoth-sandbox diff-primary --json --primary-root /path/to/other/checkouts
 ```
 
-Reads commit HEADs and dirty counts across `/mnt/zoth-dev/<repo>` and `/home/zoth/NullAITech/<repo>` without modifying either tree so operators can review work before promoting changes.
+Reads commit HEADs and dirty counts for the sandbox repos. The comparison root is opt-in through `--primary-root` or `ZOTH_PRIMARY_ROOT`. The command does not modify either tree.
 
 ---
 

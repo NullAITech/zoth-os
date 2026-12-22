@@ -4,7 +4,7 @@ category: studio-tool
 tags: [tool, studio, ufo-sacred-geometry, verified, 12-step-walkthrough]
 port: 8083
 domain: ufo-sacred-geometry.nullai.tech
-repo: ~/NullAITech/ufo-sacred-geometry
+repo: /opt/ufo-sacred-geometry
 updated: 2026-10-31
 ---
 
@@ -16,7 +16,7 @@ updated: 2026-10-31
 
 ## Architecture & Verification Summary
 
-- **Repository**: `~/NullAITech/ufo-sacred-geometry`
+- **Repository**: `/opt/ufo-sacred-geometry`
 - **Standalone Workstation**: `http://127.0.0.1:8083` (`ufo-sacred-geometry.nullai.tech`)
 - **Zoth Studio v2 God-Mode Route**: `http://127.0.0.1:3000/tools/ufo-sacred-geometry`
 - **Global CLI Binaries**: `/usr/local/bin/ufo-sacred-geometry` & `~/.local/bin/ufo-sacred-geometry`
@@ -28,7 +28,7 @@ updated: 2026-10-31
 ## Step-by-Step Developer & End-User Walkthrough (12 Verified Screenshots)
 
 ### Step 1: Developer Repository Architecture & Entrypoints
-Inspecting `~/NullAITech/ufo-sacred-geometry` directory structure, `pyproject.toml`, and `src/ufo_sacred_geometry/` (`catalog.py`, `cli.py`, `exporters/`, `generators/`, `mcp_server.py`, `models.py`, `ui_server.py`).
+Inspecting `/opt/ufo-sacred-geometry` directory structure, `pyproject.toml`, and `src/ufo_sacred_geometry/` (`catalog.py`, `cli.py`, `exporters/`, `generators/`, `mcp_server.py`, `models.py`, `ui_server.py`).
 
 ![Step 1: Developer Repository Structure](Artifacts/ufo-sacred-geometry/ufo-sacred-geometry_01_dev_repo_structure.jpg)
 

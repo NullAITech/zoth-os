@@ -227,7 +227,7 @@ ZothOS v3.2 categorizes all Model Context Protocol servers into 4 distinct secur
 ┌────────────────────────────────────────────────────────────────────────┐
 │  RING_0_SOVEREIGN (Air-Gapped, Core Substrates, Zero Cloud Leaks)      │
 │  - neuro-memory (21 Tools): :8094, ~/.neuro_memory, Obsidian Vault    │
-│  - vaelor-l1     (13 Tools): :8140, ~/NullAITech/vaelor-network         │
+│  - vaelor-l1     (13 Tools): :8140, /opt/vaelor-network         │
 ├────────────────────────────────────────────────────────────────────────┤
 │  RING_1_SYSADMIN (Local System Operations, Read/Write FS)              │
 │  - filesystem, duckdb, sqlite3, local-git                             │
@@ -259,7 +259,7 @@ zoth-mcp test vaelor-l1
 
 # Run diagnostic audit across all 34 tools
 python3 -m neuro_memory_daemon.cli diagnostics
-node ~/NullAITech/vaelor-network/src/mcp/vaelor_mcp.js --status
+node /opt/vaelor-network/src/mcp/vaelor_mcp.js --status
 ```
 
 ### JSON-RPC 2.0 Stdio Integration Sample
@@ -286,7 +286,7 @@ def call_sovereign_mcp(server_cmd: list[str], method: str, tool_name: str, args:
 
 # Query Vaelor balance feelessly
 response = call_sovereign_mcp(
-    ["node", "~/NullAITech/vaelor-network/src/mcp/vaelor_mcp.js"],
+    ["node", "/opt/vaelor-network/src/mcp/vaelor_mcp.js"],
     "tools/call",
     "vaelor_account_balance",
     {"account": "@1nc0gn30"}

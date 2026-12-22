@@ -15,6 +15,12 @@ stdp_enabled: true
 
 Autonomous tool-calling AI agent framework by Nous Research. Hermes operates across terminal, desktop, web, and messaging interfaces, providing multi-provider LLM backends, persistent memory, and skill-based continuous learning.
 
+## Where Zoth starts
+
+Zoth Studio and ZothOS start the user on cloud agents from Hermes Agent by Nous Research or AGY. Open Hermes with `hermes`, the desktop launcher, or `hermes chat -q "<query>"`. Open AGY with `agy`.
+
+Claude Code (`claude`), OpenAI Codex (`codex`), Gemini CLI (`gemini`), and OpenCode (`opencode`) stay installed. Their launchers, configs, and probe results stay available.
+
 > [!tip] Multi-Surface Execution
 > - **CLI:** `hermes chat -q "<query>"`
 > - **Gateway Telemetry (Read-Only):** `hermes-gateway status --json` and `hermes-gateway port --json`

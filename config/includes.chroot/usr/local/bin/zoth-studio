@@ -23,8 +23,8 @@ import urllib.error
 # Discovery of Studio Root directory
 CANDIDATE_ROOTS = [
     os.environ.get("STUDIO_ROOT", ""),
-    os.path.expanduser("~/NullAITech/zoth-studio-v2"),
-    os.path.expanduser("~/NullAITech/zoth-studio-v2"),
+    next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "zoth-studio-v2"), "/opt/zoth-studio-v2", "/opt/zoth/zoth-studio-v2") if os.path.exists(p)), "/opt/zoth-studio-v2"),
+    next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "zoth-studio-v2"), "/opt/zoth-studio-v2", "/opt/zoth/zoth-studio-v2") if os.path.exists(p)), "/opt/zoth-studio-v2"),
     "/opt/zoth-studio",
     "/usr/share/zoth-studio",
     os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "share/zoth-studio"),

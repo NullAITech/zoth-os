@@ -23,7 +23,7 @@ stdp_weight: 1.00
 # 🧅 ZothNet v1.2.2 Sovereign Mesh, Vaelor L1 DAG & ZML Architecture (`RFC-ZOTH-0102`)
 
 > [!abstract] Executive Summary
-> **ZothNet (`v1.2.2`)** is a zero-DNS, cryptographically sovereign peer-to-peer overlay network (`~/NullAITech/zothnet`, [https://zothnet.nullai.tech](https://zothnet.nullai.tech), [https://github.com/1nc0gn30/zothnet](https://github.com/1nc0gn30/zothnet)) engineered to eliminate metadata surveillance, cellular single-points-of-failure, and payment processor rent-seeking. It unifies **1,280-byte constant-size Sphinx Mixnet onion routing**, **ChaCha20-Poly1305 + X25519 + Ed25519** primitives, the **[[Vaelor Network|Vaelor L1 Feeless Account-Lattice DAG]]** (`0.00 VLR` gas fees forever, `+5.00 VLR` Proof-of-Relay rewards), **ZML (`Zoth Markup Language`, [https://zml.nullai.tech](https://zml.nullai.tech))**, and native binaries across Linux, Windows, macOS, and **Android 17 API 37 PIE (`zothnet-arm64.apk`)** verified on **Google Pixel 10 Pro**.
+> **ZothNet (`v1.2.2`)** is a zero-DNS, cryptographically sovereign peer-to-peer overlay network (`/opt/zothnet`, [https://zothnet.nullai.tech](https://zothnet.nullai.tech), [https://github.com/1nc0gn30/zothnet](https://github.com/1nc0gn30/zothnet)) engineered to eliminate metadata surveillance, cellular single-points-of-failure, and payment processor rent-seeking. It unifies **1,280-byte constant-size Sphinx Mixnet onion routing**, **ChaCha20-Poly1305 + X25519 + Ed25519** primitives, the **[[Vaelor Network|Vaelor L1 Feeless Account-Lattice DAG]]** (`0.00 VLR` gas fees forever, `+5.00 VLR` Proof-of-Relay rewards), **ZML (`Zoth Markup Language`, [https://zml.nullai.tech](https://zml.nullai.tech))**, and native binaries across Linux, Windows, macOS, and **Android 17 API 37 PIE (`zothnet-arm64.apk`)** verified on **Google Pixel 10 Pro**.
 
 Return to master index: [[00 Home]] · [[ZothNet Sovereign Mesh]].
 
@@ -116,7 +116,7 @@ Built directly into `pkg/web/dashboard.html` (`openOnboardingModal(0)`):
 
 ## 5. Android 17 (API 37) PIE Native APK & 24/7 Relay Node Guide
 
-### 5.1 Android 17 API 37 PIE Architecture (`~/NullAITech/zothnet-android/package_apk.sh`)
+### 5.1 Android 17 API 37 PIE Architecture (`/opt/zothnet-android/package_apk.sh`)
 - **Position Independent Executable (`-buildmode=pie`)**: Compiled via `CGO_ENABLED=0 GOOS=android GOARCH=arm64 go build -buildmode=pie -ldflags="-s -w"` and bundled at `lib/arm64-v8a/libzothnet.so` to satisfy strict SELinux `W^X` enforcement on Android 15, 16, and **Android 17 (API 37)**, verified on **Google Pixel 10 Pro**.
 - **24/7 Persistence Services (`ZothNetService.java` & `MainActivity.java`)**:
   - `ForegroundService` (`zothnet_mesh_channel`) prevents background process termination.

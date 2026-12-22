@@ -8,7 +8,7 @@ local_port: 9494
 local_url: http://127.0.0.1:9494
 studio_url: http://127.0.0.1:3000/tools/zoth-bounty
 github_url: https://github.com/1nc0gn30/zoth-bounty
-repo_path: ~/NullAITech/zoth-bounty
+repo_path: /opt/zoth-bounty
 status: verified
 access: 100% Free & Open Access
 stripe_coffee: https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X
@@ -33,7 +33,7 @@ tags:
 
 ## Architecture & Operational Overview
 
-1. **Developer Architecture (`~/NullAITech/zoth-bounty`)**:
+1. **Developer Architecture (`/opt/zoth-bounty`)**:
    - `server.js`: Zero-dependency Node.js HTTP server on port `9494` managing `data/bounties.json`, `data/communications.json`, live CPU thermal polling (`getThermals()`), Thunderbird SQLite inbox sync (`getThunderbirdRecent()`), and `runCoolStaticScan()`.
    - `sync_docs.js`: Synchronizes JSON bounty findings and communications into structured Markdown reports under `docs/`.
    - `tests/test_zoth_bounty.py`: Automated `pytest` suite verifying bounty/communication data invariants and HTTP `/health`, `/api/status`, and `/api/state` endpoints.
@@ -49,12 +49,12 @@ tags:
 ## Part I — Developer Perspective (Architecture, Automated Pytest Suite & API Contracts)
 
 ### Step 1: Repository Structure & Thermal Governor Sink Engine (`server.js`)
-Inspecting `~/NullAITech/zoth-bounty` directory layout, `data/bounties.json`, `data/communications.json`, and `getThermals()` in `server.js`:
+Inspecting `/opt/zoth-bounty` directory layout, `data/bounties.json`, `data/communications.json`, and `getThermals()` in `server.js`:
 
 ![Step 01 - Developer Architecture & Thermal Governor](Artifacts/zoth-bounty/zoth-bounty_01_dev_repo_architecture.jpg)
 
 ### Step 2: Running the Automated `pytest -v` Verification Suite
-Executing `pytest -v` in `~/NullAITech/zoth-bounty` to verify bounty dataset invariants and `/health` + `/api/state` HTTP contracts (`2 passed in 0.20s`):
+Executing `pytest -v` in `/opt/zoth-bounty` to verify bounty dataset invariants and `/health` + `/api/state` HTTP contracts (`2 passed in 0.20s`):
 
 ![Step 02 - Developer Automated Test Suite](Artifacts/zoth-bounty/zoth-bounty_02_dev_pytest_suite.jpg)
 

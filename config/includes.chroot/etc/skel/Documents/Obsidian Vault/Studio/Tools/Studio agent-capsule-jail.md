@@ -10,7 +10,7 @@ studio_url: http://127.0.0.1:3000/tools/agent-capsule-jail
 live_url: https://capsule.nullai.tech
 github_url: https://github.com/1nc0gn30/agent-capsule-jail
 cli_bin: /usr/local/bin/agent-capsule-jail
-repo_path: ~/NullAITech/agent-capsule-jail
+repo_path: /opt/agent-capsule-jail
 license: 100% Free & Open Access
 stripe_coffee: https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X
 solana_tip: GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK
@@ -52,7 +52,7 @@ tags:
 ### Part I — Developer Perspective: Repository Architecture & 40-Test Pytest Suite
 
 #### Step 01: Repository Inspection & Automated Pytest Suite (`40/40 Passed`)
-From a developer's perspective, we inspect `~/NullAITech/agent-capsule-jail` (`src/agent_capsule_jail/capsule.py`, `cli.py`, `server.py`, `telemetry.py`) and run `pytest -v` across all 40 unit and security tests (`test_bind_host.py`, `test_capsule.py`, `test_origin_guard.py`, `test_sandbox_security.py`, `test_static_traversal.py`), verifying Bubblewrap namespace isolation, read-only host mounts, secret stripping, and path-traversal guards.
+From a developer's perspective, we inspect `/opt/agent-capsule-jail` (`src/agent_capsule_jail/capsule.py`, `cli.py`, `server.py`, `telemetry.py`) and run `pytest -v` across all 40 unit and security tests (`test_bind_host.py`, `test_capsule.py`, `test_origin_guard.py`, `test_sandbox_security.py`, `test_static_traversal.py`), verifying Bubblewrap namespace isolation, read-only host mounts, secret stripping, and path-traversal guards.
 
 ![[attachments/tools/agent-capsule-jail_01_dev_pytest_suite.jpg]]
 

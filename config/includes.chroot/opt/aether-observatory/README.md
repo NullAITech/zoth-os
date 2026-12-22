@@ -11,7 +11,7 @@ Engineered by Neal Frazier Tech ([@1nc0gn30](https://github.com/1nc0gn30/aether-
 A single-page local telemetry workstation built on zero-dependency Node.js `>=22` (`node:http` + `node:sqlite`). It instruments real host hardware and sockets (`/proc/stat`, `/proc/meminfo`, `/proc/diskstats`, `/proc/net/dev`, `/sys/class/thermal`, `sensors(1)`, `ss -tlnp`) via async TTL-cached `execFile` probes (zero shell execution, zero external CDN requests, zero fake mocks).
 
 - **3D Daemon & Port Constellation**: Maps all listening TCP/TCP6 sockets onto concentric golden-angle 3D orbits joined with the Zoth Studio tool registry, with three interactive pipelines (**01 VECTOR**, **02 BRAILLE**, **03 DITHER**) and a secret-redacted Deep Socket Inspector drawer.
-- **Flight Odometers & Live Telemetry**: Split-flap odometers and real-time charts for CPU load/busy%, true CPU package temperature (`Package id 0` / `Tctl` / `x86_pkg_temp`), fan RPM, memory/swap pressure, and 14-day Git activity across `~/NullAITech`.
+- **Flight Odometers & Live Telemetry**: Split-flap odometers and real-time charts for CPU load/busy%, true CPU package temperature (`Package id 0` / `Tctl` / `x86_pkg_temp`), fan RPM, memory/swap pressure, and 14-day Git activity across `/opt`.
 - **Sonorium (WebAudio)**: Opt-in procedural drone routed through a lowpass filter and `DynamicsCompressorNode` master limiter into a 60fps FFT waterfall, dynamically modulated by live CPU, RAM, package thermal, and open socket counts.
 - **Time Machine Flight Recorder**: Persistent SQLite ring-buffer (`data/aether-flight.db`, 8,640 rows = 24h @ 10s cadence) with chronological scrubber, T1→T2 port/thermal/load diff, and one-click Markdown/JSON export.
 - **Sovereign AI Anomaly Triage**: Optional local triage via AGY Bridge (`:18000`), Ollama (`:11434`), AZOTH (`:8136`), or local CLIs, with an honest offline deterministic rule engine fallback.
@@ -47,7 +47,7 @@ All API, SSE, and `OPTIONS` preflight endpoints enforce strict loopback-only COR
 | `GET /health` · `GET /api/health` | Service health (`{"status":"ok","service":"aether-observatory","version":"2.0.0","port":8160,"bind":"127.0.0.1","db":...,"totalSnapshots":...}`) |
 | `GET /api/telemetry` · `GET /api/telemetry/live` | Live CPU, core %, CPU package temp (`Package id 0` priority), thermal zones, fan RPM, memory/swap, disk I/O, network counters, listening ports, process count |
 | `GET /api/constellation/nodes` | Live `ss -tlnp` listeners joined with `toolsData.js` (`port`, `proto` `tcp`/`tcp6`, `pid`, `uptimeSec`, `latencyMs`, secret-redacted `cmdline`) |
-| `GET /api/git/pulse` | Top 14 most recently active git repos under `NULLAI_ROOT` (default `~/NullAITech`) with branch, latest commit subject, 14-day count, and dirty file count |
+| `GET /api/git/pulse` | Top 14 most recently active git repos under `NULLAI_ROOT` (default `/opt`) with branch, latest commit subject, 14-day count, and dirty file count |
 | `GET /api/timeline/snapshots?limit=240` | SQLite ring-buffer frames (`limit` strictly validated integer `1..2000`; returns `totalCount`, `count`, `frames`) |
 | `GET /api/timeline/diff?t1=<epoch>&t2=<epoch>` | Spawned/terminated ports, thermal spikes, load/busy/memory/process deltas between two epoch-ms timestamps (`404` if either snapshot is missing) |
 | `GET /api/timeline/export.md` · `export.json` | Downloadable Markdown or JSON incident diff report for `?t1=&t2=` (or recent default window) |

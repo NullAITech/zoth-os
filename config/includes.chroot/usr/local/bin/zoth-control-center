@@ -9,16 +9,16 @@ import subprocess
 import sys
 
 SERVICES = [
-    ("Zoth Studio v2 (zoth.nullai.tech)", 3000, "/", "systemctl --user start zoth-control-center.service 2>/dev/null || (cd ~/NullAITech/zoth-studio-v2 && nohup npm run dev -- --port 3000 >/tmp/zoth-studio.log 2>&1 &)"),
-    ("Zoth QuickSite Starter (One-Shot + Netlify)", 8092, "/api/health", "systemctl --user start zoth-webgen.service 2>/dev/null || (nohup python3 ~/NullAITech/zoth-webgen/server.py --port 8092 >/tmp/zoth-webgen-server.log 2>&1 &)"),
-    ("Zoth Civilization (3D World)", 9393, "/api/status", "nohup node ~/NullAITech/zoth-civilization/server.js >/tmp/zoth-civ.log 2>&1 &"),
+    ("Zoth Studio v2 (zoth.nullai.tech)", 3000, "/", "systemctl --user start zoth-control-center.service 2>/dev/null || (cd /opt/zoth-studio-v2 && nohup npm run dev -- --port 3000 >/tmp/zoth-studio.log 2>&1 &)"),
+    ("Zoth QuickSite Starter (One-Shot + Netlify)", 8092, "/api/health", "systemctl --user start zoth-webgen.service 2>/dev/null || (nohup python3 /opt/zoth-webgen/server.py --port 8092 >/tmp/zoth-webgen-server.log 2>&1 &)"),
+    ("Zoth Civilization (3D World)", 9393, "/api/status", "nohup node /opt/zoth-civilization/server.js >/tmp/zoth-civ.log 2>&1 &"),
     ("Sovereign Agent Bridge (Signal/SimpleX/Matrix)", 8102, "/api/health", "systemctl --user start sovereign-agent-bridge.service"),
     ("Zoth Signal Bridge Dispatcher", 8768, "/health", "systemctl --user start zoth-signal-bridge.service"),
     ("Zoth SimpleX Bridge Dispatcher", 8767, "/health", "systemctl --user start zoth-simplex-bridge.service"),
     ("Zoth Mobile Relay Service", 8766, "/health", "systemctl --user start zoth-relay-mobile.service"),
     ("Zoth Cursor Daemon (Interactive Wallpaper)", 9989, "/", "systemctl --user start zoth-cursor-daemon.service"),
     ("Ollama Local LLM Runtime", 11434, "/api/tags", "nohup ollama serve >/tmp/zoth-ollama.log 2>&1 &"),
-    ("Neuro Memory Daemon", 8094, "/health", "nohup node ~/NullAITech/zoth-studio-v2/server/daemon-runner.mjs >/tmp/zoth-daemons.log 2>&1 &"),
+    ("Neuro Memory Daemon", 8094, "/health", "nohup node /opt/zoth-studio-v2/server/daemon-runner.mjs >/tmp/zoth-daemons.log 2>&1 &"),
 ]
 
 def check_port(port):

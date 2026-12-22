@@ -5,7 +5,7 @@ category: Swarm & Core
 local_port: 8141
 studio_route: http://127.0.0.1:3000/tools/zoth-swarm-multiplexer
 cli_binary: /usr/local/bin/zoth-swarm-multiplexer
-repo_path: ~/NullAITech/zoth-swarm-multiplexer
+repo_path: /opt/zoth-swarm-multiplexer
 status: VERIFIED_12_STEP_GALLERY
 updated: '2026-10-31'
 tags:
@@ -21,12 +21,12 @@ tags:
 ## Part 1: Developer Architecture & Verification Walkthrough
 
 ### Step 1: Repository Structure, Swarm Daemon & MCP Stdio Server
-Developers inspecting `~/NullAITech/zoth-swarm-multiplexer` can review `swarm_daemon.py` (21-Agent `SwarmMultiplexerEngine` + SSE stream), `swarm_cli.py`, `mcp_server.py` (JSON-RPC 2.0 MCP stdio server), and `index.html`.
+Developers inspecting `/opt/zoth-swarm-multiplexer` can review `swarm_daemon.py` (21-Agent `SwarmMultiplexerEngine` + SSE stream), `swarm_cli.py`, `mcp_server.py` (JSON-RPC 2.0 MCP stdio server), and `index.html`.
 
 ![Step 1: Developer Repository Architecture](~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/zoth-swarm-multiplexer/zoth-swarm-multiplexer_01_dev_repo_architecture.jpg)
 
 ### Step 2: Automated Pytest Verification Suite (`pytest -v`)
-Running `pytest -v` in `~/NullAITech/zoth-swarm-multiplexer` executes all 12 unit and MCP protocol tests (`test_engine_initialization`, `test_agent_schema_integrity`, `test_execute_single_agent`, `test_broadcast_all_agents`, `test_switch_harness_and_model`, `test_mcp_tools_list`, `12 passed in 0.04s`).
+Running `pytest -v` in `/opt/zoth-swarm-multiplexer` executes all 12 unit and MCP protocol tests (`test_engine_initialization`, `test_agent_schema_integrity`, `test_execute_single_agent`, `test_broadcast_all_agents`, `test_switch_harness_and_model`, `test_mcp_tools_list`, `12 passed in 0.04s`).
 
 ![Step 2: Developer Pytest Verification Suite](~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/zoth-swarm-multiplexer/zoth-swarm-multiplexer_02_dev_pytest_suite.jpg)
 

@@ -17,7 +17,25 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 HERE = Path(__file__).resolve().parent
-DEFAULT_TOOLS_JS = Path("/home/zoth/NullAITech/zoth-studio-v2/src/data/toolsData.js")
+
+
+def default_tools_js() -> Path:
+    """Studio tool catalog. A personal home path is never the default."""
+    override = os.environ.get("ZOTH_STUDIO_TOOLS_JS", "").strip()
+    if override:
+        return Path(override)
+    dev_root = os.environ.get("ZOTH_DEV_ROOT", "/mnt/zoth-dev").strip() or "/mnt/zoth-dev"
+    candidates = [
+        Path(dev_root) / "zoth-studio-v2" / "src" / "data" / "toolsData.js",
+        Path("/opt/zoth-studio/src/data/toolsData.js"),
+    ]
+    for candidate in candidates:
+        if candidate.is_file():
+            return candidate
+    return candidates[0]
+
+
+DEFAULT_TOOLS_JS = default_tools_js()
 DEFAULT_OUT = HERE / "catalog.json"
 
 CATEGORIES: List[Dict[str, str]] = [
@@ -320,7 +338,7 @@ CORE_DESKTOP_APPS: List[Dict[str, Any]] = [
         "name": "Zoth Workspaces",
         "category_id": "system-hardware",
         "original_category": "ZothOS Core",
-        "description": "Eight named KDE Plasma 6 virtual desktops with multi-monitor output layout management.",
+        "description": "Workspace board for Plasma desktops: create one, jump to it, and seal its private folder for the accounts you allow. Screen layout still places an external monitor on its own output.",
         "version": "3.4.0",
         "execution_type": "local_cli",
         "cli_bins": ["zoth-workspaces"],

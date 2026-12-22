@@ -8,7 +8,7 @@ executionType: "hybrid"
 
 # Zoth GitHub Studio & Autonomous Repo Workstation
 
-Hybrid dual-org GitHub Ops workstation (`v2.3.0`) combining read-only loopback `:3000` inspection of local `git`/`gh`/`gpg`/`ssh` toolchains and `~/NullAITech/` dual-org (`NullAITech` + `1nc0gn30`) repository parity with 100% offline browser Git status/remote auditing, Conventional Commit release synthesis, GitHub Actions CI-gate linting, and zero-secret SSH/GPG commit-signing playbooks.
+Hybrid dual-org GitHub Ops workstation (`v2.3.0`) combining read-only loopback `:3000` inspection of local `git`/`gh`/`gpg`/`ssh` toolchains and `/opt/` dual-org (`NullAITech` + `1nc0gn30`) repository parity with 100% offline browser Git status/remote auditing, Conventional Commit release synthesis, GitHub Actions CI-gate linting, and zero-secret SSH/GPG commit-signing playbooks.
 
 ## Specification & Taxonomy
 

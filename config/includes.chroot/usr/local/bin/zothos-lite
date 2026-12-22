@@ -11,8 +11,8 @@ if "--electron" in _z_sys.argv[1:] or (_z_sys.argv[1:] and _z_sys.argv[1] in ("d
     _z_rem = [a for a in _z_sys.argv[1:] if a not in ("--electron", "desktop", "electron")]
     _z_cand = _z_os.path.abspath(_z_os.path.join(_BIN_DIR, ".."))
     _z_rdir = _z_cand if _z_os.path.exists(_z_os.path.join(_z_cand, "electron", "main.cjs")) else (
-        _z_os.path.expanduser("~/NullAITech/zothos-lite")
-        if _z_os.path.exists(_z_os.path.expanduser("~/NullAITech/zothos-lite/electron/main.cjs"))
+        _z_os.path.expanduser("/opt/zothos-lite")
+        if _z_os.path.exists(_z_os.path.expanduser("/opt/zothos-lite/electron/main.cjs"))
         else "/opt/zothos-lite"
     )
     _z_el = _z_sh.which("electron") or "/usr/local/bin/electron"

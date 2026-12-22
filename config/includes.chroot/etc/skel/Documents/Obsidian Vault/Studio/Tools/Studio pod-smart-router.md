@@ -7,7 +7,7 @@ local_port: 8117
 studio_route: http://127.0.0.1:3000/tools/pod-smart-router
 standalone_url: http://127.0.0.1:8117
 cli_command: pod-smart-router
-repo_path: ~/NullAITech/pod-smart-router
+repo_path: /opt/pod-smart-router
 status: verified
 verification_level: 12-point-real-walkthrough
 screenshots_count: 12
@@ -34,7 +34,7 @@ tags:
 ## Part 1 — Developer & Maintainer Walkthrough (Source, Tests & API Contracts)
 
 ### Step 1.1: Repository Layout & Local Editable Installation
-Developers cloning `~/NullAITech/pod-smart-router` inspect the Python package (`src/pod_smart_router/core.py`, `cli.py`, `server.py`, `mcp_server.py`), the standalone Bento Cockpit UI (`public/index.html`, `public/app.js`, `public/style.css`), and the global ZothOS CLI symlink at `/usr/local/bin/pod-smart-router`.
+Developers cloning `/opt/pod-smart-router` inspect the Python package (`src/pod_smart_router/core.py`, `cli.py`, `server.py`, `mcp_server.py`), the standalone Bento Cockpit UI (`public/index.html`, `public/app.js`, `public/style.css`), and the global ZothOS CLI symlink at `/usr/local/bin/pod-smart-router`.
 
 ![Step 1.1: Developer Repo Structure & CLI Symlink](Artifacts/pod-smart-router/pod-smart-router_01_dev_repo_and_install.jpg)
 

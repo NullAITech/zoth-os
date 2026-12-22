@@ -1345,7 +1345,7 @@ health_score: 100
         # If bundle doesn't exist or re-compile is requested
         if not bundle_file.exists() or args.get("refresh", True) is False:
             try:
-                script_path = Path("~/NullAITech/zoth-os/bin/zoth-second-brain")
+                script_path = Path("/usr/local/bin/zoth-second-brain")
                 if script_path.exists() and os.access(script_path, os.X_OK):
                     subprocess.run([str(script_path), "bundle"], capture_output=True, timeout=15)
             except Exception:

@@ -21,7 +21,7 @@ TOOL_PORT = 5173
 
 def _repo_candidates():
     return [
-        os.path.expanduser('~/NullAITech/bolt.diy'),
+        next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'bolt.diy'), '/opt/bolt.diy', '/opt/zoth/bolt.diy') if os.path.exists(p)), '/opt/bolt.diy'),
         '/opt/bolt.diy',
         '/opt/zoth-bolt',
         os.path.expanduser('~/bolt.diy'),
@@ -231,7 +231,7 @@ def main():
             sys.exit(1)
 
         slug = res.get("slug") or "local-business"
-        out_dir = parsed.out_dir.strip() or os.path.expanduser(f"~/NullAITech/bolt-sites/{slug}")
+        out_dir = parsed.out_dir.strip() or os.path.expanduser(f"/opt/bolt-sites/{slug}")
         os.makedirs(out_dir, exist_ok=True)
         for rel_path, content in (res.get("files") or {}).items():
             dest = os.path.join(out_dir, rel_path.lstrip("/"))

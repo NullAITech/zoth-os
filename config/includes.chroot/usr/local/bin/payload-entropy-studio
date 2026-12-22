@@ -8,9 +8,9 @@ TOOL_DESC = '100% in-browser Shannon entropy waveform visualizer, 32-byte slidin
 TOOL_VERSION = '2.5.0'
 TOOL_CATEGORY = 'Security & Recon'
 TOOL_PORT = 8080
-REPO_DIR = os.path.expanduser('~/NullAITech/payload-entropy-studio')
-PY_CLI = os.path.expanduser('~/NullAITech/payload-entropy-studio/src/payload_entropy_studio/cli.py')
-PKG_DIR = os.path.expanduser('~/NullAITech/payload-entropy-studio/src')
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'payload-entropy-studio'), '/opt/payload-entropy-studio', '/opt/zoth/payload-entropy-studio') if os.path.exists(p)), '/opt/payload-entropy-studio')
+PY_CLI = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'payload-entropy-studio/src/payload_entropy_studio/cli.py'), '/opt/payload-entropy-studio/src/payload_entropy_studio/cli.py', '/opt/zoth/payload-entropy-studio/src/payload_entropy_studio/cli.py') if os.path.exists(p)), '/opt/payload-entropy-studio/src/payload_entropy_studio/cli.py')
+PKG_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'payload-entropy-studio/src'), '/opt/payload-entropy-studio/src', '/opt/zoth/payload-entropy-studio/src') if os.path.exists(p)), '/opt/payload-entropy-studio/src')
 STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 

@@ -8,7 +8,7 @@ local_port: 8152
 local_url: http://127.0.0.1:8152
 studio_url: http://127.0.0.1:3000/tools/zoth-x-connector
 github_url: https://github.com/1nc0gn30/zoth-x-connector
-repo_path: ~/NullAITech/zoth-x-connector
+repo_path: /opt/zoth-x-connector
 status: verified
 access: 100% Free & Open Access
 stripe_coffee: https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X
@@ -33,7 +33,7 @@ tags:
 
 ## Architecture & Operational Overview
 
-1. **Developer Architecture (`~/NullAITech/zoth-x-connector`)**:
+1. **Developer Architecture (`/opt/zoth-x-connector`)**:
    - `server.mjs`: Local loopback server on port `8152` exposing `GET /health`, `GET /api/status`, `GET /api/accounts`, `POST /api/accounts`, `POST /api/run`, and `POST /api/timer`.
    - `public/`: Sovereign workstation UI with multi-account OAuth status, live campaign runner, systemd timer controls, 4-step visual guide, and embedded 16s MP4 video walkthrough.
    - Zero-secret repository hygiene enforced via `.gitignore` and Gitleaks (`~/.config/zoth-vault/` stays strictly local).

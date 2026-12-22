@@ -3,7 +3,7 @@
 Monitors and auto-spools live agent events from:
 1. Google Antigravity transcripts (~/.gemini/antigravity-cli/brain/*/transcript.jsonl)
 2. Grok chat history sessions (~/.grok/sessions/*/*/chat_history.jsonl)
-3. Zoth Civilization colony state & subconscious thoughts (~/NullAITech/zoth-civilization/data/)
+3. Zoth Civilization colony state and subconscious thoughts (/opt/zoth-civilization/data, or the dev tree when it is mounted)
 
 Transforms live agent turns, tool executions, and autonomous thoughts into
 synaptic engrams, triggers biological spreading activation, and broadcasts
@@ -49,7 +49,9 @@ class AgentSpooler:
         self.home = Path.home()
         self.antigravity_dir = self.home / ".gemini" / "antigravity-cli" / "brain"
         self.grok_dir = self.home / ".grok" / "sessions"
-        self.civ_dir = self.home / "NullAITech" / "zoth-civilization" / "data"
+        _dev = (os.environ.get("ZOTH_DEV_ROOT") or "/mnt/zoth-dev").strip() or "/mnt/zoth-dev"
+        _civ = Path(_dev) / "zoth-civilization" / "data"
+        self.civ_dir = _civ if _civ.is_dir() else Path("/opt/zoth-civilization/data")
 
     def start(self) -> None:
         """Start the background spooler thread."""

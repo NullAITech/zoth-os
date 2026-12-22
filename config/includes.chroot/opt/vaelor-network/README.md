@@ -449,7 +449,7 @@ Vaelor exposes 17 native Layer-1 Model Context Protocol (MCP) tools for Claude D
   "mcpServers": {
     "vaelor-l1": {
       "command": "node",
-      "args": ["~/NullAITech/vaelor-network/src/mcp/vaelor_mcp.js"]
+      "args": ["/opt/vaelor-network/src/mcp/vaelor_mcp.js"]
     }
   }
 }
@@ -665,7 +665,7 @@ Solves enterprise CFO governance requirements where capital disbursements cannot
 The comprehensive automated test suite validates all 33 features, including Ed25519 signatures, Pedersen commitments, 5-Validator BFT Quorum certificates, credit line underwriting, 28-feature drop-in SDK (`vaelor-pay.js`), 17 MCP tools, `vaelor-cli`, creator feeless tip jars, dynamic loyalty cashback tiers, multi-currency merchant FX treasury auto-sweep, zero-penalty protected commerce escrows, high-throughput multi-account DAG stress benchmark, sovereign 1-click CPA tax exporter, ZothOS passphrase-gated P2P encrypted messenger, binary Merkle state root integrity audit, and 2-of-3 corporate multi-sig treasury:
 
 ```bash
-cd ~/NullAITech/vaelor-network
+cd /opt/vaelor-network
 node test/verify_lattice.js
 ```
 

@@ -117,7 +117,7 @@ def main() -> None:
         res = subprocess.run([sys.executable, "-m", "badge3d_coin_generator.cli"] + args, cwd=str(repo_dir), env=env)
         sys.exit(res.returncode)
 
-    print(f"Error: badge3d-coin-generator package not found in /opt or ~/NullAITech", file=sys.stderr)
+    print(f"Error: badge3d-coin-generator package not found in /opt or /opt", file=sys.stderr)
     sys.exit(1)
 
 

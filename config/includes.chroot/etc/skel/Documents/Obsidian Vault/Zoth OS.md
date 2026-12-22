@@ -35,10 +35,10 @@ stdp_weight: 0.99
 | :--- | :--- |
 | **Full ISO Version** | `v3.4.0` (`VERSION` = `3.4.0` in `NullAITech/zoth-os`) |
 | **Lite Web OS Version** | `v1.1.0` (`NullAITech/zothos-lite` on port `:8145`) |
-| **Primary GitHub Repo** | `~/NullAITech/zoth-os` → [https://github.com/NullAITech/zoth-os](https://github.com/NullAITech/zoth-os) (`main`) |
+| **Primary GitHub Repo** | `/opt/zoth-os` → [https://github.com/NullAITech/zoth-os](https://github.com/NullAITech/zoth-os) (`main`) |
 | **Mirror GitHub Repo** | [https://github.com/1nc0gn30/zoth-os](https://github.com/1nc0gn30/zoth-os) (`main`) |
-| **Official Website** | `~/NullAITech/zoth-os-website` → [https://zothos.nullai.tech](https://zothos.nullai.tech) |
-| **Chroot Skeleton Path** | `~/NullAITech/zoth-os/config/includes.chroot/` (synced with [[Repo vs Live OS]]) |
+| **Official Website** | `/opt/zoth-os-website` → [https://zothos.nullai.tech](https://zothos.nullai.tech) |
+| **Chroot Skeleton Path** | `/opt/zoth-os/config/includes.chroot/` (synced with [[Repo vs Live OS]]) |
 | **Architect** | 1nc0gn30 (`@1nc0gn30`) • [NullAI Platform](https://nullai.tech) • [1nc0gn30.si](https://1nc0gn30.si) |
 
 ---
@@ -112,7 +112,7 @@ Laptop `eDP-1` (`0,0`) + extended monitor `DP-3` (`1920,0`). Run `zoth-workspace
 | Command | Role & Verification |
 | :--- | :--- |
 | `zoth-cockpit` | Terminal & Electron Swarm Command Deck (`/opt/zoth-cockpit`) |
-| `zoth-studio` | Launch [[Zoth Studio]] (`~/NullAITech/zoth-studio-v2` / `:3000`) |
+| `zoth-studio` | Launch [[Zoth Studio]] (`/opt/zoth-studio-v2` / `:3000`) |
 | `zothnet` | [[ZothNet Sovereign Mesh]] daemon, `zothnet monitor` 60fps Braille radar TUI, ZML compiler & Vaelor ledger CLI |
 | `zoth-cursorz` | Multi-agent virtual cursor engine (`:9990`), 3D Braille trails, workflow trainer & Android APK builder |
 | `zoth-control-center` | Hardware, thermal & systemd daemon supervisor |

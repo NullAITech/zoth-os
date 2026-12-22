@@ -14,12 +14,12 @@ It monitors core runtime engines and development servers across the Zoth ecosyst
 
 ### Supervised Services & Ports
 
-- **Zoth Studio v2**: Port `3000` (`~/NullAITech/zoth-studio-v2`)
-- **Zoth Civilization**: Port `9393` (`~/NullAITech/zoth-civilization/server.js`)
-- **Zoth WebGen**: Port `5173` (`~/NullAITech/bolt.diy`)
+- **Zoth Studio v2**: Port `3000` (`/opt/zoth-studio-v2`)
+- **Zoth Civilization**: Port `9393` (`/opt/zoth-civilization/server.js`)
+- **Zoth WebGen**: Port `5173` (`/opt/bolt.diy`)
 - **Ollama Local LLM**: Port `11434` (`ollama serve`)
-- **Neuro Memory Daemon**: Port `8094` (`~/NullAITech/zoth-studio-v2/server/daemon-runner.mjs`)
-- **Sovereign Agent Bridge**: Port `8102` (`~/NullAITech/zoth-studio-v2/server/daemon-runner.mjs`)
+- **Neuro Memory Daemon**: Port `8094` (`/opt/zoth-studio-v2/server/daemon-runner.mjs`)
+- **Sovereign Agent Bridge**: Port `8102` (`/opt/zoth-studio-v2/server/daemon-runner.mjs`)
 
 ### CLI Commands & Features
 

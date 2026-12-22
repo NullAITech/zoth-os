@@ -14,9 +14,9 @@ Chroot entry is a symlink → `agent-mock-twin`.
 
 The script attempts to resolve and launch `agent-mock-twin` using a three-tier fallback order:
 
-1. **Primary Binary**: Executes `~/NullAITech/agent-mock-twin/bin/agent-mock-twin` if executable.
-2. **Alternate Binary**: Executes `~/NullAITech/agent-mock-twin/bin/agent-mock` if executable.
-3. **Python Module Fallback**: If neither binary exists, checks for `~/NullAITech/agent-mock-twin/src/agent_mock_twin`. If present, prepends `src` to `PYTHONPATH` and runs:
+1. **Primary Binary**: Executes `/opt/agent-mock-twin/bin/agent-mock-twin` if executable.
+2. **Alternate Binary**: Executes `/opt/agent-mock-twin/bin/agent-mock` if executable.
+3. **Python Module Fallback**: If neither binary exists, checks for `/opt/agent-mock-twin/src/agent_mock_twin`. If present, prepends `src` to `PYTHONPATH` and runs:
    ```bash
    exec python3 -m agent_mock_twin.cli "$@"
    ```
@@ -25,9 +25,9 @@ The script attempts to resolve and launch `agent-mock-twin` using a three-tier f
 ## Paths
 
 - **Wrapper Script**: `/usr/local/bin/zoth-mock-twin`
-- **Repository Root**: `~/NullAITech/agent-mock-twin`
-- **Primary Binary**: `~/NullAITech/agent-mock-twin/bin/agent-mock-twin`
-- **Alternate Binary**: `~/NullAITech/agent-mock-twin/bin/agent-mock`
+- **Repository Root**: `/opt/agent-mock-twin`
+- **Primary Binary**: `/opt/agent-mock-twin/bin/agent-mock-twin`
+- **Alternate Binary**: `/opt/agent-mock-twin/bin/agent-mock`
 
 ## See also
 

@@ -37,7 +37,7 @@ def resolve_repo_root() -> Path:
     candidates = [
         script_dir.parent,
         Path("/opt/creatorplaybooks"),
-        Path.home() / "NullAITech" / "creatorplaybooks",
+        Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "creatorplaybooks",
     ]
     for cand in candidates:
         if (cand / "shared" / "creators.json").is_file():

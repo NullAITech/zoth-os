@@ -8,9 +8,9 @@ TOOL_DESC = "100% in-browser social content formatting, viral thread splitter, v
 TOOL_VERSION = "2.5.0"
 TOOL_CATEGORY = "Automation"
 TOOL_PORT = 8091
-REPO_DIR = os.path.expanduser("~/NullAITech/omnipost-social-engine")
-PY_CLI = os.path.expanduser("~/NullAITech/omnipost-social-engine/src/omnipost_social_engine/cli.py")
-PKG_DIR = os.path.expanduser("~/NullAITech/omnipost-social-engine/src")
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "omnipost-social-engine"), "/opt/omnipost-social-engine", "/opt/zoth/omnipost-social-engine") if os.path.exists(p)), "/opt/omnipost-social-engine")
+PY_CLI = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "omnipost-social-engine/src/omnipost_social_engine/cli.py"), "/opt/omnipost-social-engine/src/omnipost_social_engine/cli.py", "/opt/zoth/omnipost-social-engine/src/omnipost_social_engine/cli.py") if os.path.exists(p)), "/opt/omnipost-social-engine/src/omnipost_social_engine/cli.py")
+PKG_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "omnipost-social-engine/src"), "/opt/omnipost-social-engine/src", "/opt/zoth/omnipost-social-engine/src") if os.path.exists(p)), "/opt/omnipost-social-engine/src")
 STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 

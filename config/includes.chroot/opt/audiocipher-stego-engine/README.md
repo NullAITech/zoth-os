@@ -33,7 +33,7 @@ AudioCipher Stego Studio implements acoustic cryptography and waveform signal pr
 ```
 audiocipher-stego-engine/
 ├── bin/
-│   ├── audiocipher-stego-engine           # Unified ZothOS CLI wrapper (/opt + ~/NullAITech)
+│   ├── audiocipher-stego-engine           # Unified ZothOS CLI wrapper (/opt + /opt)
 │   ├── audiocipher-stego-engine-tui       # Live :8096 Unicode U+2800 Braille Telemetry TUI
 │   └── audiocipher.js                     # Optional Node / Electron launcher
 ├── systemd/

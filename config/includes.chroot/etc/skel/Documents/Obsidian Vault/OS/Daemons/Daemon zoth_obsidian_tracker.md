@@ -8,7 +8,7 @@ port: 8151
 subsystem: "Memory & STDP"
 status: "active"
 health_url: "http://127.0.0.1:8151/api/health"
-repo: "~/NullAITech/zoth-obsidian-tracker"
+repo: "/opt/zoth-obsidian-tracker"
 ---
 
 # 📚 zoth-obsidian-tracker (`:8151`)
@@ -18,7 +18,7 @@ Interactive Obsidian Second Brain Explorer & 72-Tool Sovereign Verification Matr
 - **Name:** `zoth-obsidian-tracker`
 - **Ports:** `8151`
 - **Health:** `http://127.0.0.1:8151/api/health`
-- **Repo:** `~/NullAITech/zoth-obsidian-tracker`
+- **Repo:** `/opt/zoth-obsidian-tracker`
 
 ## See also
 

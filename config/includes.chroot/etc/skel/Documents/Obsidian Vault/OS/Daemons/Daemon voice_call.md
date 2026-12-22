@@ -6,7 +6,7 @@ port: 8114
 subsystem: "Voice & Audio"
 status: "standby"
 health_url: "http://127.0.0.1:8114/health"
-repo: "~/NullAITech/agent-voice-call"
+repo: "/opt/agent-voice-call"
 ---
 
 # agent-voice-call
@@ -17,7 +17,7 @@ Sovereign Live Voice Calling & Full-Duplex Cockpit
 - **Ports:** 8114
 - **Health:** `http://127.0.0.1:8114/health`
 - **Stats:** `http://127.0.0.1:8114/health`
-- **Repo:** `~/NullAITech/agent-voice-call`
+- **Repo:** `/opt/agent-voice-call`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

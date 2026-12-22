@@ -35,12 +35,12 @@ DESK_ENTRIES = {
     },
     "hermes-agent.desktop": {
         "Name": "Hermes Agent",
-        "Comment": "Hermes Agent Autonomous Gateway",
+        "Comment": "Cloud agent by Nous Research",
         "Exec": "xfce4-terminal -T 'Hermes Agent' -e 'hermes'",
         "Icon": "hermes-agent",
         "Terminal": "false",
         "Categories": "Development;ArtificialIntelligence;",
-        "Keywords": "hermes;agent;gateway;autonomous;ai;",
+        "Keywords": "hermes;nous;research;agent;gateway;autonomous;ai;",
         "MimeType": "application/x-hermes-agent;"
     },
     "claude-code.desktop": {

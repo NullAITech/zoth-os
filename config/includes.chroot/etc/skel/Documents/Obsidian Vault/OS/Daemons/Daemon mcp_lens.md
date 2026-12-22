@@ -6,7 +6,7 @@ port: 8109
 subsystem: "MCP Infrastructure"
 status: "standby"
 health_url: "http://127.0.0.1:8109/api/health"
-repo: "~/NullAITech/mcp-lens"
+repo: "/opt/mcp-lens"
 ---
 
 # mcp-lens
@@ -17,7 +17,7 @@ Zero-Dep MCP Sniffer & Token Weight Auditor
 - **Ports:** 8109
 - **Health:** `http://127.0.0.1:8109/api/health`
 - **Stats:** `http://127.0.0.1:8109/api/stats`
-- **Repo:** `~/NullAITech/mcp-lens`
+- **Repo:** `/opt/mcp-lens`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

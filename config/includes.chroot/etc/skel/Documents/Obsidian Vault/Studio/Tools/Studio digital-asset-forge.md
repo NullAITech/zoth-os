@@ -52,9 +52,9 @@ braille_archetype: "Relativistic Black Hole Accretion Disk"
 ## Part I — Developer Perspective (Architecture, Automated Tests & API Contracts)
 
 ### Step 1 — Inspecting Repository Architecture & Python Modules
-Developers working on `digital-asset-forge` inspect `~/NullAITech/digital-asset-forge/src/digital_asset_forge/`, containing `cli.py`, `etsy_copywriter.py`, `mcp_server.py`, `pack_generator.py`, `printing_guide.py`, `ratios.py`, and `server.py`:
+Developers working on `digital-asset-forge` inspect `/opt/digital-asset-forge/src/digital_asset_forge/`, containing `cli.py`, `etsy_copywriter.py`, `mcp_server.py`, `pack_generator.py`, `printing_guide.py`, `ratios.py`, and `server.py`:
 ```bash
-cd ~/NullAITech/digital-asset-forge
+cd /opt/digital-asset-forge
 ls -la src/digital_asset_forge/
 cat pyproject.toml
 ```
@@ -65,7 +65,7 @@ cat pyproject.toml
 ### Step 2 — Running the Pytest Automated Test Suite (11 Passed)
 Developers execute the `pytest` verification suite covering all 5 industry-standard ratio families (`2x3`, `3x4`, `4x5`, `11x14`, `iso`), 300 DPI validation thresholds, centered aspect-ratio crop calculations, Etsy 20MB multi-ZIP splitting, printing guide generation, and 13-tag `<=20 char` Etsy SEO constraints:
 ```bash
-cd ~/NullAITech/digital-asset-forge
+cd /opt/digital-asset-forge
 PYTHONPATH=src pytest -v tests
 ```
 - **Result**: `11 passed in 0.04s` with zero errors.

@@ -32,6 +32,18 @@ from urllib.parse import urlparse, parse_qs
 
 DEFAULT_PORT = 8141
 
+def _product_dir(rel: str = "") -> str:
+    """Directory for a product tree. A personal checkout is never the default."""
+    dev = (os.environ.get("ZOTH_SRC_ROOT") or os.environ.get("ZOTH_DEV_ROOT") or "/mnt/zoth-dev").strip() or "/mnt/zoth-dev"
+    roots = (dev, "/opt", "/opt/zoth")
+    for root in roots:
+        candidate = os.path.join(root, rel) if rel else root
+        if os.path.isdir(candidate):
+            return candidate
+    return os.path.join("/opt", rel) if rel else "/opt"
+
+
+
 # -----------------------------------------------------------------------------
 # 21 PANTHEON AGENTS SPECIFICATION
 # -----------------------------------------------------------------------------
@@ -44,7 +56,7 @@ PANTHEON_AGENTS = [
         "pet": "🐺",
         "default_harness": "agy",
         "default_model": "claude-3-7-sonnet",
-        "default_pwd": "~/NullAITech/zoth-studio-v2",
+        "default_pwd": _product_dir("zoth-studio-v2"),
     },
     {
         "id": "NEXUS",
@@ -54,7 +66,7 @@ PANTHEON_AGENTS = [
         "pet": "🌌",
         "default_harness": "claude-code",
         "default_model": "claude-3-7-sonnet",
-        "default_pwd": "~/NullAITech",
+        "default_pwd": _product_dir(),
     },
     {
         "id": "VIGIL",
@@ -64,7 +76,7 @@ PANTHEON_AGENTS = [
         "pet": "👁️",
         "default_harness": "codex",
         "default_model": "deepseek-r1:70b",
-        "default_pwd": "~/NullAITech/zoth-micro-repos",
+        "default_pwd": _product_dir("zoth-micro-repos"),
     },
     {
         "id": "MERCURY",
@@ -74,7 +86,7 @@ PANTHEON_AGENTS = [
         "pet": "🐲",
         "default_harness": "hermes-agent",
         "default_model": "hermes-3:70b",
-        "default_pwd": "~/NullAITech/zoth-webgen",
+        "default_pwd": _product_dir("zoth-webgen"),
     },
     {
         "id": "GHOSTBYTE",
@@ -84,7 +96,7 @@ PANTHEON_AGENTS = [
         "pet": "👻",
         "default_harness": "agy",
         "default_model": "claude-3-5-sonnet",
-        "default_pwd": "~/NullAITech/envguard-secrets-vault",
+        "default_pwd": _product_dir("envguard-secrets-vault"),
     },
     {
         "id": "ATHENA",
@@ -94,7 +106,7 @@ PANTHEON_AGENTS = [
         "pet": "🦉",
         "default_harness": "opencode",
         "default_model": "gpt-4.5",
-        "default_pwd": "~/NullAITech/aeo-graph-engine",
+        "default_pwd": _product_dir("aeo-graph-engine"),
     },
     {
         "id": "CHRONOS",
@@ -104,7 +116,7 @@ PANTHEON_AGENTS = [
         "pet": "⌛",
         "default_harness": "claude-code",
         "default_model": "claude-3-7-sonnet",
-        "default_pwd": "~/NullAITech/cron-rhythm-studio",
+        "default_pwd": _product_dir("cron-rhythm-studio"),
     },
     {
         "id": "DRACO",
@@ -114,7 +126,7 @@ PANTHEON_AGENTS = [
         "pet": "🐉",
         "default_harness": "codex",
         "default_model": "deepseek-r1:70b",
-        "default_pwd": "~/NullAITech",
+        "default_pwd": _product_dir(),
     },
     {
         "id": "IGNIS",
@@ -124,7 +136,7 @@ PANTHEON_AGENTS = [
         "pet": "🔥",
         "default_harness": "hermes-agent",
         "default_model": "qwen2.5-coder:32b",
-        "default_pwd": "~/NullAITech/zoth-studio-v2",
+        "default_pwd": _product_dir("zoth-studio-v2"),
     },
     {
         "id": "KAI",
@@ -134,7 +146,7 @@ PANTHEON_AGENTS = [
         "pet": "⚔️",
         "default_harness": "agy",
         "default_model": "claude-3-5-sonnet",
-        "default_pwd": "~/NullAITech",
+        "default_pwd": _product_dir(),
     },
     {
         "id": "LYCAN",
@@ -144,7 +156,7 @@ PANTHEON_AGENTS = [
         "pet": "🐺",
         "default_harness": "hermes-agent",
         "default_model": "hermes-3:70b",
-        "default_pwd": "~/NullAITech/web-security-guard",
+        "default_pwd": _product_dir("web-security-guard"),
     },
     {
         "id": "ONYX",
@@ -154,7 +166,7 @@ PANTHEON_AGENTS = [
         "pet": "💎",
         "default_harness": "codex",
         "default_model": "deepseek-r1:70b",
-        "default_pwd": "~/NullAITech/NullAI-HexStrike-AI-Terminal",
+        "default_pwd": _product_dir("NullAI-HexStrike-AI-Terminal"),
     },
     {
         "id": "SCORPIUS",
@@ -164,7 +176,7 @@ PANTHEON_AGENTS = [
         "pet": "🦂",
         "default_harness": "agy",
         "default_model": "claude-3-7-sonnet",
-        "default_pwd": "~/NullAITech/NullAI-HexStrike-AI-Terminal",
+        "default_pwd": _product_dir("NullAI-HexStrike-AI-Terminal"),
     },
     {
         "id": "PIXEL-SHIBA",
@@ -174,7 +186,7 @@ PANTHEON_AGENTS = [
         "pet": "🐕",
         "default_harness": "opencode",
         "default_model": "llama3.3:70b",
-        "default_pwd": "~/NullAITech/envguard-secrets-vault",
+        "default_pwd": _product_dir("envguard-secrets-vault"),
     },
     {
         "id": "KITSUNE",
@@ -184,7 +196,7 @@ PANTHEON_AGENTS = [
         "pet": "🦊",
         "default_harness": "claude-code",
         "default_model": "claude-3-7-sonnet",
-        "default_pwd": "~/NullAITech/zoth-webgen",
+        "default_pwd": _product_dir("zoth-webgen"),
     },
     {
         "id": "LEVIATHAN",
@@ -194,7 +206,7 @@ PANTHEON_AGENTS = [
         "pet": "🐋",
         "default_harness": "agy",
         "default_model": "claude-3-5-sonnet",
-        "default_pwd": "~/NullAITech/vector-search-engine",
+        "default_pwd": _product_dir("vector-search-engine"),
     },
     {
         "id": "AQUILA",
@@ -204,7 +216,7 @@ PANTHEON_AGENTS = [
         "pet": "🦅",
         "default_harness": "hermes-agent",
         "default_model": "hermes-3:70b",
-        "default_pwd": "~/NullAITech/cwv-speed-engine",
+        "default_pwd": _product_dir("cwv-speed-engine"),
     },
     {
         "id": "KRAKEN",
@@ -214,7 +226,7 @@ PANTHEON_AGENTS = [
         "pet": "🦑",
         "default_harness": "opencode",
         "default_model": "qwen2.5-coder:32b",
-        "default_pwd": "~/NullAITech/sovereign-agent-bridge",
+        "default_pwd": _product_dir("sovereign-agent-bridge"),
     },
     {
         "id": "AETHER",
@@ -224,7 +236,7 @@ PANTHEON_AGENTS = [
         "pet": "⚡",
         "default_harness": "claude-code",
         "default_model": "claude-3-7-sonnet",
-        "default_pwd": "~/NullAITech/agent-comms",
+        "default_pwd": _product_dir("agent-comms"),
     },
     {
         "id": "PIXEL-NEKO",
@@ -234,7 +246,7 @@ PANTHEON_AGENTS = [
         "pet": "🐱",
         "default_harness": "agy",
         "default_model": "claude-3-5-sonnet",
-        "default_pwd": "~/NullAITech/zoth-micro-repos",
+        "default_pwd": _product_dir("zoth-micro-repos"),
     },
     {
         "id": "RADICAL-MINION",
@@ -244,7 +256,7 @@ PANTHEON_AGENTS = [
         "pet": "👾",
         "default_harness": "hermes-agent",
         "default_model": "hermes-3:70b",
-        "default_pwd": "~/NullAITech",
+        "default_pwd": _product_dir(),
     },
 ]
 
@@ -541,10 +553,10 @@ class SwarmMultiplexerEngine:
 
     def _build_pty_cmd(self, harness, model):
         if harness == "agy":
-            exe = shutil.which("agy") or "/home/zoth/.gemini/antigravity-cli/bin/agy"
+            exe = shutil.which("agy") or "agy"
             return [exe, "--model", model]
         if harness == "hermes-agent":
-            exe = shutil.which("hermes") or "/home/zoth/.local/bin/hermes"
+            exe = shutil.which("hermes") or "hermes"
             return [exe, "--cli", "-m", model]
         if harness == "codex":
             exe = shutil.which("codex") or "codex"

@@ -4,7 +4,7 @@ category: studio-tool
 tags: [tool, studio, vision-gesture-control, verified, 12-step-walkthrough]
 port: 8089
 domain: vision-gesture-control.nullai.tech
-repo: ~/NullAITech/vision-gesture-control
+repo: /opt/vision-gesture-control
 updated: 2026-10-31
 ---
 
@@ -16,7 +16,7 @@ updated: 2026-10-31
 
 ## Architecture & Verification Summary
 
-- **Repository**: `~/NullAITech/vision-gesture-control`
+- **Repository**: `/opt/vision-gesture-control`
 - **Standalone Workstation**: `http://127.0.0.1:8089` (`vision-gesture-control.nullai.tech`)
 - **Zoth Studio v2 God-Mode Route**: `http://127.0.0.1:3000/tools/vision-gesture-control`
 - **Global CLI Binaries**: `/usr/local/bin/vision-gesture-control` & `~/.local/bin/vision-gesture-control`
@@ -28,7 +28,7 @@ updated: 2026-10-31
 ## Step-by-Step Developer & End-User Walkthrough (12 Verified Screenshots)
 
 ### Step 1: Developer Repository Architecture & Entrypoints
-Inspecting `~/NullAITech/vision-gesture-control` directory structure, `pyproject.toml`, `server.py`, and `src/vision_gesture_control/` (`cli.py`, `compat.py`, `filter_pipeline.py`, `gestures.py`, `mcp_server.py`, `trajectory.py`, `ui_server.py`).
+Inspecting `/opt/vision-gesture-control` directory structure, `pyproject.toml`, `server.py`, and `src/vision_gesture_control/` (`cli.py`, `compat.py`, `filter_pipeline.py`, `gestures.py`, `mcp_server.py`, `trajectory.py`, `ui_server.py`).
 
 ![Step 1: Developer Repository Structure](Artifacts/vision-gesture-control/vision-gesture-control_01_dev_repo_structure.jpg)
 

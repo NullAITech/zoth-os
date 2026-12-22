@@ -71,6 +71,7 @@ PreloadWeight=42
 launchers=applications:zoth-hub.desktop,applications:zoth-bot-os.desktop,applications:zoth-terminal.desktop,applications:google-chrome.desktop,applications:org.kde.dolphin.desktop
 
 [Containments][2][Applets][5][Configuration][General]
+launchers=applications:zoth-hub.desktop,applications:zoth-bot-os.desktop,applications:zoth-terminal.desktop,applications:google-chrome.desktop,applications:org.kde.dolphin.desktop
 showOnlyCurrentDesktop=true
 showOnlyCurrentScreen=true
 

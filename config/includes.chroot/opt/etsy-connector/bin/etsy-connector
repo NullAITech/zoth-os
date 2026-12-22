@@ -43,7 +43,7 @@ def _resolve_repo_root() -> Path:
     # System staging path for ZothOS Live ISO and host installs
     candidates.append(Path("/opt/etsy-connector"))
     # User workspace fallback via Path.home() (never hardcoded literal username)
-    candidates.append(Path.home() / "NullAITech" / "etsy-connector")
+    candidates.append(Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "etsy-connector")
 
     for cand in candidates:
         if (cand / "src" / "etsy_connector" / "__init__.py").is_file():

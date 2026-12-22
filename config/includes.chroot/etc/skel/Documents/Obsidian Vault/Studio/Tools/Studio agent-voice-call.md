@@ -66,7 +66,7 @@ gallery_shots:
 ## Complete 12-Step Developer & End-User Verification Gallery
 
 ### Step 1/12 — [Developer Perspective] Source Architecture & Automated Pytest Suite (`26 passed`)
-- **Action**: Inspect `~/NullAITech/agent-voice-call` package layout (`call_engine.py`, `tts_bridge.py`, `server.py`, `cli.py`) and run the complete automated test suite (`pytest -v tests`) verifying Kokoro TTS synthesis, WAV-to-Opus conversion fallback, session token validation, CSRF origin guard, static traversal protection, and REST API endpoints.
+- **Action**: Inspect `/opt/agent-voice-call` package layout (`call_engine.py`, `tts_bridge.py`, `server.py`, `cli.py`) and run the complete automated test suite (`pytest -v tests`) verifying Kokoro TTS synthesis, WAV-to-Opus conversion fallback, session token validation, CSRF origin guard, static traversal protection, and REST API endpoints.
 ![[Artifacts/agent-voice-call/agent-voice-call_01_dev_install_and_pytest.jpg]]
 
 ### Step 2/12 — [End-User Perspective] ZothOS Binary Verification, CLI Discovery & Live Daemon Status

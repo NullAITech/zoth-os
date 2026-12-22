@@ -4,14 +4,14 @@ import os as _z_os, sys as _z_sys, shutil as _z_sh, subprocess as _z_sp
 
 
 def _z_resolve_repo():
-    """Resolve the repo dir: next to the script, else ~/NullAITech, else the ISO /opt install."""
+    """Resolve the repo dir: next to the script, else /opt, else the ISO /opt install."""
     _c = _z_os.path.dirname(_z_os.path.dirname(_z_os.path.abspath(__file__)))
     for _p in (_c,
-               _z_os.path.expanduser('~/NullAITech/zela-glasses-guide'),
+               next((p for p in (_z_os.path.join((_z_os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'zela-glasses-guide'), '/opt/zela-glasses-guide', '/opt/zoth/zela-glasses-guide') if _z_os.path.exists(p)), '/opt/zela-glasses-guide'),
                '/opt/zela-glasses-guide'):
         if _z_os.path.exists(_z_os.path.join(_p, 'server.py')):
             return _p
-    return _z_os.path.expanduser('~/NullAITech/zela-glasses-guide')
+    return next((p for p in (_z_os.path.join((_z_os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'zela-glasses-guide'), '/opt/zela-glasses-guide', '/opt/zoth/zela-glasses-guide') if _z_os.path.exists(p)), '/opt/zela-glasses-guide')
 
 
 _z_repo = _z_resolve_repo()

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 agent-flight-recorder — ZothOS CLI Wrapper (v2.6.0)
-Auto-resolves ~/NullAITech/agent-flight-recorder or /opt/agent-flight-recorder.
+Auto-resolves /opt/agent-flight-recorder or /opt/agent-flight-recorder.
 Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform
 """
 
@@ -28,7 +28,7 @@ STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"
 
 def _resolve_repo_dir() -> str:
     candidates = [
-        os.path.expanduser(f"~/NullAITech/{TOOL_REPO}"),
+        os.path.expanduser(f"/opt/{TOOL_REPO}"),
         f"/opt/{TOOL_REPO}",
         os.path.abspath(os.path.join(os.path.dirname(os.path.realpath(__file__)), "..")),
     ]

@@ -6,7 +6,7 @@ local_port: 8120
 studio_route: http://127.0.0.1:3000/tools/pod-margin-sentinel
 standalone_url: http://127.0.0.1:8120
 cli_binary: /usr/local/bin/pod-margin-sentinel
-repo_path: ~/NullAITech/pod-margin-sentinel
+repo_path: /opt/pod-margin-sentinel
 test_status: PASS (12-Step Gallery Verified)
 zero_paywalls: true
 updated_at: '2026-10-31'
@@ -23,7 +23,7 @@ tags:
 ## Part 1: Developer Perspective — Architecture, Unit Tests & REST API Contracts
 
 ### Step 1: Repository Architecture & Global CLI Binary Installation
-Developers inspecting `~/NullAITech/pod-margin-sentinel` can review the core financial engine (`src/pod_margin_sentinel/margin_engine.py`), marketplace fee schedules (`fee_structures.py`), MCP stdio server (`mcp_server.py`), and HTTP server (`server.py`).
+Developers inspecting `/opt/pod-margin-sentinel` can review the core financial engine (`src/pod_margin_sentinel/margin_engine.py`), marketplace fee schedules (`fee_structures.py`), MCP stdio server (`mcp_server.py`), and HTTP server (`server.py`).
 
 ![Step 01 — Developer Repo & Architecture](~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/pod-margin-sentinel/pod-margin-sentinel_01_dev_repo_and_install.jpg)
 

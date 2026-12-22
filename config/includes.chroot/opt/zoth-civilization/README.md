@@ -29,7 +29,7 @@
 
 **Zoth Civilization** is a long-horizon multi-agent operating simulation where **21 Pantheon Agents** continuously live, communicate, and build inside a 16-bit / Game Boy Advance top-down retro pixel world.
 
-The civilization is bound directly to the user's physical workspace (`~/NullAITech`):
+The civilization is bound directly to the user's physical workspace (`/opt`):
 * **Websites & Frontend UIs** $\rightarrow$ Alchemical Villas, Houses, and Palaces.
 * **CLI Engines, AST Parsers & Refactors** $\rightarrow$ Blacksmith Foundries and Workshops.
 * **Knowledge Graphs & Answer Engines** $\rightarrow$ Great Scriptoriums and Libraries.

@@ -40,7 +40,7 @@ def resolve_runtime_root() -> Path:
     script_parent = Path(__file__).resolve().parent.parent
     candidates.append(script_parent)
 
-    candidates.append(Path.home() / "NullAITech" / "cwv-speed-engine")
+    candidates.append(Path((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "cwv-speed-engine")
 
     for cand in candidates:
         if (cand / "src" / "cwv_speed_engine" / "cli.py").is_file():

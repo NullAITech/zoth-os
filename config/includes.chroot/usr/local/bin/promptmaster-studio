@@ -8,9 +8,9 @@ TOOL_DESC = '100% in-browser prompt engineering and meta-optimization studio wit
 TOOL_VERSION = '3.2.0'
 TOOL_CATEGORY = 'AI & Knowledge'
 TOOL_PORT = 8123
-REPO_DIR = os.path.expanduser('~/NullAITech/promptmaster-studio')
-PY_CLI = os.path.expanduser('~/NullAITech/promptmaster-studio/src/promptmaster_studio/cli.py')
-PKG_DIR = os.path.expanduser('~/NullAITech/promptmaster-studio/src')
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'promptmaster-studio'), '/opt/promptmaster-studio', '/opt/zoth/promptmaster-studio') if os.path.exists(p)), '/opt/promptmaster-studio')
+PY_CLI = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'promptmaster-studio/src/promptmaster_studio/cli.py'), '/opt/promptmaster-studio/src/promptmaster_studio/cli.py', '/opt/zoth/promptmaster-studio/src/promptmaster_studio/cli.py') if os.path.exists(p)), '/opt/promptmaster-studio/src/promptmaster_studio/cli.py')
+PKG_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'promptmaster-studio/src'), '/opt/promptmaster-studio/src', '/opt/zoth/promptmaster-studio/src') if os.path.exists(p)), '/opt/promptmaster-studio/src')
 STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 

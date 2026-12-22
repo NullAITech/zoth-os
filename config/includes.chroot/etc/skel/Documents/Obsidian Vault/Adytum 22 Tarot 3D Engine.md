@@ -25,7 +25,7 @@ Interactive **3D WebGL Hermetic Sanctuary**, **B.O.T.A. (Builders of the Adytum)
 
 > [!tip] Live Routes & Repositories
 > - **Zoth Studio v2 3D Sanctuary**: `http://127.0.0.1:3000/adytum` ([https://zoth.nullai.tech/adytum](https://zoth.nullai.tech/adytum))
-> - **Standalone Repository & CLI**: `~/NullAITech/adytum-alchemist-ai-workflow` (`adytum` / `adytum-tui` on `:8099`)
+> - **Standalone Repository & CLI**: `/opt/adytum-alchemist-ai-workflow` (`adytum` / `adytum-tui` on `:8099`)
 > - **3D Engine Modules**: `src/components/AdytumTarotEngine3D.jsx` + `src/data/adytumArcana3DData.js`
 
 ---

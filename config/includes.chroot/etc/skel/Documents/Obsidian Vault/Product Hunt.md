@@ -11,7 +11,7 @@ Login and API work is **deferred**. Connector exists; do not ask for the token i
 
 ## Connector
 
-- Repo: `~/NullAITech/producthunt-connector`
+- Repo: `/opt/producthunt-connector`
 - CLI: `zoth-ph` (host `~/.local/bin` and chroot `/usr/local/bin`)
 - Cockpit: `http://127.0.0.1:8121`
 - Secret file (not created yet): `~/.config/zothos/producthunt.secret.json` mode 0600

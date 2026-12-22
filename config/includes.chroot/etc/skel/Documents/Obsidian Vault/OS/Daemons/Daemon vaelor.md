@@ -6,7 +6,7 @@ port: 8140
 subsystem: "Consensus & Economy"
 status: "active"
 health_url: "http://127.0.0.1:8140/"
-repo: "~/NullAITech/vaelor-network"
+repo: "/opt/vaelor-network"
 optional: false
 ---
 
@@ -18,7 +18,7 @@ Feeless Account-Lattice DAG & Proof-of-Useful-Work Currency Daemon
 - **Ports:** 8140
 - **Health:** `http://127.0.0.1:8140/`
 - **Stats:** `http://127.0.0.1:8140/api/network/state`
-- **Repo:** `~/NullAITech/vaelor-network`
+- **Repo:** `/opt/vaelor-network`
 - **Optional:** `false`
 
 Vaelor Layer-1 protocol node providing asynchronous Ed25519 micro-chains, @human handle resolution, WebAuthn passkey authentication, native Protected-Pay Escrow (`ESCROW_LOCK`), and Proof-of-Useful-Work (PoUW) minting.

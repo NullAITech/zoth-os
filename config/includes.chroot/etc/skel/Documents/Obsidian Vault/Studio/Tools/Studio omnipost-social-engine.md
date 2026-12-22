@@ -4,7 +4,7 @@ tool_id: omnipost-social-engine
 category: Automation
 local_port: 8091
 studio_route: http://127.0.0.1:3000/tools/omnipost-social-engine
-repo_path: ~/NullAITech/omnipost-social-engine
+repo_path: /opt/omnipost-social-engine
 cli_binary: /usr/local/bin/omnipost-social-engine
 test_status: PASS (12-Step Gallery Verified)
 open_access: true
@@ -32,7 +32,7 @@ tags:
 ## Part I — Developer Perspective: Architecture, Automated Pytest Suite & REST API Contracts
 
 ### Step 01 — Repository Architecture & ZothOS Binary Parity
-Inspecting `~/NullAITech/omnipost-social-engine` package layout (`src/omnipost_social_engine/formatter.py`, `thread_splitter.py`, `hook_generator.py`, `utm_builder.py`, `accessibility_synthesizer.py`, `mcp_server.py`, `ui_server.py`, `cli.py`) and verifying global CLI binary parity across `/usr/local/bin/omnipost-social-engine` and `~/.local/bin/omnipost-social-engine`.
+Inspecting `/opt/omnipost-social-engine` package layout (`src/omnipost_social_engine/formatter.py`, `thread_splitter.py`, `hook_generator.py`, `utm_builder.py`, `accessibility_synthesizer.py`, `mcp_server.py`, `ui_server.py`, `cli.py`) and verifying global CLI binary parity across `/usr/local/bin/omnipost-social-engine` and `~/.local/bin/omnipost-social-engine`.
 
 ![Step 01 — Developer Perspective: Repository Architecture & ZothOS Binary Parity](Artifacts/omnipost-social-engine/omnipost-social-engine_01_dev_repo_architecture.jpg)
 

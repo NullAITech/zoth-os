@@ -8,7 +8,7 @@ port: 8145
 subsystem: "A100 3D Web Desktop"
 status: "active"
 health_url: "http://127.0.0.1:8145/api/telemetry"
-repo: "~/NullAITech/zothos-lite"
+repo: "/opt/zothos-lite"
 ---
 
 # 💻 zothos-lite-daemon (`:8145`)
@@ -19,7 +19,7 @@ ZothOS-Lite v1.1 A100 3D WebGL Lattice Desktop, Multi-Window Compositor & Braill
 - **Ports:** `8145`
 - **Health / Telemetry:** `http://127.0.0.1:8145/api/telemetry`
 - **Public Surface:** [https://zothos.nullai.tech](https://zothos.nullai.tech)
-- **Repo:** `~/NullAITech/zothos-lite`
+- **Repo:** `/opt/zothos-lite`
 
 ## See also
 

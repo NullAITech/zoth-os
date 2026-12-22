@@ -56,7 +56,7 @@ function prodApps(state) {
       app = {
         id: 'vaelor-network',
         name: 'Vaelor Network & Zoth Node ($VLR)',
-        localPath: os.path.expanduser('~/NullAITech/vaelor-network'
+        localPath: '/opt/vaelor-network'
       };
     }
     if (!app) return;

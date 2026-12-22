@@ -14,15 +14,15 @@ aliases: ["zoth-agent-conductor"]
 
 The bash wrapper resolves and executes the agent conductor runtime through fallback stages:
 
-1. **Primary Binary**: Checks for an executable at `~/NullAITech/bin/zoth-agent-conductor`. If present, delegates execution directly with all passed arguments.
-2. **Python Module Fallback**: If the primary binary is absent but `~/NullAITech/src/conductor` exists, adds `~/NullAITech/src` to `PYTHONPATH` and invokes `python3 -m conductor "$@"`.
+1. **Primary Binary**: Checks for an executable at `/opt/bin/zoth-agent-conductor`. If present, delegates execution directly with all passed arguments.
+2. **Python Module Fallback**: If the primary binary is absent but `/opt/src/conductor` exists, adds `/opt/src` to `PYTHONPATH` and invokes `python3 -m conductor "$@"`.
 3. **Error Handling**: Exits with code `1` and emits an error if neither target location exists.
 
 ## Runtime Details
 
 - **Path**: `/usr/local/bin/zoth-agent-conductor`
 - **Interpreter**: `/usr/bin/env bash`
-- **Target Workspace**: `~/NullAITech`
+- **Target Workspace**: `/opt`
 
 ## See also
 

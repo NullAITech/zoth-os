@@ -45,11 +45,11 @@ NATIVE_SUBCOMMANDS = frozenset({
 
 
 def resolve_repo_dir() -> str:
-    """Probe /opt/audiocipher-stego-engine first, then ~/NullAITech/audiocipher-stego-engine, then relative."""
+    """Probe /opt/audiocipher-stego-engine first, then /opt/audiocipher-stego-engine, then relative."""
     candidates = [
         os.environ.get("AUDIOCIPHER_REPO_DIR", ""),
         "/opt/audiocipher-stego-engine",
-        os.path.expanduser("~/NullAITech/audiocipher-stego-engine"),
+        next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "audiocipher-stego-engine"), "/opt/audiocipher-stego-engine", "/opt/zoth/audiocipher-stego-engine") if os.path.exists(p)), "/opt/audiocipher-stego-engine"),
         str(Path(__file__).resolve().parent.parent),
     ]
     for cand in candidates:

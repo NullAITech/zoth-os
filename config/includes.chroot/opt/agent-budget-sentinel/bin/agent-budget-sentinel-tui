@@ -19,7 +19,7 @@ from typing import Any, Dict, List
 
 VERSION = "2.6.0"
 BRAILLE_BASE = 0x2800
-REPO_DIR = os.path.expanduser("~/NullAITech/agent-budget-sentinel")
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "agent-budget-sentinel"), "/opt/agent-budget-sentinel", "/opt/zoth/agent-budget-sentinel") if os.path.exists(p)), "/opt/agent-budget-sentinel")
 
 
 def braille_sparkline(vals: List[float]) -> str:

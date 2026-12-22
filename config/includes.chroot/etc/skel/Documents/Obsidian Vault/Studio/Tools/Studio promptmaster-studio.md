@@ -42,7 +42,7 @@ updated: '2026-10-31'
 ## 2. Step-by-Step Visual Verification Gallery (12 Real Screenshots)
 
 ### Step 01 — Developer Perspective: Repository Architecture & Binary Verification
-Inspecting `~/NullAITech/promptmaster-studio/src/promptmaster_studio/` (`cli.py`, `ui_server.py`, `mcp_server.py`, `models.py`, `engine/`) and verifying global ZothOS binary parity (`which -a promptmaster-studio` and `promptmaster-studio doctor`).
+Inspecting `/opt/promptmaster-studio/src/promptmaster_studio/` (`cli.py`, `ui_server.py`, `mcp_server.py`, `models.py`, `engine/`) and verifying global ZothOS binary parity (`which -a promptmaster-studio` and `promptmaster-studio doctor`).
 
 ![01 Developer Repository Architecture](file://~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/promptmaster-studio/promptmaster-studio_01_dev_repo_architecture.jpg)
 

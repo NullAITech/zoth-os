@@ -29,7 +29,7 @@ stdp_weight: 1.00
 > [!important] Live Production Endpoints & Repositories
 > - **Primary Web Portal & 3D Mixnet Globe**: [https://zothnet.nullai.tech](https://zothnet.nullai.tech) ([https://zothnet-mesh.netlify.app](https://zothnet-mesh.netlify.app))
 > - **ZML Live Studio & Specification**: [https://zml.nullai.tech](https://zml.nullai.tech) · [https://zothnet.nullai.tech/zml/](https://zothnet.nullai.tech/zml/)
-> - **GitHub Repository**: [https://github.com/1nc0gn30/zothnet](https://github.com/1nc0gn30/zothnet) (`~/NullAITech/zothnet`, `~/NullAITech/zothnet-android`, `~/NullAITech/zothnet-website`, `~/NullAITech/zml-website`)
+> - **GitHub Repository**: [https://github.com/1nc0gn30/zothnet](https://github.com/1nc0gn30/zothnet) (`/opt/zothnet`, `/opt/zothnet-android`, `/opt/zothnet-website`, `/opt/zml-website`)
 > - **Local Workstation Ports**: `http://127.0.0.1:9900` (Embedded Web Dashboard & ZothApp Host) · `UDP :42069` (P2P Wire Frame & LAN Beacon Transport)
 > - **Protocol Spec**: Formal `RFC-ZOTH-0102` specification & 11-Tool Model Context Protocol (MCP) server
 

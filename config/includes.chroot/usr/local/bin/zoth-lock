@@ -36,7 +36,7 @@ from pathlib import Path
 CONFIG_DIR = Path(os.environ.get("ZOTH_LOCK_DIR", Path.home() / ".config" / "zothos"))
 HASH_PATH = CONFIG_DIR / "session-lock.hash"
 SENTRY_DIR = Path(
-    os.environ.get("ZOTH_SENTRY_DIR", Path.home() / "NullAITech" / "security-captures")
+    os.environ.get("ZOTH_SENTRY_DIR", Path((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "security-captures")
 )
 AUDIT_LOG_PATH = SENTRY_DIR / "lock-audit.jsonl"
 SIGNAL_SOCKET_PATH = os.environ.get("SIGNAL_SOCKET_PATH", "/tmp/signal-cli.sock")

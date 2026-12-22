@@ -17,7 +17,7 @@ def _resolve_repo_dir() -> str:
         candidates.append(env_dir)
     here_repo = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
     candidates.append(here_repo)
-    candidates.append(os.path.expanduser("~/NullAITech/agent-gods-eye"))
+    candidates.append(next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "agent-gods-eye"), "/opt/agent-gods-eye", "/opt/zoth/agent-gods-eye") if os.path.exists(p)), "/opt/agent-gods-eye"))
     try:
         pw_home = pwd.getpwuid(os.getuid()).pw_dir
         if pw_home:

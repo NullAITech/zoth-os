@@ -21,7 +21,7 @@ stdp_weight: 0.99
 Interactive, zero-fluff Linux systems engineering curriculum structured into **4 Weekly Phases**, **30 Daily Modules**, and **90 Bite-Sized Digestible Meals** (`Breakfast` = Theory & Syscalls, `Lunch` = Flags & Real-World Patterns, `Dinner` = Boss Lab & Verification Quiz).
 
 - **GitHub Repository**: [https://github.com/1nc0gn30/30-days-of-Linux-Fundamentals](https://github.com/1nc0gn30/30-days-of-Linux-Fundamentals)
-- **Local Path**: `~/NullAITech/30-days-of-Linux-Fundamentals`
+- **Local Path**: `/opt/30-days-of-Linux-Fundamentals`
 - **Live Web Dojo (Astro 5 GUI)**: [https://30-days-of-linux.netlify.app](https://30-days-of-linux.netlify.app)
 - **Native C Terminal Dojo (TUI)**: `./control-panel` (compiled from `control.c`)
 

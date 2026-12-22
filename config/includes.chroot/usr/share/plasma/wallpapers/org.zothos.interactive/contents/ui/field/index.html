@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ZothOS hermetic field</title>
+  <style>
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #000; }
+    video, canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #plate { object-fit: cover; z-index: 0; }
+    #gl { z-index: 1; }
+    #glyphs { z-index: 2; pointer-events: none; }
+  </style>
+</head>
+<body>
+  <video id="plate" muted loop playsinline autoplay></video>
+  <canvas id="gl"></canvas>
+  <canvas id="glyphs"></canvas>
+  <script src="three.min.js"></script>
+  <script src="field.js"></script>
+</body>
+</html>

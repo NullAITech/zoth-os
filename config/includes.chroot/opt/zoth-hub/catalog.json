@@ -392,7 +392,7 @@
       "live_url": "https://zoth.nullai.tech/tools/zoth-bot",
       "studio_url": "https://zoth.nullai.tech/tools/zoth-bot",
       "github": "https://github.com/1nc0gn30/zoth-bot",
-      "pull": "cd ~/NullAITech/zoth-bot && python3 server.py --port 8146  # or: zoth-bot --status",
+      "pull": "cd /opt/zoth-bot && python3 server.py --port 8146  # or: zoth-bot --status",
       "published": true,
       "core_app": false,
       "desktop_exec": null
@@ -439,7 +439,7 @@
       "live_url": "https://zoth-civilization.netlify.app",
       "studio_url": "https://zoth.nullai.tech/tools/zoth-civilization",
       "github": "https://github.com/1nc0gn30/zoth-civilization",
-      "pull": "cd ~/NullAITech/zoth-civilization && ENABLE_KOKORO_VOICE=0 node server.js  # or: zoth-civ status",
+      "pull": "cd /opt/zoth-civilization && ENABLE_KOKORO_VOICE=0 node server.js  # or: zoth-civ status",
       "published": true,
       "core_app": false,
       "desktop_exec": null
@@ -869,7 +869,7 @@
       "live_url": "https://zoth.nullai.tech/tools/ghidra-mcp-bridge",
       "studio_url": "https://zoth.nullai.tech/tools/ghidra-mcp-bridge",
       "github": "https://github.com/LaurieWired/GhidraMCP",
-      "pull": "cd ~/NullAITech/ghidra-mcp-bridge && python3 server.py --port 8131  # or: ghidra-bridge decompile zoth-vault-daemon main",
+      "pull": "cd /opt/ghidra-mcp-bridge && python3 server.py --port 8131  # or: ghidra-bridge decompile zoth-vault-daemon main",
       "published": true,
       "core_app": false,
       "desktop_exec": null
@@ -964,7 +964,7 @@
       "live_url": "https://zoth.nullai.tech/tools/shodan-surface-sentinel",
       "studio_url": "https://zoth.nullai.tech/tools/shodan-surface-sentinel",
       "github": "https://github.com/1nc0gn30/shodan-surface-sentinel",
-      "pull": "cd ~/NullAITech/shodan-surface-sentinel && python3 server.py --port 8130  # or: shodan-sentinel scan 1.1.1.1",
+      "pull": "cd /opt/shodan-surface-sentinel && python3 server.py --port 8130  # or: shodan-sentinel scan 1.1.1.1",
       "published": true,
       "core_app": false,
       "desktop_exec": null
@@ -1033,7 +1033,7 @@
       "live_url": "https://yara-sigma-forge.netlify.app",
       "studio_url": "https://zoth.nullai.tech/tools/yara-sigma-forge",
       "github": "https://github.com/1nc0gn30/yara-sigma-forge",
-      "pull": "cd ~/NullAITech/yara-sigma-forge && python3 server.py --port 8133  # or: yara-sigma-forge --scan sample.bin",
+      "pull": "cd /opt/yara-sigma-forge && python3 server.py --port 8133  # or: yara-sigma-forge --scan sample.bin",
       "published": true,
       "core_app": false,
       "desktop_exec": null
@@ -1056,7 +1056,7 @@
       "live_url": "https://zoth.nullai.tech/tools/zoth-bounty",
       "studio_url": "https://zoth.nullai.tech/tools/zoth-bounty",
       "github": "https://github.com/1nc0gn30/zoth-bounty",
-      "pull": "cd ~/NullAITech/zoth-bounty && node server.js  # or: zoth-bounty --status",
+      "pull": "cd /opt/zoth-bounty && node server.js  # or: zoth-bounty --status",
       "published": true,
       "core_app": false,
       "desktop_exec": null
@@ -1102,7 +1102,7 @@
       "live_url": "",
       "studio_url": "https://zoth.nullai.tech/tools/zoth-osint",
       "github": "https://github.com/1nc0gn30/zoth-osint",
-      "pull": "cd ~/NullAITech/zoth-osint && python3 server.py --host 127.0.0.1 --port 8149  # or: zoth-osint --help",
+      "pull": "cd /opt/zoth-osint && python3 server.py --host 127.0.0.1 --port 8149  # or: zoth-osint --help",
       "published": true,
       "core_app": false,
       "desktop_exec": null
@@ -1457,7 +1457,7 @@
       "live_url": "",
       "studio_url": "https://zoth.nullai.tech/tools/zoth-webgen",
       "github": "https://github.com/1nc0gn30/bolt.diy",
-      "pull": "zoth-bolt dev  # or: cd ~/NullAITech/bolt.diy && npm run dev -- --port 5173",
+      "pull": "zoth-bolt dev  # or: cd /opt/bolt.diy && npm run dev -- --port 5173",
       "published": true,
       "core_app": false,
       "desktop_exec": null
@@ -1550,7 +1550,7 @@
       "live_url": "",
       "studio_url": "https://zoth.nullai.tech/tools/likeness-desk",
       "github": "https://github.com/1nc0gn30/likeness-desk",
-      "pull": "cd ~/NullAITech/likeness-desk && node server.js  # or: likeness-desk --status",
+      "pull": "cd /opt/likeness-desk && node server.js  # or: likeness-desk --status",
       "published": true,
       "core_app": false,
       "desktop_exec": null
@@ -1642,7 +1642,7 @@
       "live_url": "https://zoth-ascii-magic.netlify.app",
       "studio_url": "https://zoth.nullai.tech/tools/zoth-ascii-magic",
       "github": "https://github.com/1nc0gn30/zoth-ascii-magic",
-      "pull": "cd ~/NullAITech/zoth-ascii-magic && python3 server.py --port 8132  # or: zoth-ascii-magic --preset merkaba --mode braille",
+      "pull": "cd /opt/zoth-ascii-magic && python3 server.py --port 8132  # or: zoth-ascii-magic --preset merkaba --mode braille",
       "published": true,
       "core_app": false,
       "desktop_exec": null
@@ -1690,7 +1690,7 @@
       "live_url": "https://reality-shader-forge.netlify.app",
       "studio_url": "https://zoth.nullai.tech/tools/reality-shader-forge",
       "github": "https://github.com/1nc0gn30/reality-shader-forge",
-      "pull": "cd ~/NullAITech/reality-shader-forge && python3 server.py --port 8134  # or: reality-forge --reality gold --format kde",
+      "pull": "cd /opt/reality-shader-forge && python3 server.py --port 8134  # or: reality-forge --reality gold --format kde",
       "published": true,
       "core_app": false,
       "desktop_exec": null
@@ -1713,7 +1713,7 @@
       "live_url": "https://zoth.nullai.tech/tools/zoth-scene-foundry",
       "studio_url": "https://zoth.nullai.tech/tools/zoth-scene-foundry",
       "github": "https://github.com/1nc0gn30/zoth-scene-foundry",
-      "pull": "cd ~/NullAITech/zoth-scene-foundry && python3 server.py --port 8823  # or: zoth-scene-foundry --status",
+      "pull": "cd /opt/zoth-scene-foundry && python3 server.py --port 8823  # or: zoth-scene-foundry --status",
       "published": true,
       "core_app": false,
       "desktop_exec": null
@@ -2017,7 +2017,7 @@
       "live_url": "https://zoth.nullai.tech/tools/producthunt-connector",
       "studio_url": "https://zoth.nullai.tech/tools/producthunt-connector",
       "github": "https://github.com/1nc0gn30/producthunt-connector",
-      "pull": "cd ~/NullAITech/producthunt-connector && python3 server.py --port 8139  # or: zoth-ph status",
+      "pull": "cd /opt/producthunt-connector && python3 server.py --port 8139  # or: zoth-ph status",
       "published": true,
       "core_app": false,
       "desktop_exec": null
@@ -2086,7 +2086,7 @@
       "live_url": "https://yourdigitalspace.nullai.tech",
       "studio_url": "https://zoth.nullai.tech/tools/storefront-catalog",
       "github": "https://github.com/1nc0gn30/storefront-catalog",
-      "pull": "cd ~/NullAITech/storefront-catalog && python3 server.py --port 8143  # or: storefront-catalog --status",
+      "pull": "cd /opt/storefront-catalog && python3 server.py --port 8143  # or: storefront-catalog --status",
       "published": true,
       "core_app": false,
       "desktop_exec": null
@@ -2190,7 +2190,7 @@
       "name": "Zoth Workspaces",
       "category_id": "system-hardware",
       "original_category": "ZothOS Core",
-      "description": "Eight named KDE Plasma 6 virtual desktops with multi-monitor output layout management.",
+      "description": "Workspace board for Plasma desktops: create one, jump to it, and seal its private folder for the accounts you allow. Screen layout still places an external monitor on its own output.",
       "version": "3.4.0",
       "execution_type": "local_cli",
       "cli_bins": [
@@ -2272,7 +2272,7 @@
       "live_url": "https://zela-glasses-guide.netlify.app",
       "studio_url": "https://zoth.nullai.tech/tools/zela-glasses-guide",
       "github": "https://github.com/1nc0gn30/zela-glasses-guide",
-      "pull": "cd ~/NullAITech/zela-glasses-guide && python3 server.py --port 8144  # or: zela-glasses-guide --status",
+      "pull": "cd /opt/zela-glasses-guide && python3 server.py --port 8144  # or: zela-glasses-guide --status",
       "published": true,
       "core_app": false,
       "desktop_exec": null

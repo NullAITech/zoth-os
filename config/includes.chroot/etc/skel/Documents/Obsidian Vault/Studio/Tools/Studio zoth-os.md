@@ -5,7 +5,7 @@ category: Swarm & Core
 local_port: 8137
 studio_route: http://127.0.0.1:3000/tools/zoth-os
 cli_binary: /usr/local/bin/zoth-os
-repo_path: ~/NullAITech/zoth-os
+repo_path: /opt/zoth-os
 status: VERIFIED_12_STEP_GALLERY
 updated: '2026-10-31'
 tags:
@@ -21,12 +21,12 @@ tags:
 ## Part 1: Developer Architecture & Verification Walkthrough
 
 ### Step 1: Repository Structure, Live-Build Config & Local Cockpit Server
-Developers inspecting `~/NullAITech/zoth-os` can review the Debian 13 (Trixie) Live-Build configuration (`config/`, `package-lists/`, `generate_zoth_cursors.py`, `generate_2026_launchers.py`) and the local web cockpit daemon (`server.py` on port `8137`).
+Developers inspecting `/opt/zoth-os` can review the Debian 13 (Trixie) Live-Build configuration (`config/`, `package-lists/`, `generate_zoth_cursors.py`, `generate_2026_launchers.py`) and the local web cockpit daemon (`server.py` on port `8137`).
 
 ![Step 1: Developer Repository Architecture](~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/zoth-os/zoth-os_01_dev_repo_architecture.jpg)
 
 ### Step 2: Automated Pytest Verification Suite (`pytest -v`)
-Running `pytest -v` in `~/NullAITech/zoth-os` validates the live `:8137` daemon health/status endpoints, the 8 named KWin virtual desktops, and the reproducible Live-Build chroot audit (`2 passed in 0.21s`).
+Running `pytest -v` in `/opt/zoth-os` validates the live `:8137` daemon health/status endpoints, the 8 named KWin virtual desktops, and the reproducible Live-Build chroot audit (`2 passed in 0.21s`).
 
 ![Step 2: Developer Pytest Verification Suite](~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/zoth-os/zoth-os_02_dev_pytest_suite.jpg)
 

@@ -28,7 +28,7 @@ DEFAULT_PORT = 8084
 def _find_package_src() -> Optional[Path]:
     candidates = [
         Path("/opt/badge3d-coin-generator/src"),
-        Path.home() / "NullAITech" / "badge3d-coin-generator" / "src",
+        Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "badge3d-coin-generator" / "src",
         Path(__file__).resolve().parent.parent / "src",
     ]
     for cand in candidates:

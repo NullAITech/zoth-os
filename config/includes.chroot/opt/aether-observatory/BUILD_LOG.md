@@ -1,6 +1,6 @@
 # AETHER-OBSERVATORY — BUILD & HARDENING LOG
 
-Host target: `~/NullAITech/aether-observatory` on `127.0.0.1:8160` (`v2.0.0`).
+Host target: `/opt/aether-observatory` on `127.0.0.1:8160` (`v2.0.0`).
 
 ---
 

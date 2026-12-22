@@ -22,7 +22,7 @@ Zero-dependency Python SQLite WAL STDP Memory Substrate, Dual-Theme 3D WebGL Neb
 - **Stats:** `http://127.0.0.1:8094/api/stats`
 - **MCP HTTP Endpoint:** `POST http://127.0.0.1:8094/api/mcp` (`21` tools)
 - **Database Path:** `~/.neuro-memory/`
-- **Local Repo:** `~/NullAITech/neuro-memory-daemon` (synced lean to `/opt/neuro-memory-daemon`)
+- **Local Repo:** `/opt/neuro-memory-daemon` (synced lean to `/opt/neuro-memory-daemon`)
 - **Canonical GitHub:** [https://github.com/1nc0gn30/neuro-memory-daemon](https://github.com/1nc0gn30/neuro-memory-daemon)
 - **Zoth Studio Route:** `http://127.0.0.1:3000/tools/neuro-memory-daemon`
 - **Security Hardening:** Strict loopback `Host` & exact-port `Origin` `403` across all HTTP methods, non-wildcard reflected CORS (`Vary: Origin`), 4 HTTP security headers + strict loopback `CSP`, stripped `Server: Neuro-Memory`, `1 MiB` HTTP `413` cap, `400` / `-32700` validation, and realpath-confined Obsidian vault access.

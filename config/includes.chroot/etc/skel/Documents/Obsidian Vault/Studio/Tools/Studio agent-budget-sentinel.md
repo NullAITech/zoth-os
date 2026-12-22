@@ -57,7 +57,7 @@ cli_shot: "agent-budget-sentinel_04_cli_trip_and_reset.jpg"
 ## Complete 12-Step Developer & User Screenshot Gallery
 
 ### Step 01/12 — Developer Perspective: Full Pytest Verification Suite (`34/34 PASSED`)
-- **What we did**: Executed `pytest -v` inside `~/NullAITech/agent-budget-sentinel`, verifying all 34 tests across `TestBindHost`, `TestBPETokenizer` (Tiktoken accuracy & sub-ms execution), `TestStreamingGuillotine` (OpenAI & Anthropic SSE stream cutoff on budget breach), `TestCostCalculator`, `TestCircuitBreaker`, `TestBudgetStorage`, `TestServersIntegration`, `TestOriginGuard`, and `test_safe_rel` path-traversal hardening.
+- **What we did**: Executed `pytest -v` inside `/opt/agent-budget-sentinel`, verifying all 34 tests across `TestBindHost`, `TestBPETokenizer` (Tiktoken accuracy & sub-ms execution), `TestStreamingGuillotine` (OpenAI & Anthropic SSE stream cutoff on budget breach), `TestCostCalculator`, `TestCircuitBreaker`, `TestBudgetStorage`, `TestServersIntegration`, `TestOriginGuard`, and `test_safe_rel` path-traversal hardening.
 ![[agent-budget-sentinel_01_dev_pytest_suite.jpg]]
 
 ### Step 02/12 — ZothOS Native User: Global Binary Symlinks, Daemon `/health` & CLI Reference
@@ -110,7 +110,7 @@ cli_shot: "agent-budget-sentinel_04_cli_trip_and_reset.jpg"
 
 ### 1. Developer Perspective (Pytest Suite & Dual-Port Daemon)
 ```bash
-cd ~/NullAITech/agent-budget-sentinel
+cd /opt/agent-budget-sentinel
 
 # Run all 34 automated unit & integration tests (BPE tokenizer, SSE guillotine, SQLite WAL, Origin guard)
 pytest -v

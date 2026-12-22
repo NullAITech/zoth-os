@@ -28,11 +28,11 @@ VENV_PYTHON = "/opt/zothos-ai-env/bin/python3"
 
 
 def resolve_repo_dir() -> str:
-    """Probe /opt/anderson-security-sentinel first, then ~/NullAITech/anderson-security-sentinel, then relative."""
+    """Probe /opt/anderson-security-sentinel first, then /opt/anderson-security-sentinel, then relative."""
     candidates = [
         os.environ.get("ANDERSON_REPO_DIR", ""),
         "/opt/anderson-security-sentinel",
-        os.path.expanduser("~/NullAITech/anderson-security-sentinel"),
+        next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "anderson-security-sentinel"), "/opt/anderson-security-sentinel", "/opt/zoth/anderson-security-sentinel") if os.path.exists(p)), "/opt/anderson-security-sentinel"),
         str(Path(__file__).resolve().parent.parent),
     ]
     for cand in candidates:

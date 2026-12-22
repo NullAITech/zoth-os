@@ -25,7 +25,7 @@ tags:
 ## Part I — Developer Architecture, Automated Test Suite & API Contracts
 
 ### Step 01 · Repository Architecture & Schema Security Scoring Engine (`server.py`)
-Developers inspecting `~/NullAITech/webmcp-protocol-inspector` can review the zero-dependency JSON-RPC 2.0 server (`server.py`), the standalone workstation (`public/index.html`), and the `audit_schema()` scoring engine that evaluates tool name hygiene, grounding description completeness, property documentation coverage, and prompt token footprints.
+Developers inspecting `/opt/webmcp-protocol-inspector` can review the zero-dependency JSON-RPC 2.0 server (`server.py`), the standalone workstation (`public/index.html`), and the `audit_schema()` scoring engine that evaluates tool name hygiene, grounding description completeness, property documentation coverage, and prompt token footprints.
 
 ![[Studio/Tools/Artifacts/webmcp-protocol-inspector/webmcp-protocol-inspector_01_dev_repo_architecture.jpg]]
 

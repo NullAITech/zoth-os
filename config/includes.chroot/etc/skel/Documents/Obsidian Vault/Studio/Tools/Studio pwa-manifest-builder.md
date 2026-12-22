@@ -42,7 +42,7 @@ updated: '2026-10-31'
 ## 2. Step-by-Step Visual Verification Gallery (12 Real Screenshots)
 
 ### Step 01 — Developer Perspective: Repository Architecture & Diagnostics Verification
-Inspecting `~/NullAITech/pwa-manifest-builder/src/pwa_manifest_builder/` (`catalog.py`, `cli.py`, `icon_forge.py`, `linter.py`, `manifest_generator.py`, `mcp_server.py`, `models.py`, `serviceworker_generator.py`, `share_and_file_handlers.py`, `shortcuts_simulator.py`, `ui_server.py`) and verifying `which -a pwa-manifest-builder` + `pwa-manifest-builder doctor --json`.
+Inspecting `/opt/pwa-manifest-builder/src/pwa_manifest_builder/` (`catalog.py`, `cli.py`, `icon_forge.py`, `linter.py`, `manifest_generator.py`, `mcp_server.py`, `models.py`, `serviceworker_generator.py`, `share_and_file_handlers.py`, `shortcuts_simulator.py`, `ui_server.py`) and verifying `which -a pwa-manifest-builder` + `pwa-manifest-builder doctor --json`.
 
 ![01 Developer Repository Architecture](file://~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/pwa-manifest-builder/pwa-manifest-builder_01_dev_repo_architecture.jpg)
 

@@ -6,7 +6,7 @@ port: 8113
 subsystem: "Commerce & POD"
 status: "standby"
 health_url: "http://127.0.0.1:8113/health"
-repo: "~/NullAITech/shopify-connector"
+repo: "/opt/shopify-connector"
 ---
 
 # shopify-connector
@@ -17,7 +17,7 @@ Shopify GraphQL Admin & POD Sync Engine
 - **Ports:** 8113
 - **Health:** `http://127.0.0.1:8113/health`
 - **Stats:** `http://127.0.0.1:8113/api/stats`
-- **Repo:** `~/NullAITech/shopify-connector`
+- **Repo:** `/opt/shopify-connector`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

@@ -28,7 +28,7 @@ def _resolve_src() -> None:
         candidates.append(Path(env_repo))
     candidates.append(Path(__file__).resolve().parent.parent)
     candidates.append(Path("/opt/etsy-connector"))
-    candidates.append(Path.home() / "NullAITech" / "etsy-connector")
+    candidates.append(Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "etsy-connector")
     for cand in candidates:
         src = cand / "src"
         if (src / "etsy_connector" / "__init__.py").is_file():

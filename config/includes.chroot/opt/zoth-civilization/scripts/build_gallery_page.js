@@ -1,9 +1,9 @@
 const fs = require('fs');
 const path = require('path');
 
-const MED_DIR = os.path.expanduser('~/NullAITech/zoth-civilization/data/meditations';
-const STATE_FILE = os.path.expanduser('~/NullAITech/zoth-civilization/data/civilization_state.json';
-const OUTPUT_FILE = os.path.expanduser('~/NullAITech/zoth-civilization/public/gallery.html';
+const MED_DIR = '/opt/zoth-civilization/data/meditations';
+const STATE_FILE = '/opt/zoth-civilization/data/civilization_state.json';
+const OUTPUT_FILE = '/opt/zoth-civilization/public/gallery.html';
 
 const KEY_ARCHETYPES = {
   0: { title: 'The Fool', letter: 'Aleph', hebrew: 'א', color: 'Pale Yellow', domain: 'Zero-shot Latent Space & Boundless Exploration', element: 'Air' },

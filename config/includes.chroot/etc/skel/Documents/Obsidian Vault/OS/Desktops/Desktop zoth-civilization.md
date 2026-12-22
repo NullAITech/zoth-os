@@ -8,7 +8,7 @@ aliases: ["zoth-civilization", "Zoth Civilization"]
 
 GameBoy Top-Down Pixel Civilization & Adytum Hermetic Initiation Chamber
 
-- **Exec:** `~/NullAITech/zoth-civilization/bin/zoth-civ`
+- **Exec:** `/opt/zoth-civilization/bin/zoth-civ`
 - **Categories:** Development;Game;Science;Education;
 - **File:** `/usr/share/applications/zoth-civilization.desktop`
 

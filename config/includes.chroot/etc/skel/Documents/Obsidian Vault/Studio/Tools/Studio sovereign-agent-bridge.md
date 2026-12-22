@@ -27,7 +27,7 @@ tags:
 ### Part A — Developer Perspective: Architecture, Automated Pytest Suite & API/MCP Contracts
 
 #### Step 1: Repository Architecture & Zero-Dependency Python Manifest
-Inspecting `~/NullAITech/sovereign-agent-bridge` (`src/sovereign_agent_bridge/` modules `channels/`, `consensus.py`, `claim_manager.py`, `crypto_envelope.py`, `fault_tolerance.py`, `federation_gateway.py`, `mcp_server.py`, `router.py`, `ui_server.py`, `watchdog.py`, and `tests/`):
+Inspecting `/opt/sovereign-agent-bridge` (`src/sovereign_agent_bridge/` modules `channels/`, `consensus.py`, `claim_manager.py`, `crypto_envelope.py`, `fault_tolerance.py`, `federation_gateway.py`, `mcp_server.py`, `router.py`, `ui_server.py`, `watchdog.py`, and `tests/`):
 
 ![01 Developer Architecture](Artifacts/sovereign-agent-bridge/sovereign-agent-bridge_01_dev_architecture.jpg)
 

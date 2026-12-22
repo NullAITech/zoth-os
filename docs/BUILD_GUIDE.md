@@ -57,8 +57,12 @@ sudo bash build/pack-iso.sh
 4. **Permissions Normalization**: Automatically changes ISO permissions to `0644` so regular users can mount or attach the ISO to QEMU/KVM.
 5. **Loopback Sanity Audit**: Temporarily mounts `filesystem.squashfs` on a loopback device to verify that critical binaries (e.g., `zoth-update-studio`, `zoth-studio`, `zoth-pkg`) are present, executable, and free of corruption.
 
-Output image location:
-`build/zothos-1.0-amd64.iso` (~12 GB).
+Output image name comes from `VERSION` (`3.4.0` → `zothos-3.4-amd64.iso`).
+
+- `/mnt/zoth-dev/iso-builds/zothos-3.4-amd64.iso` when `/mnt/zoth-dev` is a mount and `iso-builds` exists
+- `build/zothos-3.4-amd64.iso` otherwise
+
+`build-iso.sh` deletes the live-build workspace (`live_workspace` under that output directory) before a clean build. `pack-iso.sh` reuses the workspace and still removes nested leftovers inside it. The image already on this host is `/mnt/zoth-dev/iso-builds/zothos-3.4-amd64.iso` (9482332160 bytes, 2026-12-19 23:22). It was produced before later uncommitted edits. A new build was not started to refresh it.
 
 ---
 
@@ -103,7 +107,7 @@ virt-install \
     --memory 8192 \
     --vcpus 4 \
     --disk size=30,format=qcow2 \
-    --cdrom /path/to/zothos/build/zothos-1.0-amd64.iso \
+    --cdrom /mnt/zoth-dev/iso-builds/zothos-3.4-amd64.iso \
     --os-variant debiantesting \
     --graphics spice,listen=127.0.0.1 \
     --noautoconsole
@@ -116,7 +120,7 @@ qemu-system-x86_64 \
     -m 8192 \
     -smp 4 \
     -cpu host \
-    -cdrom build/zothos-1.0-amd64.iso \
+    -cdrom /mnt/zoth-dev/iso-builds/zothos-3.4-amd64.iso \
     -boot d \
     -vga virtio \
     -display gtk,gl=on

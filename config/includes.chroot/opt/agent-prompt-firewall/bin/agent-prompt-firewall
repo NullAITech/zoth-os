@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Agent Prompt Firewall v2.6.0 — Canonical ZothOS & Local CLI Wrapper.
-Probes /opt/agent-prompt-firewall (ZothOS ISO) and ~/NullAITech/agent-prompt-firewall.
+Probes /opt/agent-prompt-firewall (ZothOS ISO) and /opt/agent-prompt-firewall.
 Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform
 """
 import argparse
@@ -31,13 +31,13 @@ def resolve_repo_dir() -> str:
     candidates = [
         os.environ.get("AGENT_PROMPT_FIREWALL_HOME", ""),
         "/opt/agent-prompt-firewall",
-        os.path.expanduser("~/NullAITech/agent-prompt-firewall"),
+        next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "agent-prompt-firewall"), "/opt/agent-prompt-firewall", "/opt/zoth/agent-prompt-firewall") if os.path.exists(p)), "/opt/agent-prompt-firewall"),
         os.path.abspath(os.path.join(os.path.dirname(os.path.realpath(__file__)), "..")),
     ]
     for cand in candidates:
         if cand and os.path.isdir(os.path.join(cand, "src", "agent_prompt_firewall")):
             return cand
-    return os.path.expanduser("~/NullAITech/agent-prompt-firewall")
+    return next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "agent-prompt-firewall"), "/opt/agent-prompt-firewall", "/opt/zoth/agent-prompt-firewall") if os.path.exists(p)), "/opt/agent-prompt-firewall")
 
 
 def main():

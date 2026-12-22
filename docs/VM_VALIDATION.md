@@ -69,7 +69,7 @@ The validation suite provides 4 verification phases:
 ./tools/test-zothos.sh --chroot
 
 # Boot ISO or QCOW2 directly in QEMU:
-./tools/test-zothos.sh --iso build/zothos-3.1-amd64.iso
+./tools/test-zothos.sh --iso /mnt/zoth-dev/iso-builds/zothos-3.4-amd64.iso
 ./tools/test-zothos.sh --qcow2 "${VM_DISK:-build/vms/zothos.qcow2}"
 ```
 

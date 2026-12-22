@@ -9,7 +9,7 @@ aliases: ["ide"]
 The **Sovereign Operator IDE & Code Foundry** (`v2.3.0`) is registered in the Zoth Studio v2 workstations directory (`src/data/workstations.js`) under Studio Cockpits & Developer IDEs.
 
 ### Core Functionality
-Hybrid zero-egress code workstation combining a multi-file browser editor, multi-language AST/symbol outline extractor (JS/JSX/TS, Python, Rust, JSON, YAML, Markdown), deterministic static security and hygiene linter, LCS unified diff/patch generator, pure recursive-descent expression evaluator (zero `eval()`), and read-only loopback `:3000` host toolchain and `~/NullAITech/` file inspection.
+Hybrid zero-egress code workstation combining a multi-file browser editor, multi-language AST/symbol outline extractor (JS/JSX/TS, Python, Rust, JSON, YAML, Markdown), deterministic static security and hygiene linter, LCS unified diff/patch generator, pure recursive-descent expression evaluator (zero `eval()`), and read-only loopback `:3000` host toolchain and `/opt/` file inspection.
 
 ### Workstation Metadata
 - **ID:** `ide`

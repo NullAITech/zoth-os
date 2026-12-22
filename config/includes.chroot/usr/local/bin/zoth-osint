@@ -12,7 +12,7 @@ import sys
 REAL_PATH = os.path.realpath(__file__)
 ROOT_DIR = os.path.dirname(os.path.dirname(REAL_PATH))
 if not os.path.isdir(os.path.join(ROOT_DIR, "engine")):
-    for _cand in (os.path.expanduser("~/NullAITech/zoth-osint"), "/opt/zoth-osint"):
+    for _cand in (next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "zoth-osint"), "/opt/zoth-osint", "/opt/zoth/zoth-osint") if os.path.exists(p)), "/opt/zoth-osint"), "/opt/zoth-osint"):
         if os.path.isdir(os.path.join(_cand, "engine")):
             ROOT_DIR = _cand
             break

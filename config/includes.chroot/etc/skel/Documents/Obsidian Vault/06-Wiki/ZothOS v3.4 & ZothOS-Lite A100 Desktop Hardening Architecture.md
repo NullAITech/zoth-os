@@ -87,7 +87,7 @@ flowchart TD
 
 ## 4. ZothOS-Lite v1.1 A100 3D Web Desktop (`:8145`)
 
-**[[ZothOS-Lite Web Desktop|ZothOS-Lite v1.1]]** (`~/NullAITech/zothos-lite`, [https://zothos.nullai.tech](https://zothos.nullai.tech)) brings the ZothOS experience directly to the browser and lightweight Docker containers (`<800 MB RAM`):
+**[[ZothOS-Lite Web Desktop|ZothOS-Lite v1.1]]** (`/opt/zothos-lite`, [https://zothos.nullai.tech](https://zothos.nullai.tech)) brings the ZothOS experience directly to the browser and lightweight Docker containers (`<800 MB RAM`):
 - **60fps 3D WebGL Lattice & Braille Merkaba Desktop**: Hardware-accelerated background with theme switching (`Sovereign Gold`, `Netrunner Cyan`, `Ghost Emerald`, `Ivory Alchemist`).
 - **8 Built-in Sovereign Desktop Apps**: Sovereign Terminal (`POST /api/exec`), Pantheon 21 Agent Swarm Dock (`/api/pantheon`), Adytum 22 Tarot Oracle, 72-Tool App Center, Neuro-Memory Explorer (`:8094`), System Telemetry Monitor (`/api/telemetry`), File Explorer, and Theme Switcher.
 

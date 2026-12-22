@@ -6,7 +6,7 @@ port: 8104
 subsystem: "Agent Mesh"
 status: "standby"
 health_url: "http://127.0.0.1:8104/api/health"
-repo: "~/NullAITech/agent-flight-recorder"
+repo: "/opt/agent-flight-recorder"
 ---
 
 # agent-flight-recorder
@@ -17,7 +17,7 @@ Black Box Telemetry Forensics Hub
 - **Ports:** 8104
 - **Health:** `http://127.0.0.1:8104/api/health`
 - **Stats:** `http://127.0.0.1:8104/api/stats`
-- **Repo:** `~/NullAITech/agent-flight-recorder`
+- **Repo:** `/opt/agent-flight-recorder`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

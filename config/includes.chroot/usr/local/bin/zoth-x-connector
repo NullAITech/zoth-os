@@ -3,7 +3,17 @@ import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const REPO_DIR = '/home/zoth/NullAITech/zoth-x-connector';
+function zothRepo(name) {
+  if (process.env.ZOTH_REPO_DIR) return process.env.ZOTH_REPO_DIR;
+  const dev = (process.env.ZOTH_DEV_ROOT || '/mnt/zoth-dev').trim() || '/mnt/zoth-dev';
+  const cands = [path.join(dev, name), path.join('/opt', name), path.join('/opt/zoth', name)];
+  for (const cand of cands) {
+    if (fs.existsSync(cand)) return cand;
+  }
+  return path.join('/opt', name);
+}
+
+const REPO_DIR = zothRepo('zoth-x-connector');
 const PORT = 8152;
 const args = process.argv.slice(2);
 
@@ -55,7 +65,12 @@ if (args.includes('--json') || args.includes('--status')) {
 }
 
 if (args[0] === 'run') {
-  const multiHub = path.join(process.env.HOME || '', 'Desktop', 'world-of-zoth', 'tools', 'x_multi_hub.mjs');
+  const dev = (process.env.ZOTH_DEV_ROOT || '/mnt/zoth-dev').trim() || '/mnt/zoth-dev';
+  const multiHub = [
+    path.join(dev, 'world-of-zoth', 'tools', 'x_multi_hub.mjs'),
+    path.join(REPO_DIR, 'tools', 'x_multi_hub.mjs'),
+    '/opt/world-of-zoth/tools/x_multi_hub.mjs',
+  ].find((cand) => fs.existsSync(cand)) || path.join(REPO_DIR, 'tools', 'x_multi_hub.mjs');
   const child = spawn(process.execPath, [multiHub, '--run-slot', ...args.slice(1)], { stdio: 'inherit' });
   child.on('exit', code => process.exit(code ?? 0));
 } else if (args[0] === 'timer' && (args[1] === 'start' || args[1] === 'stop')) {

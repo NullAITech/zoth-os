@@ -6,7 +6,7 @@ port: 8107
 subsystem: "Commerce & POD"
 status: "standby"
 health_url: "http://127.0.0.1:8107/api/health"
-repo: "~/NullAITech/etsy-pod-forge"
+repo: "/opt/etsy-pod-forge"
 ---
 
 # etsy-pod-forge
@@ -17,7 +17,7 @@ Autonomous Etsy POD & Listing Studio
 - **Ports:** 8107
 - **Health:** `http://127.0.0.1:8107/api/health`
 - **Stats:** `http://127.0.0.1:8107/api/stats`
-- **Repo:** `~/NullAITech/etsy-pod-forge`
+- **Repo:** `/opt/etsy-pod-forge`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

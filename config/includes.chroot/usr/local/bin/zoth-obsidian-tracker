@@ -7,7 +7,7 @@ import json
 import webbrowser
 
 PORT = 8151
-SERVER_PATH = os.path.expanduser("~/NullAITech/zoth-obsidian-tracker/server.py")
+SERVER_PATH = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "zoth-obsidian-tracker/server.py"), "/opt/zoth-obsidian-tracker/server.py", "/opt/zoth/zoth-obsidian-tracker/server.py") if os.path.exists(p)), "/opt/zoth-obsidian-tracker/server.py")
 
 def main():
     parser = argparse.ArgumentParser(description="Zoth Obsidian Arsenal Tracker & Ecosystem Pillars CLI")

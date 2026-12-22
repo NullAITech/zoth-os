@@ -17,11 +17,11 @@ It acts as the primary system entry point for launching the Agent Capsule Jail e
 The script resolves and executes the Agent Capsule Jail binary or Python module in order of preference:
 
 1. **Compiled / Direct Binary**:
-   - Checks for an executable binary at `~/NullAITech/agent-capsule-jail/bin/agent-capsule`.
+   - Checks for an executable binary at `/opt/agent-capsule-jail/bin/agent-capsule`.
    - If present and executable, delegates execution directly via `exec`.
 2. **Python Module Fallback**:
-   - If the standalone binary is absent, checks for the repository source directory at `~/NullAITech/agent-capsule-jail/src/agent_capsule_jail`.
-   - Exports `~/NullAITech/agent-capsule-jail/src` to `PYTHONPATH` and executes `python3 -m agent_capsule_jail.cli "$@"`.
+   - If the standalone binary is absent, checks for the repository source directory at `/opt/agent-capsule-jail/src/agent_capsule_jail`.
+   - Exports `/opt/agent-capsule-jail/src` to `PYTHONPATH` and executes `python3 -m agent_capsule_jail.cli "$@"`.
 3. **Error Handling**:
    - If neither path exists, outputs an error message to `stderr` and exits with status code `1`.
 

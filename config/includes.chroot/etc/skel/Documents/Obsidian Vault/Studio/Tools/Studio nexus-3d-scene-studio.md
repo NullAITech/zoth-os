@@ -4,7 +4,7 @@ tool_id: nexus-3d-scene-studio
 category: Media & 3D
 local_port: 8082
 studio_route: http://127.0.0.1:3000/tools/nexus-3d-scene-studio
-repo_path: ~/NullAITech/nexus-3d-scene-studio
+repo_path: /opt/nexus-3d-scene-studio
 cli_binary: /usr/local/bin/nexus-3d-scene-studio
 test_status: PASS (12-Step Gallery Verified)
 open_access: true
@@ -32,7 +32,7 @@ tags:
 ## Part I — Developer Perspective: Architecture, Automated Pytest Suite & REST API Contracts
 
 ### Step 01 — Repository Architecture & ZothOS Binary Parity
-Inspecting `~/NullAITech/nexus-3d-scene-studio` package layout (`src/nexus_3d_scene_studio/geometry_engine.py`, `sdf_engine.py`, `exporters.py`, `mcp_server.py`, `ui_server.py`, `cli.py`) and verifying global CLI binary parity across `/usr/local/bin/nexus-3d-scene-studio` and `~/.local/bin/nexus-3d-scene-studio`.
+Inspecting `/opt/nexus-3d-scene-studio` package layout (`src/nexus_3d_scene_studio/geometry_engine.py`, `sdf_engine.py`, `exporters.py`, `mcp_server.py`, `ui_server.py`, `cli.py`) and verifying global CLI binary parity across `/usr/local/bin/nexus-3d-scene-studio` and `~/.local/bin/nexus-3d-scene-studio`.
 
 ![Step 01 — Developer Perspective: Repository Architecture & ZothOS Binary Parity](Artifacts/nexus-3d-scene-studio/nexus-3d-scene-studio_01_dev_repo_architecture.jpg)
 

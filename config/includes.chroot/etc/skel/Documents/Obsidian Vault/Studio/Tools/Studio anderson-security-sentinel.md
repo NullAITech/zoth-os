@@ -57,7 +57,7 @@ cli_shot: "anderson-security-sentinel_04_tui_forensic_dossier_and_json.jpg"
 ## Complete 12-Step Developer & User Walkthrough Gallery
 
 ### Step 1/12 — Developer Perspective: Source Tree, Dual-Daemon Architecture & Pytest Verification (`9 passed`)
-- **Action**: Inspect repository layout (`~/NullAITech/anderson-security-sentinel`), verify the Operator Control Panel (`control/panel.py`) and Tactical Biometric/RF Core (`src/`), and execute `pytest -v tests` (9/9 unit tests passing in `0.26s`).
+- **Action**: Inspect repository layout (`/opt/anderson-security-sentinel`), verify the Operator Control Panel (`control/panel.py`) and Tactical Biometric/RF Core (`src/`), and execute `pytest -v tests` (9/9 unit tests passing in `0.26s`).
 ![[anderson-security-sentinel_01_dev_install_and_pytest.jpg]]
 
 ### Step 2/12 — End-User Perspective: Global ZothOS Binary Resolution, Daemon Activation & CLI Help
@@ -110,7 +110,7 @@ cli_shot: "anderson-security-sentinel_04_tui_forensic_dossier_and_json.jpg"
 
 ```bash
 # 1. Developer Pytest Suite
-pytest -v ~/NullAITech/anderson-security-sentinel/tests
+pytest -v /opt/anderson-security-sentinel/tests
 
 # 2. Activate / Deactivate / Query Daemon
 anderson-security-sentinel on

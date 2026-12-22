@@ -8,7 +8,7 @@ test_status: PASS (12-Step Gallery Verified)
 standalone_port: 8129
 studio_route: /tools/cyber-turtle-studio
 cli_binary: cyber-turtle-studio
-repo_path: ~/NullAITech/cyber-turtle-studio
+repo_path: /opt/cyber-turtle-studio
 live_url: https://cyber-turtle-studio.netlify.app
 verified_at: '2026-10-31'
 tags:
@@ -31,7 +31,7 @@ tags:
 ## 1. Executive Summary & Architecture
 
 - **What It Does**: **Cyber Turtle Studio** is a sovereign algorithmic geometry engine, L-System fractal synthesizer, Logo DSL interpreter, 2-Opt TSP pen-plotter toolpath optimizer, Truchet/labyrinth generator, and CNC G-Code / SVG vector exporter.
-- **Repository Path**: `~/NullAITech/cyber-turtle-studio`
+- **Repository Path**: `/opt/cyber-turtle-studio`
 - **Standalone Workstation**: `http://127.0.0.1:8129`
 - **Zoth Studio v2 God-Mode**: `http://127.0.0.1:3000/tools/cyber-turtle-studio`
 - **Global CLI Binary**: `/usr/local/bin/cyber-turtle-studio` & `~/.local/bin/cyber-turtle-studio`
@@ -42,7 +42,7 @@ tags:
 ## 2. Part A — Developer Architecture, Automated Test Suite & API Verification
 
 ### Step 1: Repository Structure, `pyproject.toml` & Core Python Modules
-Inspecting the repository layout, `pyproject.toml`, and core engine modules (`lsystem_engine.py`, `turtle_engine.py`, `toolpath_optimizer.py`, `truchet_maze.py`, `mcp_server.py`, `ui_server.py`) inside `~/NullAITech/cyber-turtle-studio`.
+Inspecting the repository layout, `pyproject.toml`, and core engine modules (`lsystem_engine.py`, `turtle_engine.py`, `toolpath_optimizer.py`, `truchet_maze.py`, `mcp_server.py`, `ui_server.py`) inside `/opt/cyber-turtle-studio`.
 
 ![[cyber-turtle-studio_01_dev_repo_architecture.jpg]]
 

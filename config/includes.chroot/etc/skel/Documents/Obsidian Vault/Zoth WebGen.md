@@ -7,7 +7,7 @@ Local full-stack site foundry. Feels like Studio + OS gold, not a generic Bolt c
 | What | Where |
 |---|---|
 | Foundry (this app) | GitHub `1nc0gn30/zoth-webgen` (renamed from `bolt.diy`) |
-| Local folder | `~/NullAITech/bolt.diy` (name kept) |
+| Local folder | `/opt/bolt.diy` (name kept) |
 | Python engine | `NullAITech/zoth-webgen` |
 | OS launcher | `zoth-os/scripts/bolt-diy.sh` → `/usr/local/bin/bolt-diy` and `zoth-webgen` |
 

@@ -52,9 +52,9 @@ braille_archetype: "Vaelor PoUW Directed Acyclic Graph"
 ## Part I — Developer Perspective (Architecture, Automated Tests & API Contracts)
 
 ### Step 1 — Inspecting Repository Architecture & Python Modules
-Developers working on `deepsearch-research-agent` inspect `~/NullAITech/deepsearch-research-agent/src/deepsearch_research_agent/`, containing `cli.py`, `contradiction_detector.py`, `corroborator.py`, `crawler.py`, `evidence_graph.py`, `mcp_server.py`, `models.py`, `planner.py`, `search_providers.py`, `synthesizer.py`, and `ui_server.py`:
+Developers working on `deepsearch-research-agent` inspect `/opt/deepsearch-research-agent/src/deepsearch_research_agent/`, containing `cli.py`, `contradiction_detector.py`, `corroborator.py`, `crawler.py`, `evidence_graph.py`, `mcp_server.py`, `models.py`, `planner.py`, `search_providers.py`, `synthesizer.py`, and `ui_server.py`:
 ```bash
-cd ~/NullAITech/deepsearch-research-agent
+cd /opt/deepsearch-research-agent
 ls -la src/deepsearch_research_agent/
 sed -n "1,40p" pyproject.toml
 ```
@@ -65,7 +65,7 @@ sed -n "1,40p" pyproject.toml
 ### Step 2 — Running the Pytest Automated Test Suite (139 Passed)
 Before deploying or modifying any Tree-of-Thought planner or citation corroboration logic, developers run the full `pytest` verification suite covering unit tests, evidence provenance graphs, contradiction detection, query planning, synthesis, MCP JSON-RPC, and HTTP UI server endpoints:
 ```bash
-cd ~/NullAITech/deepsearch-research-agent
+cd /opt/deepsearch-research-agent
 PYTHONPATH=src pytest -v tests
 ```
 - **Result**: `139 passed in 1.06s` with zero warnings or errors.

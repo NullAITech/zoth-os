@@ -11,7 +11,7 @@ status: "RESEARCH"
 # 🧠 Zoth Brain — Many-Model Chains vs Measured Gated Hops
 
 > [!abstract] Why this note exists
-> Asked: build a "brain" from ~100 tiny hyperfocused models, one running at a time, each refining the last answer. Research pass (2026-10-29, no building) through `zoth.nullai.tech`, the NullAITech GitHub org, and the local clones under `~/NullAITech/`. Result: the ecosystem has **already shipped the working half of that idea** — in `chain-of-thoughts` (zoth-cot), the Pantheon, and Vaelor's BFT quorum — and the half that does not work is the half that assumes *weights* carry the specialisation. Measurement of a 2-hop relay over one resident 1.5B on this laptop shows hops add corruption, not capability (see `zoth-fast/chain/DESIGN.md`).
+> Asked: build a "brain" from ~100 tiny hyperfocused models, one running at a time, each refining the last answer. Research pass (2026-10-29, no building) through `zoth.nullai.tech`, the NullAITech GitHub org, and the local clones under `/opt/`. Result: the ecosystem has **already shipped the working half of that idea** — in `chain-of-thoughts` (zoth-cot), the Pantheon, and Vaelor's BFT quorum — and the half that does not work is the half that assumes *weights* carry the specialisation. Measurement of a 2-hop relay over one resident 1.5B on this laptop shows hops add corruption, not capability (see `zoth-fast/chain/DESIGN.md`).
 
 ## 1. The shipped components that actually bear on the brain question
 
@@ -64,11 +64,11 @@ Live daemons confirmed by `ss -ltnp` on this box: node `:3000` (Studio/Adytum), 
 ## 6. Evidence log
 
 ```
-~/NullAITech/chain-of-thoughts/{README.md,zoth_cot_mcp.py,server.js,tests/test_zoth_cot.py,data/cot_memory.json}
-~/NullAITech/zoth-studio-v2/{README.md,bin/swarm_daemon.py,src/data/pantheon.js,public/llms-full.txt}
-~/NullAITech/zoth-swarm-multiplexer/{README.md,swarm_cli.py,mcp_server.py}
-~/NullAITech/vaelor-network/{src/core/consensus.js,test/verify_lattice.js,data/vaelor_blocks.wal.jsonl,data/Modelfile.*}
-~/NullAITech/zoth-fast/chain/{DESIGN.md,gated_chain.py,chain_run.json}
+/opt/chain-of-thoughts/{README.md,zoth_cot_mcp.py,server.js,tests/test_zoth_cot.py,data/cot_memory.json}
+/opt/zoth-studio-v2/{README.md,bin/swarm_daemon.py,src/data/pantheon.js,public/llms-full.txt}
+/opt/zoth-swarm-multiplexer/{README.md,swarm_cli.py,mcp_server.py}
+/opt/vaelor-network/{src/core/consensus.js,test/verify_lattice.js,data/vaelor_blocks.wal.jsonl,data/Modelfile.*}
+/opt/zoth-fast/chain/{DESIGN.md,gated_chain.py,chain_run.json}
 commands: ollama list · ss -ltnp · python3 -m unittest discover -s tests (33 OK) · node test/verify_lattice.js (33/33)
 ```
 

@@ -6,7 +6,7 @@ aliases: ["zoth-studio-design-system"]
 
 # zoth-studio-design-system
 
-Design tokens, motion primitives, and route intro architecture for Zoth Studio v2 (`~/NullAITech/zoth-studio-v2`).
+Design tokens, motion primitives, and route intro architecture for Zoth Studio v2 (`/opt/zoth-studio-v2`).
 
 - **Origin:** AGY skill (`~/.gemini/config/skills/zoth-studio-design-system`)
 - **When to load:** When building or modifying UI components, layouts, or route transitions in `zoth-studio-v2` or adjacent NullAI properties.

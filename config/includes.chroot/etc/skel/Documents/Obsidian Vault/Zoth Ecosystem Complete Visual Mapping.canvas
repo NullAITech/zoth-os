@@ -318,7 +318,7 @@
       "y": 900,
       "width": 440,
       "height": 340,
-      "text": "### 📦 MEDIUM: 40+ Orphaned Screenshot Folders\n\n**Risk Level**: **MEDIUM (Disk Bloat & Git Clutter)**\n- **Issue**: `~/NullAITech/zoth-civilization/` has 40+ visual audit shot folders\n- **Exposure**: Unnecessary disk consumption and slow git operations\n- **Remediation**: Consolidate into single archive or purge old October runs"
+      "text": "### 📦 MEDIUM: 40+ Orphaned Screenshot Folders\n\n**Risk Level**: **MEDIUM (Disk Bloat & Git Clutter)**\n- **Issue**: `/opt/zoth-civilization/` has 40+ visual audit shot folders\n- **Exposure**: Unnecessary disk consumption and slow git operations\n- **Remediation**: Consolidate into single archive or purge old October runs"
     },
     {
       "id": "c20a9cedd412495b",

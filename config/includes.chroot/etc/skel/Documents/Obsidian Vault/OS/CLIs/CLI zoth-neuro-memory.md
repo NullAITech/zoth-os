@@ -12,14 +12,14 @@ Chroot entry is a symlink → `neuro-memory`.
 
 ## Purpose & Execution Logic
 The script acts as a runtime wrapper resolving to the local repository directory:
-`~/NullAITech/neuro-memory-daemon`
+`/opt/neuro-memory-daemon`
 
 When invoked, it resolves its execution target through fallback order:
-1. **Python Module**: If `~/NullAITech/neuro-memory-daemon/src/neuro_memory_daemon` exists, it prepends the `src` directory to `PYTHONPATH` and invokes:
+1. **Python Module**: If `/opt/neuro-memory-daemon/src/neuro_memory_daemon` exists, it prepends the `src` directory to `PYTHONPATH` and invokes:
    ```bash
    python3 -m neuro_memory_daemon.cli "$@"
    ```
-2. **Node/JS Binary**: Otherwise, if `~/NullAITech/neuro-memory-daemon/bin/neuro-memory.js` exists and is executable, it dispatches directly:
+2. **Node/JS Binary**: Otherwise, if `/opt/neuro-memory-daemon/bin/neuro-memory.js` exists and is executable, it dispatches directly:
    ```bash
    exec "$PRIMARY_BIN" "$@"
    ```

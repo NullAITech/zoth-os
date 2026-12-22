@@ -2,7 +2,7 @@
 """CronRhythm Studio v2.6.0 — Unified ZothOS & Local CLI Wrapper.
 
 Resolves its runtime root dynamically (/opt/cron-rhythm-studio -> script-relative repo
--> $CRON_RHYTHM_HOME -> ~/NullAITech/cron-rhythm-studio) with zero hardcoded user paths.
+-> $CRON_RHYTHM_HOME -> /opt/cron-rhythm-studio) with zero hardcoded user paths.
 """
 
 from __future__ import annotations
@@ -54,7 +54,7 @@ def resolve_runtime_root() -> pathlib.Path:
     candidates.append(pathlib.Path("/opt/cron-rhythm-studio"))
     script_parent = pathlib.Path(__file__).resolve().parent.parent
     candidates.append(script_parent)
-    candidates.append(pathlib.Path.home() / "NullAITech" / "cron-rhythm-studio")
+    candidates.append(pathlib.Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "cron-rhythm-studio")
 
     for cand in candidates:
         if (cand / "src" / "cron_rhythm_studio" / "cli.py").is_file():

@@ -13,8 +13,8 @@ Chroot entry is a symlink → `agent-flight`.
 ### Execution Flow
 
 The wrapper resolves and launches the flight recorder binary or module:
-1. **Primary Binary**: Checks for an executable at `~/NullAITech/agent-flight-recorder/bin/agent-flight` and executes it directly if present.
-2. **Python Module Fallback**: If the primary binary is not executable, checks for `~/NullAITech/agent-flight-recorder/src/agent_flight_recorder`. It sets `PYTHONPATH` to `~/NullAITech/agent-flight-recorder/src` and launches via `python3 -m agent_flight_recorder.cli`.
+1. **Primary Binary**: Checks for an executable at `/opt/agent-flight-recorder/bin/agent-flight` and executes it directly if present.
+2. **Python Module Fallback**: If the primary binary is not executable, checks for `/opt/agent-flight-recorder/src/agent_flight_recorder`. It sets `PYTHONPATH` to `/opt/agent-flight-recorder/src` and launches via `python3 -m agent_flight_recorder.cli`.
 3. **Error Reporting**: If neither location exists, outputs an error message to `stderr` and exits with status 1.
 
 All CLI parameters (`"$@"`) are passed through to the invoked runner.

@@ -516,6 +516,160 @@ code, pre {
   line-height: 1.5;
 }
 
+/* 🛡️ SOVEREIGN PRIVACY & DUAL-BOOT SANDBOX ENCLAVE (v1.3) */
+.privacy-enclave-card {
+  background: var(--bg-card);
+  border: 2px solid var(--border-bold);
+  border-radius: var(--radius-sm);
+  padding: 18px 20px;
+  box-shadow: var(--hard-shadow);
+  margin-bottom: 14px;
+  scroll-margin-top: 76px;
+}
+
+.privacy-enclave-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 2px solid var(--border-bold);
+}
+
+.privacy-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.privacy-badge {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 800;
+  padding: 2px 7px;
+  border: 1.5px solid var(--border-bold);
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: var(--bg-card-subtle);
+  color: var(--ink-primary);
+}
+
+.privacy-badge.is-inverted {
+  background: var(--ink-primary);
+  color: var(--bg-canvas);
+}
+
+.privacy-enclave-title {
+  font-family: var(--font-mono);
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--ink-primary);
+  line-height: 1.25;
+}
+
+.privacy-enclave-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.privacy-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 1040px) {
+  .privacy-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .privacy-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.privacy-cell {
+  background: var(--bg-card-subtle);
+  border: 1.5px solid var(--border-bold);
+  border-radius: var(--radius-sm);
+  padding: 11px 12px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.privacy-cell-label {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 800;
+  color: var(--ink-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.privacy-cell-val {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.privacy-cell-sub {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--ink-secondary);
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.privacy-circuit-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #000000;
+  color: #F7F7F4;
+  border: 2px solid var(--border-bold);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.privacy-circuit-bar code {
+  color: #F7F7F4;
+  word-break: break-word;
+}
+
+.privacy-bayer-rule {
+  height: 8px;
+  margin-top: 12px;
+  border: 1px solid var(--border-bold);
+  background-image:
+    linear-gradient(45deg, #000 25%, transparent 25%),
+    linear-gradient(-45deg, #000 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #000 75%),
+    linear-gradient(-45deg, transparent 75%, #000 75%);
+  background-size: 4px 4px;
+  background-position: 0 0, 0 2px, 2px -2px, -2px 0;
+  opacity: 0.18;
+}
+
 /* 🛡️ INTERACTIVE AMNESIC WORKSTATION TOOLS */
 .tools-tab-bar {
   display: flex;

@@ -67,7 +67,7 @@ def main(argv: list[str] | None = None) -> int:
     root = _resolve_install_root()
     if root is None:
         print(
-            "Error: jwt-inspector-guard runtime not found in ~/NullAITech/jwt-inspector-guard or /opt/jwt-inspector-guard.",
+            "Error: jwt-inspector-guard runtime not found in /opt/jwt-inspector-guard or /opt/jwt-inspector-guard.",
             file=sys.stderr,
         )
         return 1

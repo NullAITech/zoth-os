@@ -8,7 +8,7 @@ local_port: 8146
 local_url: http://127.0.0.1:8146
 studio_url: http://127.0.0.1:3000/tools/zoth-bot
 github_url: https://github.com/1nc0gn30/zoth-bot
-repo_path: ~/NullAITech/zoth-bot
+repo_path: /opt/zoth-bot
 status: verified
 access: 100% Free & Open Access
 stripe_coffee: https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X
@@ -34,7 +34,7 @@ tags:
 
 ## Architecture & Operational Overview
 
-1. **Developer Architecture (`~/NullAITech/zoth-bot`)**:
+1. **Developer Architecture (`/opt/zoth-bot`)**:
    - `main.js` & `lib/`: Electron/Node.js companion runtime (`agent.js`, `brain.js`, `grok.js`, `hermes.js`, `providers.js`, `sdkAgent.js`).
    - `server.py`: Local telemetry & web workstation server on port `8146` exposing `GET /health`, `GET /api/status`, `GET /api/rings`, and `GET /api/mcp` (parsing `/etc/zothos/mcp-servers.json`).
    - `tests/test_zoth_bot.py`: Automated `pytest` suite verifying Security Ring authority invariants, neural harnesses, and HTTP JSON endpoints.
@@ -50,12 +50,12 @@ tags:
 ## Part I — Developer Perspective (Architecture, Automated Pytest Suite & API Contracts)
 
 ### Step 1: Repository Structure, Security Rings & Neural Harness Hub (`server.py`)
-Inspecting `~/NullAITech/zoth-bot` directory layout, `lib/` neural provider modules, and the `SECURITY_RINGS` / `DEFAULT_HARNESSES` definitions in `server.py`:
+Inspecting `/opt/zoth-bot` directory layout, `lib/` neural provider modules, and the `SECURITY_RINGS` / `DEFAULT_HARNESSES` definitions in `server.py`:
 
 ![Step 01 - Developer Architecture & Security Rings](Artifacts/zoth-bot/zoth-bot_01_dev_repo_architecture.jpg)
 
 ### Step 2: Running the Automated `pytest -v` Verification Suite
-Executing `pytest -v` in `~/NullAITech/zoth-bot` to validate Security Ring authority levels, neural harnesses, and `/health`, `/api/rings`, and `/api/mcp` HTTP contracts (`2 passed in 0.58s`):
+Executing `pytest -v` in `/opt/zoth-bot` to validate Security Ring authority levels, neural harnesses, and `/health`, `/api/rings`, and `/api/mcp` HTTP contracts (`2 passed in 0.58s`):
 
 ![Step 02 - Developer Automated Test Suite](Artifacts/zoth-bot/zoth-bot_02_dev_pytest_suite.jpg)
 

@@ -9,9 +9,9 @@ const fs = require('fs');
 const path = require('path');
 
 const NULLAI = path.resolve('/opt');
-const CIV = path.resolve(os.path.expanduser('~/NullAITech/zoth-civilization');
-const NURSERY = path.resolve(os.path.expanduser('~/NullAITech/zoth-begun');
-const VAELOR = path.resolve(os.path.expanduser('~/NullAITech/vaelor-network');
+const CIV = path.resolve('/opt/zoth-civilization');
+const NURSERY = path.resolve('/opt/zoth-begun');
+const VAELOR = path.resolve('/opt/vaelor-network');
 const BEGIN_DIR = path.join(NURSERY, 'boise-handoff');
 
 const BLOCKED = new Set([

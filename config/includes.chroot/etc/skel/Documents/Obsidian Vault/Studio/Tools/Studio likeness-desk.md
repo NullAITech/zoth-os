@@ -42,7 +42,7 @@ braille_archetype: "Elliptical N-Body Particle Orbit"
 | **Safe On-Demand Mode** | `LIKENESS_LAZY_GPU=1` (enforced by Studio `/api/studio/tool/wake` & Electron by default so browsing never warms CUDA) |
 | **Local Port & URL** | `:9395` • [http://127.0.0.1:9395](http://127.0.0.1:9395) |
 | **Studio Route** | [http://127.0.0.1:3000/tools/likeness-desk](http://127.0.0.1:3000/tools/likeness-desk) (`?embed=1&theme=` synced) |
-| **4-Way CLI / TUI Binaries** | `/usr/local/bin/likeness-desk`, `~/.local/bin/likeness-desk`, `~/NullAITech/likeness-desk/bin/likeness-desk`, chroot `/usr/local/bin/likeness-desk` (+ `likeness` alias & `likeness-desk-tui`) |
+| **4-Way CLI / TUI Binaries** | `/usr/local/bin/likeness-desk`, `~/.local/bin/likeness-desk`, `/opt/likeness-desk/bin/likeness-desk`, chroot `/usr/local/bin/likeness-desk` (+ `likeness` alias & `likeness-desk-tui`) |
 | **Stdio MCP Server** | `likeness-desk mcp` (`bin/likeness-desk-mcp`): `likeness_status`, `likeness_mouth_roi`, `likeness_speak`, `likeness_diagnostics` |
 | **GitHub Repository** | [https://github.com/1nc0gn30/likeness-desk](https://github.com/1nc0gn30/likeness-desk) |
 | **License & Pricing** | MIT License — **100% Free & Open-Access** ($0, zero paywalls) |
@@ -52,7 +52,7 @@ braille_archetype: "Elliptical N-Body Particle Orbit"
 
 ## Security, Privacy & Honest Optional Egress
 
-1. **Zero Personal Biometrics in Git or ISO Chroot**: Personal voice clips (`reference.wav`), portraits (`portrait.jpg`), motion takes (`idle.webm`/`motion.webm`), and `profile.json` stay strictly in gitignored `~/NullAITech/likeness-desk/data/` (overridable via `LIKENESS_DATA_DIR`). ZothOS chroot `/opt/likeness-desk/data/` ships empty (`.gitkeep` only) and is enforced by `zoth-os/tests/test_zoth_os_hygiene.py`.
+1. **Zero Personal Biometrics in Git or ISO Chroot**: Personal voice clips (`reference.wav`), portraits (`portrait.jpg`), motion takes (`idle.webm`/`motion.webm`), and `profile.json` stay strictly in gitignored `/opt/likeness-desk/data/` (overridable via `LIKENESS_DATA_DIR`). ZothOS chroot `/opt/likeness-desk/data/` ships empty (`.gitkeep` only) and is enforced by `zoth-os/tests/test_zoth_os_hygiene.py`.
 2. **Loopback Hardening (`server.js` `v2.7.0`)**:
    - Strict `Host` allowlist (`127.0.0.1`, `localhost`, `[::1]` with active port; `403` on DNS-rebinding hosts).
    - Exact-port `Origin` allowlist (`:9395` and Studio `:3000`; `403` on foreign or arbitrary loopback ports like `:9999`), emitting `Access-Control-Allow-Origin` + `Vary: Origin` on `OPTIONS`, `GET`, `HEAD`, and `POST`.

@@ -18,7 +18,7 @@ def _resolve_repo_src() -> str:
     for cand in (
         os.environ.get("AGENT_PROMPT_FIREWALL_HOME", ""),
         "/opt/agent-prompt-firewall",
-        os.path.expanduser("~/NullAITech/agent-prompt-firewall"),
+        next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "agent-prompt-firewall"), "/opt/agent-prompt-firewall", "/opt/zoth/agent-prompt-firewall") if os.path.exists(p)), "/opt/agent-prompt-firewall"),
         os.path.abspath(os.path.join(os.path.dirname(os.path.realpath(__file__)), "..")),
     ):
         src = os.path.join(cand, "src")

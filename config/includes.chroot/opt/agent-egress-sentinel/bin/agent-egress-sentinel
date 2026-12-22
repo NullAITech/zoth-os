@@ -24,12 +24,12 @@ TOOL_CATEGORY = "Security & Network"
 TOOL_PORT = 8095
 PROXY_PORT = 8195
 
-# Prefer ~/NullAITech checkout if present, else /opt/agent-egress-sentinel in ZothOS chroot
+# Prefer /opt checkout if present, else /opt/agent-egress-sentinel in ZothOS chroot
 _CANDIDATES = [
-    os.path.expanduser("~/NullAITech/agent-egress-sentinel"),
+    next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "agent-egress-sentinel"), "/opt/agent-egress-sentinel", "/opt/zoth/agent-egress-sentinel") if os.path.exists(p)), "/opt/agent-egress-sentinel"),
     "/opt/agent-egress-sentinel",
 ]
-REPO_DIR = next((p for p in _CANDIDATES if os.path.isdir(p)), _CANDIDATES[0])
+REPO_DIR = next((p for p in _CANDIDATES if os.path.exists(p)), _CANDIDATES[0])
 PKG_DIR = os.path.join(REPO_DIR, "src")
 SERVER_SCRIPT = os.path.join(REPO_DIR, "server.py")
 STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"

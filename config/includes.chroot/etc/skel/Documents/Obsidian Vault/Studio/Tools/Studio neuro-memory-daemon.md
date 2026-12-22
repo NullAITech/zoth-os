@@ -9,7 +9,7 @@ local_port: 8094
 studio_url: http://127.0.0.1:3000/tools/neuro-memory-daemon
 standalone_url: http://127.0.0.1:8094
 repo_url: https://github.com/1nc0gn30/neuro-memory-daemon
-repo_path: ~/NullAITech/neuro-memory-daemon
+repo_path: /opt/neuro-memory-daemon
 cli_binary: /usr/local/bin/neuro-memory-daemon
 test_status: "PASS (171/171 Pytest + Security/HTTP + Triple-Viewport Dual-Theme CDP)"
 access_model: "100% Free & Open Access (Zero Paywalls)"

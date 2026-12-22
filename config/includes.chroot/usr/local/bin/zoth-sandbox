@@ -32,7 +32,8 @@ from typing import Any
 VERSION = "1.0.0"
 
 DEFAULT_DEV_ROOT = "/mnt/zoth-dev"
-DEFAULT_PRIMARY_ROOT = "/home/zoth/NullAITech"
+# Opt-in comparison root. A personal checkout is never the default.
+DEFAULT_PRIMARY_ROOT = ""
 
 SANDBOX_REPOS = [
     "zothnet",
@@ -678,7 +679,13 @@ def _recent_commits(repo_path: Path, limit: int = 200) -> list[str]:
 
 def cmd_diff_primary(args: argparse.Namespace) -> int:
     dev_root = get_dev_root(args.dev_root)
-    primary_root = Path(args.primary_root or DEFAULT_PRIMARY_ROOT)
+    primary_root = Path(args.primary_root or os.environ.get("ZOTH_PRIMARY_ROOT") or DEFAULT_PRIMARY_ROOT)
+    if not str(primary_root):
+        print(
+            "zoth-sandbox diff-primary needs --primary-root or ZOTH_PRIMARY_ROOT.",
+            file=sys.stderr,
+        )
+        return 2
 
     comparisons: list[dict[str, Any]] = []
     for name in SANDBOX_REPOS:
@@ -820,12 +827,12 @@ def build_parser() -> argparse.ArgumentParser:
     p_diff = sub.add_parser(
         "diff-primary",
         parents=[parent],
-        help="Read-only HEAD/dirty comparison between /mnt/zoth-dev repos and /home/zoth/NullAITech",
+        help="Read-only HEAD comparison. Pass --primary-root or set ZOTH_PRIMARY_ROOT.",
     )
     p_diff.add_argument(
         "--primary-root",
         default=DEFAULT_PRIMARY_ROOT,
-        help=f"Primary repos root (default: {DEFAULT_PRIMARY_ROOT})",
+        help="Comparison root (required: --primary-root or ZOTH_PRIMARY_ROOT)",
     )
     p_diff.set_defaults(func=cmd_diff_primary)
 

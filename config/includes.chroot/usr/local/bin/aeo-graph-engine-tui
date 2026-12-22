@@ -11,7 +11,7 @@ import time
 import urllib.request
 from pathlib import Path
 
-REPO_DIR = Path(os.path.expanduser("~/NullAITech/aeo-graph-engine"))
+REPO_DIR = Path(next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "aeo-graph-engine"), "/opt/aeo-graph-engine", "/opt/zoth/aeo-graph-engine") if os.path.exists(p)), "/opt/aeo-graph-engine"))
 SRC_DIR = REPO_DIR / "src"
 if SRC_DIR.exists() and str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))

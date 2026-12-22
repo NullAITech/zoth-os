@@ -6,10 +6,10 @@
 
 # ZOTHOS Linux v3.4.0
 
-**Debian 13 (Trixie) + KDE Plasma 6.3 Wayland Workstation OS for Local AI Agents, Cryptographic Secrets & Security Engineering**
+**Debian 13 (Trixie) + KDE Plasma 6.3 Workstation OS for Local AI Agents, Cryptographic Secrets & Security Engineering**
 
 [![Base](https://img.shields.io/badge/Debian%2013-Trixie%20%C2%B7%20Kernel%206.12-D70A53?style=flat-square)](https://www.debian.org)
-[![Desktop](https://img.shields.io/badge/KDE%20Plasma-6.3%20Wayland-1D99F3?style=flat-square)](https://kde.org/plasma-desktop/)
+[![Desktop](https://img.shields.io/badge/KDE%20Plasma-6.3%20plasmax11-1D99F3?style=flat-square)](https://kde.org/plasma-desktop/)
 [![Binaries](https://img.shields.io/badge/Chroot%20CLIs-444%20Binaries-D4AF37?style=flat-square)](#core-cli--daemon-architecture)
 [![Tests](https://img.shields.io/badge/Pytest-167%20Passed-15803D?style=flat-square)](#building--verifying-the-iso)
 [![License: MIT](https://img.shields.io/badge/License-MIT-101828?style=flat-square)](LICENSE)
@@ -35,7 +35,7 @@
   <tr>
     <td width="50%">
       <img src="docs/screenshots/zothos-desktop.png" alt="ZOTHOS 3.4 KDE Plasma 6.3 Desktop" width="100%" />
-      <p align="center"><sub><strong>KDE Plasma 6.3 Wayland</strong> · Deterministic 4-Folder Desktop &amp; Gold Cursors</sub></p>
+      <p align="center"><sub><strong>KDE Plasma 6.3</strong> · SDDM session <code>plasmax11</code> · Deterministic 4-Folder Desktop &amp; Gold Cursors</sub></p>
     </td>
     <td width="50%">
       <img src="docs/screenshots/zoth-cockpit-gold.png" alt="Zoth Cockpit & Daemon Control Deck" width="100%" />
@@ -76,7 +76,7 @@ The interactive wallpaper is `org.zothos.interactive`. Four house realities rema
 
 `zoth-mode temple` applies Lunar Temple. The wallpaper Ask plate, and `zoth-reality ask`, take a sentence. A clear phrase is matched on this machine. A sentence that does not match is offered to Ollama on `127.0.0.1:11434` and must come back as one reality id.
 
-The eight scenes are an orrery on a stone plinth, a black-sun eclipse, a vaulted star chart, a marble colonnade, a comet procession, a lunar temple, a drowned nave, and a zodiac chamber. Interface type is Cinzel, Cormorant Garamond, or Orbitron. Each reality draws its own cursor and plays its own rhythm. The field guide is [docs/HERMETIC_REALITIES.md](docs/HERMETIC_REALITIES.md). The source audit is [docs/PRODUCT_SOURCE_AUDIT.md](docs/PRODUCT_SOURCE_AUDIT.md). The public showcase is [zoth-tech.netlify.app/os](https://zoth-tech.netlify.app/os).
+The eight scenes are an orrery on a stone plinth, a black-sun eclipse, a vaulted star chart, a marble colonnade, a comet procession, a lunar temple, a drowned nave, and a zodiac chamber. Interface type is Cinzel, Cormorant Garamond, or Orbitron. Each reality draws its own cursor and plays its own rhythm. The field guide is [docs/HERMETIC_REALITIES.md](docs/HERMETIC_REALITIES.md). The operator runbook is [docs/OPERATIONS.md](docs/OPERATIONS.md). The source audit is [docs/PRODUCT_SOURCE_AUDIT.md](docs/PRODUCT_SOURCE_AUDIT.md). The public showcase is [zoth-tech.netlify.app/os](https://zoth-tech.netlify.app/os).
 
 ## Core Capabilities
 
@@ -150,7 +150,9 @@ cd zoth-os
 pytest -q
 bash tools/scan-secrets.sh
 
-# Build fresh hybrid UEFI/BIOS ISO (Debian 13 host, ~30 GB free disk required)
+# Build fresh hybrid UEFI/BIOS ISO (Debian 13 host, ~30 GB free disk required).
+# VERSION 3.4.0 → zothos-3.4-amd64.iso. On this host that file is
+# /mnt/zoth-dev/iso-builds/zothos-3.4-amd64.iso. build-iso.sh deletes live_workspace first.
 sudo bash build/build-iso.sh
 ```
 

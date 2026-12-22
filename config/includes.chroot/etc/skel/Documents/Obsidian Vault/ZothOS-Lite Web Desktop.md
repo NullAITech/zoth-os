@@ -32,8 +32,8 @@ Lightweight (`<800 MB RAM` / `958 MB` container footprint) browser-native and Do
 | Property | Value |
 | :--- | :--- |
 | **Version** | `v1.1.0` (A100 Web Desktop Architect Edition) |
-| **Local Repository** | `~/NullAITech/zothos-lite` → [https://github.com/NullAITech/zothos-lite](https://github.com/NullAITech/zothos-lite) |
-| **Website Repository** | `~/NullAITech/zoth-os-website` → [https://zothos.nullai.tech](https://zothos.nullai.tech) |
+| **Local Repository** | `/opt/zothos-lite` → [https://github.com/NullAITech/zothos-lite](https://github.com/NullAITech/zothos-lite) |
+| **Website Repository** | `/opt/zoth-os-website` → [https://zothos.nullai.tech](https://zothos.nullai.tech) |
 | **Local Loopback Daemon** | `http://127.0.0.1:8145` (`PORT=8145 node server.js`) |
 | **Public Web Desktop** | [https://zothos.nullai.tech](https://zothos.nullai.tech) (`#lite` interactive preview & standalone mode) |
 | **Architect** | 1nc0gn30 (`@1nc0gn30`) • [NullAI Platform](https://nullai.tech) |

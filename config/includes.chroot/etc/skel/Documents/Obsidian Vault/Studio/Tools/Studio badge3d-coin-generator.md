@@ -25,7 +25,7 @@ Zero-dependency parametric 3D coin, medallion, and relief badge generator with r
 ## 📸 Step-by-Step Developer & User Walkthrough Gallery (12 Verified Steps)
 
 ### 1. Developer Perspective: Pure-Stdlib Architecture & 107-Test Pytest Suite
-Developers inspect the zero-dependency Python geometry & slicing modules in `~/NullAITech/badge3d-coin-generator/src/badge3d_coin_generator/` (`cli.py`, `mesh_engine.py`, `slicer_engine.py`, `svg_rasterizer.py`, `edge_milling.py`, `exporters.py`, `mcp_server.py`, `ui_server.py`) and run the 107-test `pytest -v tests` verification suite (`107 passed in 9.10s`).
+Developers inspect the zero-dependency Python geometry & slicing modules in `/opt/badge3d-coin-generator/src/badge3d_coin_generator/` (`cli.py`, `mesh_engine.py`, `slicer_engine.py`, `svg_rasterizer.py`, `edge_milling.py`, `exporters.py`, `mcp_server.py`, `ui_server.py`) and run the 107-test `pytest -v tests` verification suite (`107 passed in 9.10s`).
 
 ![Step 01 Developer Install and Pytest](Artifacts/badge3d-coin-generator/badge3d-coin-generator_01_dev_install_and_pytest.jpg)
 

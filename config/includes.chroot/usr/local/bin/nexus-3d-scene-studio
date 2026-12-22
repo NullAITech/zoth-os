@@ -8,9 +8,9 @@ TOOL_DESC = '100% in-browser WebGL mathematical 3D geometry engine, 4D Tesseract
 TOOL_VERSION = '2.5.0'
 TOOL_CATEGORY = 'Media & 3D'
 TOOL_PORT = 8082
-REPO_DIR = os.path.expanduser('~/NullAITech/nexus-3d-scene-studio')
-PY_CLI = os.path.expanduser('~/NullAITech/nexus-3d-scene-studio/src/nexus_3d_scene_studio/cli.py')
-PKG_DIR = os.path.expanduser('~/NullAITech/nexus-3d-scene-studio/src')
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'nexus-3d-scene-studio'), '/opt/nexus-3d-scene-studio', '/opt/zoth/nexus-3d-scene-studio') if os.path.exists(p)), '/opt/nexus-3d-scene-studio')
+PY_CLI = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'nexus-3d-scene-studio/src/nexus_3d_scene_studio/cli.py'), '/opt/nexus-3d-scene-studio/src/nexus_3d_scene_studio/cli.py', '/opt/zoth/nexus-3d-scene-studio/src/nexus_3d_scene_studio/cli.py') if os.path.exists(p)), '/opt/nexus-3d-scene-studio/src/nexus_3d_scene_studio/cli.py')
+PKG_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'nexus-3d-scene-studio/src'), '/opt/nexus-3d-scene-studio/src', '/opt/zoth/nexus-3d-scene-studio/src') if os.path.exists(p)), '/opt/nexus-3d-scene-studio/src')
 STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 

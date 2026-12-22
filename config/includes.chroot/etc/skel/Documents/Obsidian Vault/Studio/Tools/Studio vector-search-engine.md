@@ -4,7 +4,7 @@ category: studio-tool
 tags: [tool, studio, vector-search-engine, verified, 12-step-walkthrough]
 port: 8121
 domain: vector-search.nullai.tech
-repo: ~/NullAITech/vector-search-engine
+repo: /opt/vector-search-engine
 updated: 2026-10-31
 ---
 
@@ -16,7 +16,7 @@ updated: 2026-10-31
 
 ## Architecture & Verification Summary
 
-- **Repository**: `~/NullAITech/vector-search-engine`
+- **Repository**: `/opt/vector-search-engine`
 - **Standalone Workstation**: `http://127.0.0.1:8121` (`vector-search.nullai.tech`)
 - **Zoth Studio v2 God-Mode Route**: `http://127.0.0.1:3000/tools/vector-search-engine`
 - **Global CLI Binaries**: `/usr/local/bin/vector-search-engine` & `~/.local/bin/vector-search-engine`
@@ -28,7 +28,7 @@ updated: 2026-10-31
 ## Step-by-Step Developer & End-User Walkthrough (12 Verified Screenshots)
 
 ### Step 1: Developer Repository Architecture & Entrypoints
-Inspecting `~/NullAITech/vector-search-engine` directory tree, `pyproject.toml`, `server.py`, and `src/vector_search_engine/` (`cli.py`, `clustering.py`, `collection.py`, `hybrid_engine.py`, `indexes/`, `mcp_server.py`, `metrics.py`, `models.py`, `quantization.py`, `ui_server.py`).
+Inspecting `/opt/vector-search-engine` directory tree, `pyproject.toml`, `server.py`, and `src/vector_search_engine/` (`cli.py`, `clustering.py`, `collection.py`, `hybrid_engine.py`, `indexes/`, `mcp_server.py`, `metrics.py`, `models.py`, `quantization.py`, `ui_server.py`).
 
 ![Step 1: Developer Repository Structure](Artifacts/vector-search-engine/vector-search-engine_01_dev_repo_structure.jpg)
 

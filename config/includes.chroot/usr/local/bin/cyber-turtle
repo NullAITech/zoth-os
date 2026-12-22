@@ -37,7 +37,7 @@ def _resolve_runtime_root() -> Optional[Path]:
         candidates.append(script_root)
     except Exception:
         pass
-    candidates.append(Path.home() / "NullAITech" / "cyber-turtle-studio")
+    candidates.append(Path((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "cyber-turtle-studio")
 
     for cand in candidates:
         if (cand / "src" / "cyber_turtle_studio").is_dir():

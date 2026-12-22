@@ -8,9 +8,9 @@ TOOL_DESC = '100% in-browser multi-framework project scaffolder (13 frameworks),
 TOOL_VERSION = '2.5.0'
 TOOL_CATEGORY = 'Autonomous Web'
 TOOL_PORT = 8126
-REPO_DIR = os.path.expanduser('~/NullAITech/polyglot-framework-exporter')
-PY_CLI = os.path.expanduser('~/NullAITech/polyglot-framework-exporter/src/polyglot_framework_exporter/cli.py')
-PKG_DIR = os.path.expanduser('~/NullAITech/polyglot-framework-exporter/src')
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'polyglot-framework-exporter'), '/opt/polyglot-framework-exporter', '/opt/zoth/polyglot-framework-exporter') if os.path.exists(p)), '/opt/polyglot-framework-exporter')
+PY_CLI = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'polyglot-framework-exporter/src/polyglot_framework_exporter/cli.py'), '/opt/polyglot-framework-exporter/src/polyglot_framework_exporter/cli.py', '/opt/zoth/polyglot-framework-exporter/src/polyglot_framework_exporter/cli.py') if os.path.exists(p)), '/opt/polyglot-framework-exporter/src/polyglot_framework_exporter/cli.py')
+PKG_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'polyglot-framework-exporter/src'), '/opt/polyglot-framework-exporter/src', '/opt/zoth/polyglot-framework-exporter/src') if os.path.exists(p)), '/opt/polyglot-framework-exporter/src')
 STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 

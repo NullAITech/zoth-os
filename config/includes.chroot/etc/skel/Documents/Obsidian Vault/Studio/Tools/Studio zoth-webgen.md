@@ -22,7 +22,7 @@ tags:
 ## Part 1 — Developer Perspective (Architecture, Automated Tests & API Contract)
 
 ### Step 1: Repository & Foundry Multi-Stack Compiler Architecture
-Developers working on `~/NullAITech/zoth-webgen` can inspect `server.py`, `webgen_engine.py`, `mcp_server.py`, and the `foundry/` multi-stack compiler modules.
+Developers working on `/opt/zoth-webgen` can inspect `server.py`, `webgen_engine.py`, `mcp_server.py`, and the `foundry/` multi-stack compiler modules.
 
 ![01 · Developer Perspective: Zoth WebGen Repository & Foundry Compiler Architecture](Artifacts/zoth-webgen/zoth-webgen_01_dev_repo_architecture.jpg)
 

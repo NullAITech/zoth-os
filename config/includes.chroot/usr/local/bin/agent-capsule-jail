@@ -22,12 +22,12 @@ LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 
 def resolve_repo_dir() -> str:
     for candidate in (
-        os.path.expanduser("~/NullAITech/agent-capsule-jail"),
+        next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "agent-capsule-jail"), "/opt/agent-capsule-jail", "/opt/zoth/agent-capsule-jail") if os.path.exists(p)), "/opt/agent-capsule-jail"),
         "/opt/agent-capsule-jail",
     ):
         if os.path.isdir(os.path.join(candidate, "src", "agent_capsule_jail")):
             return candidate
-    return os.path.expanduser("~/NullAITech/agent-capsule-jail")
+    return next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "agent-capsule-jail"), "/opt/agent-capsule-jail", "/opt/zoth/agent-capsule-jail") if os.path.exists(p)), "/opt/agent-capsule-jail")
 
 
 def run_cli_module(cli_args: list[str]) -> int:

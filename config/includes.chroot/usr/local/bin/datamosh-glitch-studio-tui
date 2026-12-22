@@ -23,7 +23,7 @@ def _resolve_src_dir() -> Path:
         candidates.append(Path(env_home) / "src")
     candidates.append(Path(__file__).resolve().parent.parent / "src")
     candidates.append(Path("/opt/datamosh-glitch-studio/src"))
-    candidates.append(Path.home() / "NullAITech" / "datamosh-glitch-studio" / "src")
+    candidates.append(Path((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "datamosh-glitch-studio" / "src")
     for cand in candidates:
         if (cand / "datamosh_glitch_studio").is_dir():
             return cand

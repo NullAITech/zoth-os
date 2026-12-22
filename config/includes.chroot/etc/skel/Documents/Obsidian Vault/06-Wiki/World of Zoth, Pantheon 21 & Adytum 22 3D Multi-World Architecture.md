@@ -24,7 +24,7 @@ stdp_weight: 0.99
 > The Zoth ecosystem unifies autonomous multi-agent orchestration, hermetic state grounding, and interactive 3D WebGL worlds across four synchronized surfaces:
 > 1. **[[World of Zoth]] (`v0.2` 3D Lattice Cyber-RPG)** at [https://1nc0gn30.si/game.html](https://1nc0gn30.si/game.html) and [`world-of-zoth.apk`](https://1nc0gn30.si/world-of-zoth.apk) (`1.9 MB`).
 > 2. **[[Zoth Studio]] (`/world`)** — **A100 8-Planet 3D Star System** (`ZothWorldCanvas3D.jsx`) & **Pantheon 21 Character Studio** (`PantheonCharacterStudio.jsx`) at [https://zoth.nullai.tech/world](https://zoth.nullai.tech/world).
-> 3. **[[Zoth Civilization & Pantheon 21]] (`:8120` / `:9393`)** — 21-agent living civilization simulation (`~/NullAITech/zoth-civilization`) bound directly to physical workspace repositories.
+> 3. **[[Zoth Civilization & Pantheon 21]] (`:8120` / `:9393`)** — 21-agent living civilization simulation (`/opt/zoth-civilization`) bound directly to physical workspace repositories.
 > 4. **[[Adytum 22 Tarot 3D Engine]] (`/adytum` & `:8099`)** — 22 B.O.T.A. Major Arcana 3D sacred geometry shrines, 3-Card Oracle, and playable Trials of Wisdom at [https://zoth.nullai.tech/adytum](https://zoth.nullai.tech/adytum).
 
 Return to master index: [[00 Home]].

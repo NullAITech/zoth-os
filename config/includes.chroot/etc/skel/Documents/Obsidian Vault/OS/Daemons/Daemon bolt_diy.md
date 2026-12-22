@@ -6,7 +6,7 @@ port: 5173
 subsystem: "AI Code Engine"
 status: "active"
 health_url: "http://127.0.0.1:5173/"
-repo: "~/NullAITech/bolt.diy"
+repo: "/opt/bolt.diy"
 optional: false
 ---
 
@@ -18,7 +18,7 @@ Autonomous Full-Stack AI Development & Scaffolding Engine
 - **Ports:** 5173
 - **Health:** `http://127.0.0.1:5173/`
 - **Stats:** `http://127.0.0.1:5173/`
-- **Repo:** `~/NullAITech/bolt.diy`
+- **Repo:** `/opt/bolt.diy`
 - **Optional:** `false`
 
 In-browser fullstack WebContainer execution engine for ZothOS, supporting client-side code synthesis, package compilation, and live preview.

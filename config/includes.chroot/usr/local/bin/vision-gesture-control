@@ -8,9 +8,9 @@ TOOL_DESC = "100% in-browser touchless gesture control, 21-joint 3D hand trackin
 TOOL_VERSION = "2.5.0"
 TOOL_CATEGORY = "Media & 3D"
 TOOL_PORT = 8089
-REPO_DIR = os.path.expanduser("~/NullAITech/vision-gesture-control")
-PY_CLI = os.path.expanduser("~/NullAITech/vision-gesture-control/src/vision_gesture_control/cli.py")
-PKG_DIR = os.path.expanduser("~/NullAITech/vision-gesture-control/src")
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "vision-gesture-control"), "/opt/vision-gesture-control", "/opt/zoth/vision-gesture-control") if os.path.exists(p)), "/opt/vision-gesture-control")
+PY_CLI = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "vision-gesture-control/src/vision_gesture_control/cli.py"), "/opt/vision-gesture-control/src/vision_gesture_control/cli.py", "/opt/zoth/vision-gesture-control/src/vision_gesture_control/cli.py") if os.path.exists(p)), "/opt/vision-gesture-control/src/vision_gesture_control/cli.py")
+PKG_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "vision-gesture-control/src"), "/opt/vision-gesture-control/src", "/opt/zoth/vision-gesture-control/src") if os.path.exists(p)), "/opt/vision-gesture-control/src")
 STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 

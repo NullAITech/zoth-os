@@ -33,10 +33,10 @@ stdp_weight: 0.99
 | Property | Value |
 | :--- | :--- |
 | **Title & Version** | `World of Zoth v0.2` (3D Lattice Cyber-RPG) |
-| **Play in Browser** | [https://1nc0gn30.si/game.html](https://1nc0gn30.si/game.html) (`~/NullAITech/sites/1nc0gn30-si/game.html`) |
+| **Play in Browser** | [https://1nc0gn30.si/game.html](https://1nc0gn30.si/game.html) (`/opt/sites/1nc0gn30-si/game.html`) |
 | **Android APK Download** | [https://1nc0gn30.si/world-of-zoth.apk](https://1nc0gn30.si/world-of-zoth.apk) (`1.9 MB` signed APK) |
 | **GitHub Repository** | [https://github.com/1nc0gn30/world-of-zoth](https://github.com/1nc0gn30/world-of-zoth) |
-| **Civilization Backend** | `~/NullAITech/zoth-civilization` (`:8120` / `:9393` & `zoth.nullai.tech/world`) |
+| **Civilization Backend** | `/opt/zoth-civilization` (`:8120` / `:9393` & `zoth.nullai.tech/world`) |
 | **Browser Automation API** | `window.WOZ` (`WOZ.state()`, `WOZ.step()`, `WOZ.warp()`, `WOZ.skipTo()`, `WOZ.setLvl()`) |
 
 ---

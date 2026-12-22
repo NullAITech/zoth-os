@@ -78,9 +78,9 @@ rclone copy $HOME/Desktop "$REMOTE/home/Desktop" \
   --exclude "**/__pycache__/**" >> "$LOG_FILE" 2>&1
 echo "[$(date -Is)] [STAGE 2/4] Completed." | tee -a "$LOG_FILE"
 
-# STAGE 3: All 115 ~/NullAITech Repositories & Built Web/OS Artifacts
-update_status "3/4" "RUNNING" "Backing up ~/NullAITech (all 115 repos, source code, git history, and built dist)"
-echo "[STAGE 3/4] Backing up ~/NullAITech (excluding ephemeral node_modules/venv/chroot caches)..." | tee -a "$LOG_FILE"
+# STAGE 3: All 115 /opt Repositories & Built Web/OS Artifacts
+update_status "3/4" "RUNNING" "Backing up /opt (all 115 repos, source code, git history, and built dist)"
+echo "[STAGE 3/4] Backing up /opt (excluding ephemeral node_modules/venv/chroot caches)..." | tee -a "$LOG_FILE"
 rclone copy $HOME/NullAITech "$REMOTE/home/NullAITech" \
   --transfers 16 --checkers 32 --fast-list \
   --exclude "**/node_modules/**" \

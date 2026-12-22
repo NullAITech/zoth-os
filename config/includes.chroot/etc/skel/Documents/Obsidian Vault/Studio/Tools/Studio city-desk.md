@@ -72,7 +72,7 @@ cli_shot: "Studio/Tools/Artifacts/city-desk/city-desk_04_tui_build_and_json_tele
 ![[Studio/Tools/Artifacts/city-desk/city-desk_03_tui_trades_and_cities.jpg]]
 
 ### Step 4/12 — Terminal TUI Execution (Part 2): 1,000-Page Static Rebuild & Deterministic JSON Telemetry
-- **Static Rebuild**: `city-desk --build` (`Built 1025 pages (20 trades x 50 cities = 1,000 local pages) into ~/NullAITech/city-desk/public`)
+- **Static Rebuild**: `city-desk --build` (`Built 1025 pages (20 trades x 50 cities = 1,000 local pages) into /opt/city-desk/public`)
 - **Deterministic JSON Telemetry**: `city-desk --json`
 ![[Studio/Tools/Artifacts/city-desk/city-desk_04_tui_build_and_json_telemetry.jpg]]
 

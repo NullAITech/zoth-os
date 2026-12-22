@@ -4,7 +4,7 @@ category: studio-tool
 tags: [tool, studio, subsweep-lead-scanner, verified, 12-step-walkthrough]
 port: 8058
 domain: subsweep-lead.nullai.tech
-repo: ~/NullAITech/subsweep-lead-scanner
+repo: /opt/subsweep-lead-scanner
 updated: 2026-10-31
 ---
 
@@ -16,7 +16,7 @@ updated: 2026-10-31
 
 ## Architecture & Verification Summary
 
-- **Repository**: `~/NullAITech/subsweep-lead-scanner`
+- **Repository**: `/opt/subsweep-lead-scanner`
 - **Standalone Workstation**: `http://127.0.0.1:8058` (`subsweep-lead.nullai.tech`)
 - **Zoth Studio v2 God-Mode Route**: `http://127.0.0.1:3000/tools/subsweep-lead-scanner`
 - **Global CLI Binaries**: `/usr/local/bin/subsweep-lead-scanner` & `~/.local/bin/subsweep-lead-scanner`
@@ -28,7 +28,7 @@ updated: 2026-10-31
 ## Step-by-Step Developer & End-User Walkthrough (12 Verified Screenshots)
 
 ### Step 1: Developer Repository Architecture & Entrypoints
-Inspecting `~/NullAITech/subsweep-lead-scanner` directory tree, `pyproject.toml`, `src/subsweep_lead_scanner/` (`cli.py`, `scanner.py`, `ui_server.py`, `mcp_server.py`), and `public/index.html`.
+Inspecting `/opt/subsweep-lead-scanner` directory tree, `pyproject.toml`, `src/subsweep_lead_scanner/` (`cli.py`, `scanner.py`, `ui_server.py`, `mcp_server.py`), and `public/index.html`.
 
 ![Step 1: Developer Repository Structure](Artifacts/subsweep-lead-scanner/subsweep-lead-scanner_01_dev_repo_structure.jpg)
 

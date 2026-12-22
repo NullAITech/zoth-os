@@ -135,7 +135,7 @@ sequenceDiagram
 
 ## 💻 The 12-Subcommand `zoth-second-brain` CLI Reference
 
-The `zoth-second-brain` executable resides in `~/NullAITech/zoth-os/bin/zoth-second-brain` and is symlinked to `/usr/local/bin/zoth-second-brain`.
+The `zoth-second-brain` executable resides in `/opt/zoth-os/bin/zoth-second-brain` and is symlinked to `/usr/local/bin/zoth-second-brain`.
 
 ### 1. `status` (`st`)
 Probes the health of the Obsidian Vault, local fleet daemons, and the STDP synaptic cortex.
@@ -564,7 +564,7 @@ Agents can query status via `zoth-mcp list`:
 zoth-mcp list | grep -E "vaelor|neuro-memory"
 # Output:
 # neuro-memory     RING_0_SOVEREIGN   [ON]  ~/.neuro_memory
-# vaelor-l1        RING_0_SOVEREIGN   [ON]  ~/NullAITech/vaelor-network
+# vaelor-l1        RING_0_SOVEREIGN   [ON]  /opt/vaelor-network
 ```
 
 ---

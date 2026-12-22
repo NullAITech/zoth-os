@@ -1431,7 +1431,7 @@ def main():
         p.add_argument("--archetype", choices=KIT_CATALOG["archetypes"], default=default_arch, help="UI archetype template")
         p.add_argument("--variant", choices=KIT_CATALOG["canvasVariants"], default=None, help="Override deterministic canvas engine")
         p.add_argument("--port", type=int, default=default_port, help=f"Local server port (default: {default_port})")
-        p.add_argument("--out-dir", help="Target directory (default: ~/NullAITech/<slug>)")
+        p.add_argument("--out-dir", help="Target directory (default: /opt/<slug>)")
         p.add_argument("--json", action="store_true", help="Output JSON result")
 
     p_studio = sub.add_parser("studio-tool", help="Scaffold a Zoth Studio v2 React tool component")

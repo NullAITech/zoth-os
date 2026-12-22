@@ -13,11 +13,11 @@ aliases: ["zoth-webgen"]
 ### Operational Flow
 
 - **Repository Discovery**: Checks candidate locations for `webgen_engine.py`:
-  - `~/NullAITech/zoth-webgen`
-  - `~/NullAITech/zoth-webgen`
+  - `/opt/zoth-webgen`
+  - `/opt/zoth-webgen`
   - `/opt/zoth-webgen`
   - `~/zoth-webgen`
-- **Auto-Provisioning**: If not found in candidate paths, automatically clones `https://github.com/NullAITech/zoth-webgen.git` into `~/NullAITech/zoth-webgen`.
+- **Auto-Provisioning**: If not found in candidate paths, automatically clones `https://github.com/NullAITech/zoth-webgen.git` into `/opt/zoth-webgen`.
 - **Execution Modes**:
   - `zoth-webgen` (no arguments): Starts the web server via `python3 server.py --port 8092`.
   - `zoth-webgen web [port]`: Starts the web server on the specified port (defaults to `8092`).

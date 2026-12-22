@@ -24,7 +24,7 @@ Autonomous **21-agent living civilization simulation**, RPG character & ability 
 
 > [!tip] Multi-Surface Living World Topology
 > - **Zoth Studio 3D Star System & Pantheon Character Studio**: `http://127.0.0.1:3000/world` ([https://zoth.nullai.tech/world](https://zoth.nullai.tech/world))
-> - **Zoth Civilization Standalone & Electron Daemon**: `~/NullAITech/zoth-civilization` (`http://127.0.0.1:8120` / `http://127.0.0.1:9393` & `/opt/zoth-civilization/bin/zoth-civ`)
+> - **Zoth Civilization Standalone & Electron Daemon**: `/opt/zoth-civilization` (`http://127.0.0.1:8120` / `http://127.0.0.1:9393` & `/opt/zoth-civilization/bin/zoth-civ`)
 > - **World of Zoth 3D Lattice Cyber-RPG (Browser & Android APK)**: [[World of Zoth]] ([https://1nc0gn30.si/game.html](https://1nc0gn30.si/game.html) · [https://1nc0gn30.si/world-of-zoth.apk](https://1nc0gn30.si/world-of-zoth.apk))
 
 ---

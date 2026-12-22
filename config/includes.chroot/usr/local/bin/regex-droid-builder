@@ -8,9 +8,9 @@ TOOL_DESC = '100% in-browser visual regular expression builder, AST breakdown, r
 TOOL_VERSION = '2.5.0'
 TOOL_CATEGORY = 'Automation'
 TOOL_PORT = 8101
-REPO_DIR = os.path.expanduser('~/NullAITech/regex-droid-builder')
-PY_CLI = os.path.expanduser('~/NullAITech/regex-droid-builder/src/regex_droid_builder/cli.py')
-PKG_DIR = os.path.expanduser('~/NullAITech/regex-droid-builder/src')
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'regex-droid-builder'), '/opt/regex-droid-builder', '/opt/zoth/regex-droid-builder') if os.path.exists(p)), '/opt/regex-droid-builder')
+PY_CLI = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'regex-droid-builder/src/regex_droid_builder/cli.py'), '/opt/regex-droid-builder/src/regex_droid_builder/cli.py', '/opt/zoth/regex-droid-builder/src/regex_droid_builder/cli.py') if os.path.exists(p)), '/opt/regex-droid-builder/src/regex_droid_builder/cli.py')
+PKG_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'regex-droid-builder/src'), '/opt/regex-droid-builder/src', '/opt/zoth/regex-droid-builder/src') if os.path.exists(p)), '/opt/regex-droid-builder/src')
 STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 

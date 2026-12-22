@@ -9,7 +9,7 @@ version: "2.6.0"
 
 `file`: Python script (`#!/usr/bin/env python3`).
 
-Image CLI `mcp-lens` at `/usr/local/bin/mcp-lens` and `~/.local/bin/mcp-lens` (4-way bit-identical with `~/NullAITech/mcp-lens/bin/mcp-lens` and ZothOS chroot `/usr/local/bin/mcp-lens`). Resolves `$ZOTH_REPO_DIR`, script root, `~/NullAITech/mcp-lens`, or `/opt/mcp-lens` dynamically with zero hardcoded user home paths.
+Image CLI `mcp-lens` at `/usr/local/bin/mcp-lens` and `~/.local/bin/mcp-lens` (4-way bit-identical with `/opt/mcp-lens/bin/mcp-lens` and ZothOS chroot `/usr/local/bin/mcp-lens`). Resolves `$ZOTH_REPO_DIR`, script root, `/opt/mcp-lens`, or `/opt/mcp-lens` dynamically with zero hardcoded user home paths.
 
 **Shebang / kind:** `/usr/bin/env python3`
 

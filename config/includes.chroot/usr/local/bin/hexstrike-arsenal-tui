@@ -16,8 +16,8 @@ VERSION = "3.3.0"
 def resolve_root() -> Path | None:
     candidates = [
         os.environ.get("HEXSTRIKE_ROOT", ""),
-        os.path.expanduser("~/NullAITech/NullAI-HexStrike-AI-Terminal"),
-        os.path.expanduser("~/NullAITech/hexstrike-arsenal"),
+        next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "NullAI-HexStrike-AI-Terminal"), "/opt/NullAI-HexStrike-AI-Terminal", "/opt/zoth/NullAI-HexStrike-AI-Terminal") if os.path.exists(p)), "/opt/NullAI-HexStrike-AI-Terminal"),
+        next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "hexstrike-arsenal"), "/opt/hexstrike-arsenal", "/opt/zoth/hexstrike-arsenal") if os.path.exists(p)), "/opt/hexstrike-arsenal"),
         "/opt/hexstrike-arsenal",
     ]
     for c in candidates:

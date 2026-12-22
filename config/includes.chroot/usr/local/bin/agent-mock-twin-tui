@@ -20,11 +20,11 @@ VERSION = "2.6.0"
 
 
 def _default_db_path() -> str:
-    for base in ("/opt/agent-mock-twin", os.path.expanduser("~/NullAITech/agent-mock-twin"), os.getcwd()):
+    for base in ("/opt/agent-mock-twin", next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "agent-mock-twin"), "/opt/agent-mock-twin", "/opt/zoth/agent-mock-twin") if os.path.exists(p)), "/opt/agent-mock-twin"), os.getcwd()):
         candidate = os.path.join(base, "agent_mock.db")
         if os.path.isfile(candidate):
             return candidate
-    return os.path.expanduser("~/NullAITech/agent-mock-twin/agent_mock.db")
+    return next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "agent-mock-twin/agent_mock.db"), "/opt/agent-mock-twin/agent_mock.db", "/opt/zoth/agent-mock-twin/agent_mock.db") if os.path.exists(p)), "/opt/agent-mock-twin/agent_mock.db")
 
 
 def _fetch_json(url: str, timeout: float = 1.5) -> Optional[Dict[str, Any]]:

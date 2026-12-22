@@ -55,7 +55,7 @@ zoth-ph comments
 zoth-ph badges --json
 
 # Launch local cockpit daemon
-python3 ~/NullAITech/producthunt-connector/server.py --port 8139
+python3 /opt/producthunt-connector/server.py --port 8139
 ```
 
 ---

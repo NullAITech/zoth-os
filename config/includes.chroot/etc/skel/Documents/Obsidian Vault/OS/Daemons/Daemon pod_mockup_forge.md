@@ -6,7 +6,7 @@ port: 8119
 subsystem: "Commerce & POD"
 status: "standby"
 health_url: "http://127.0.0.1:8119/health"
-repo: "~/NullAITech/pod-mockup-forge"
+repo: "/opt/pod-mockup-forge"
 ---
 
 # pod-mockup-forge
@@ -17,7 +17,7 @@ repo: "~/NullAITech/pod-mockup-forge"
 - **Ports:** 8119
 - **Health:** `http://127.0.0.1:8119/health`
 - **Stats:** `http://127.0.0.1:8119/api/stats`
-- **Repo:** `~/NullAITech/pod-mockup-forge`
+- **Repo:** `/opt/pod-mockup-forge`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

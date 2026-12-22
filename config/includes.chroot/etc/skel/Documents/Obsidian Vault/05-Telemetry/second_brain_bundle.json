@@ -97,7 +97,7 @@
       "category": "LLM-Wiki",
       "confidence": 0.95,
       "status": "RESEARCH",
-      "executiveSummary": "> [!abstract] Why this note exists\n> Asked: build a \"brain\" from ~100 tiny hyperfocused models, one running at a time, each refining the last answer. Research pass (2026-10-29, no building) through `zoth.nullai.tech`, the NullAITech GitHub org, and the local clones under `~/NullAITech/`. Result: the ecosystem has **already shipped the working half of that idea** — in `chain-of-thoughts` (zoth-cot), the Pantheon, and Vaelor's BFT quorum — and the half that does not work is the half that assumes *weights* carry the specialisation. Measurement of a 2-hop relay over one resident 1.5B on this laptop shows hops add corruption, not capability (see `zoth-fast/chain/DESIGN.md`)."
+      "executiveSummary": "> [!abstract] Why this note exists\n> Asked: build a \"brain\" from ~100 tiny hyperfocused models, one running at a time, each refining the last answer. Research pass (2026-10-29, no building) through `zoth.nullai.tech`, the NullAITech GitHub org, and the local clones under `/opt/`. Result: the ecosystem has **already shipped the working half of that idea** — in `chain-of-thoughts` (zoth-cot), the Pantheon, and Vaelor's BFT quorum — and the half that does not work is the half that assumes *weights* carry the specialisation. Measurement of a 2-hop relay over one resident 1.5B on this laptop shows hops add corruption, not capability (see `zoth-fast/chain/DESIGN.md`)."
     },
     {
       "title": "Zoth Studio v2 & 71 Sovereign Micro-SaaS Tools",

@@ -19,9 +19,9 @@ TOOL_DESC = (
 TOOL_VERSION = "2.1.0"
 TOOL_CATEGORY = "Autonomous Web"
 TOOL_PORT = 8127
-REPO_DIR = os.path.expanduser("~/NullAITech/aeo-graph-engine")
-PY_CLI = os.path.expanduser("~/NullAITech/aeo-graph-engine/src/aeo_graph_engine/cli.py")
-PKG_DIR = os.path.expanduser("~/NullAITech/aeo-graph-engine/src")
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "aeo-graph-engine"), "/opt/aeo-graph-engine", "/opt/zoth/aeo-graph-engine") if os.path.exists(p)), "/opt/aeo-graph-engine")
+PY_CLI = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "aeo-graph-engine/src/aeo_graph_engine/cli.py"), "/opt/aeo-graph-engine/src/aeo_graph_engine/cli.py", "/opt/zoth/aeo-graph-engine/src/aeo_graph_engine/cli.py") if os.path.exists(p)), "/opt/aeo-graph-engine/src/aeo_graph_engine/cli.py")
+PKG_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "aeo-graph-engine/src"), "/opt/aeo-graph-engine/src", "/opt/zoth/aeo-graph-engine/src") if os.path.exists(p)), "/opt/aeo-graph-engine/src")
 STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 

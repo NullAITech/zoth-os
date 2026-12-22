@@ -25,7 +25,7 @@ tags:
 ## Part I — Developer Architecture, Automated Test Suite & API Contracts
 
 ### Step 01 · Repository Architecture & Threat Signature Engine (`server.py`)
-Developers inspecting `~/NullAITech/yara-sigma-forge` can examine the zero-dependency threat rule server (`server.py`), the standalone workstation (`public/index.html`), the 4 sovereign threat signature presets (`php-cgi-rce`, `agent-exfil-trap`, `elf-shellcode-stager`, `ransomware-shadow-copy`), and the `shannon_entropy()` rolling byte-stream analyzer.
+Developers inspecting `/opt/yara-sigma-forge` can examine the zero-dependency threat rule server (`server.py`), the standalone workstation (`public/index.html`), the 4 sovereign threat signature presets (`php-cgi-rce`, `agent-exfil-trap`, `elf-shellcode-stager`, `ransomware-shadow-copy`), and the `shannon_entropy()` rolling byte-stream analyzer.
 
 ![[Studio/Tools/Artifacts/yara-sigma-forge/yara-sigma-forge_01_dev_repo_architecture.jpg]]
 

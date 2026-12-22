@@ -6,7 +6,7 @@ local_port: 8119
 studio_route: http://127.0.0.1:3000/tools/pod-mockup-forge
 standalone_url: http://127.0.0.1:8119
 cli_binary: /usr/local/bin/pod-mockup-forge
-repo_path: ~/NullAITech/pod-mockup-forge
+repo_path: /opt/pod-mockup-forge
 test_status: PASS (12-Step Gallery Verified)
 zero_paywalls: true
 updated_at: '2026-10-31'
@@ -23,7 +23,7 @@ tags:
 ## Part 1: Developer Perspective — Architecture, Unit Tests & REST API Contracts
 
 ### Step 1: Repository Architecture & Global CLI Binary Installation
-Developers inspecting `~/NullAITech/pod-mockup-forge` can review the SVG/Canvas composite engine (`src/pod_mockup_forge/composite_engine.py`), Etsy 2026 photo auditor (`etsy_specs.py`), real image header probe (`image_probe.py`), 8 product scene templates (`templates.py`), and MCP server (`mcp_server.py`).
+Developers inspecting `/opt/pod-mockup-forge` can review the SVG/Canvas composite engine (`src/pod_mockup_forge/composite_engine.py`), Etsy 2026 photo auditor (`etsy_specs.py`), real image header probe (`image_probe.py`), 8 product scene templates (`templates.py`), and MCP server (`mcp_server.py`).
 
 ![Step 01 — Developer Repo & Architecture](~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/pod-mockup-forge/pod-mockup-forge_01_dev_repo_and_install.jpg)
 

@@ -12,7 +12,7 @@ aliases: ["zoth-studio"]
 
 ## What it does
 
-- **Directory discovery:** Detects the studio root by inspecting `$STUDIO_ROOT`, `~/NullAITech/zoth-studio-v2`, `/opt/zoth-studio`, or `/usr/share/zoth-studio`, prioritizing built assets in `dist/` or `public/`.
+- **Directory discovery:** Detects the studio root by inspecting `$STUDIO_ROOT`, `/opt/zoth-studio-v2`, `/opt/zoth-studio`, or `/usr/share/zoth-studio`, prioritizing built assets in `dist/` or `public/`.
 - **Local HTTP asset server:** Spawns a background Python `SimpleHTTPRequestHandler` on `127.0.0.1` across preferred ports (`8088`, `8080`, `3000`, `8008`, `8090`, `8099`, `8100–8149`, or an ephemeral port) with CORS headers enabled. Reuses any already running Zoth Studio instance.
 - **Multi-tier GUI launcher:**
   1. *Electron standalone:* Launches via `/usr/local/bin/electron` or `/opt/electron/electron` with hardware acceleration and sandbox flags.

@@ -32,7 +32,7 @@ LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 def resolve_repo_dir() -> Path:
     candidates = [
         Path("/opt/certpath-roadmap-studio"),
-        Path.home() / "NullAITech" / "certpath-roadmap-studio",
+        Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "certpath-roadmap-studio",
         Path(__file__).resolve().parent.parent,
     ]
     for c in candidates:

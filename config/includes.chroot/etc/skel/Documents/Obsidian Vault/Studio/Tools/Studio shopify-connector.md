@@ -32,7 +32,7 @@ tags:
 ### Part A — Developer Perspective: Architecture, Automated Pytest Suite & API/MCP Contracts
 
 #### Step 1: Repository Architecture & Python 3.12 Package Manifest
-Inspecting `~/NullAITech/shopify-connector` (`src/shopify_connector/`, `public/`, `tests/`, and `pyproject.toml`):
+Inspecting `/opt/shopify-connector` (`src/shopify_connector/`, `public/`, `tests/`, and `pyproject.toml`):
 
 ![01 Developer Architecture](Artifacts/shopify-connector/shopify-connector_01_dev_architecture.jpg)
 

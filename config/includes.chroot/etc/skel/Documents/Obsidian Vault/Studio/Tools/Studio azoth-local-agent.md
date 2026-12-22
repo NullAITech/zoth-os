@@ -25,7 +25,7 @@ Archon Orchestrator core agent for local zero-telemetry task dispatching, multi-
 ## 📸 Step-by-Step Developer & User Walkthrough Gallery (12 Verified Steps)
 
 ### 1. Developer Perspective: Architecture Inspection & Automated Pytest Suite
-Developers inspect the sovereign source architecture in `~/NullAITech/azoth-local-agent` (`agent.py`, `web_ui.py`, `mcp_server.py`, `engines/manager.py`, and the `tools/` modules) and run the automated unit test suites (`test_grok_intelligence.py`, `test_manager.py`, `test_mcp.py`, `test_vm_os.py`, `test_code_runner.py`, `test_duckyscript.py`).
+Developers inspect the sovereign source architecture in `/opt/azoth-local-agent` (`agent.py`, `web_ui.py`, `mcp_server.py`, `engines/manager.py`, and the `tools/` modules) and run the automated unit test suites (`test_grok_intelligence.py`, `test_manager.py`, `test_mcp.py`, `test_vm_os.py`, `test_code_runner.py`, `test_duckyscript.py`).
 
 ![Step 01 Developer Install and Pytest](Artifacts/azoth-local-agent/azoth-local-agent_01_dev_install_and_pytest.jpg)
 

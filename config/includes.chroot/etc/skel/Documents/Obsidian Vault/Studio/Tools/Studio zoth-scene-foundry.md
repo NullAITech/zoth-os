@@ -5,7 +5,7 @@ category: Media & 3D
 local_port: 8823
 studio_route: http://127.0.0.1:3000/tools/zoth-scene-foundry
 cli_binary: /usr/local/bin/zoth-scene-foundry
-repo_path: ~/NullAITech/zoth-scene-foundry
+repo_path: /opt/zoth-scene-foundry
 status: VERIFIED_12_STEP_GALLERY
 updated: '2026-10-31'
 tags:
@@ -21,12 +21,12 @@ tags:
 ## Part 1: Developer Architecture & Verification Walkthrough
 
 ### Step 1: Repository Structure & Procedural Scene Engine Modules
-Developers inspecting `~/NullAITech/zoth-scene-foundry` can review the `src/` procedural shaders (`zoth-fields.js`, `zoth-ascii.js`, `zoth-pixel.js`, `zoth-three-ascii.js`, `zoth-three-soft.js`), the 1,000-scene catalog (`out/index.json`), and `server.py` on port `8823`.
+Developers inspecting `/opt/zoth-scene-foundry` can review the `src/` procedural shaders (`zoth-fields.js`, `zoth-ascii.js`, `zoth-pixel.js`, `zoth-three-ascii.js`, `zoth-three-soft.js`), the 1,000-scene catalog (`out/index.json`), and `server.py` on port `8823`.
 
 ![Step 1: Developer Repository Architecture](~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/zoth-scene-foundry/zoth-scene-foundry_01_dev_repo_architecture.jpg)
 
 ### Step 2: Automated Pytest Verification Suite (`pytest -v`)
-Running `pytest -v` in `~/NullAITech/zoth-scene-foundry` verifies `/api/health`, `/api/status` (confirming `1,000` cataloged scenes and cathode tube palettes), and CLI `--synthesize` / `--tubes` subcommands (`2 passed in 1.09s`).
+Running `pytest -v` in `/opt/zoth-scene-foundry` verifies `/api/health`, `/api/status` (confirming `1,000` cataloged scenes and cathode tube palettes), and CLI `--synthesize` / `--tubes` subcommands (`2 passed in 1.09s`).
 
 ![Step 2: Developer Pytest Verification Suite](~/Documents/Obsidian%20Vault/Studio/Tools/Artifacts/zoth-scene-foundry/zoth-scene-foundry_02_dev_pytest_suite.jpg)
 

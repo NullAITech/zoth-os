@@ -18,9 +18,28 @@ const DATA_DIR = path.join(ROOT, 'data');
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const BOUNTIES_FILE = path.join(DATA_DIR, 'bounties.json');
 const COMMS_FILE = path.join(DATA_DIR, 'communications.json');
-const REPOS_DIR = os.path.expanduser('~/NullAITech/bounty-hunter/repos';
-const TB_DB = '/root/.config/thunderbird/hjl6lky3.default-release/global-messages-db.sqlite';
-const HEXSTRIKE_TOOLS_JSON = os.path.expanduser('~/NullAITech/NullAI-HexStrike-AI-Terminal/ui/src/data/tools.json';
+const REPOS_DIR = '/opt/bounty-hunter/repos';
+const HEXSTRIKE_TOOLS_JSON = '/opt/NullAI-HexStrike-AI-Terminal/ui/src/data/tools.json';
+
+function findThunderbirdDb() {
+  const homes = [process.env.HOME, os.homedir(), '/root'].filter(Boolean);
+  const seen = new Set();
+  for (const home of homes) {
+    for (const base of [path.join(home, '.thunderbird'), path.join(home, '.config', 'thunderbird')]) {
+      if (seen.has(base) || !fs.existsSync(base)) continue;
+      seen.add(base);
+      let names = [];
+      try { names = fs.readdirSync(base); } catch { continue; }
+      for (const name of names) {
+        const db = path.join(base, name, 'global-messages-db.sqlite');
+        if (fs.existsSync(db)) return db;
+      }
+    }
+  }
+  return '';
+}
+
+const TB_DB = findThunderbirdDb();
 
 function readJson(filePath, fallback) {
   try {

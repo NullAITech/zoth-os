@@ -7,6 +7,8 @@ tags: [moc, os]
 
 ISO `usr/share/applications` .desktop files.
 
+Start on cloud agents from [[Desktop hermes-agent|Hermes Agent]] by Nous Research or [[Desktop google-antigravity|AGY]]. The other agent launchers stay in this list.
+
 **88 notes.**
 
 - [[Desktop aider|Aider AI Coding Agent]]

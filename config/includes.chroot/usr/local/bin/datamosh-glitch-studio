@@ -34,7 +34,7 @@ def _resolve_runtime_root() -> Path:
     script_root = Path(__file__).resolve().parent.parent
     candidates.append(script_root)
     candidates.append(Path("/opt/datamosh-glitch-studio"))
-    candidates.append(Path.home() / "NullAITech" / "datamosh-glitch-studio")
+    candidates.append(Path((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "datamosh-glitch-studio")
 
     for cand in candidates:
         if (cand / "src" / "datamosh_glitch_studio").is_dir():

@@ -11,7 +11,7 @@ studio_url: http://127.0.0.1:3000/tools/agent-egress-sentinel
 live_url: https://agent-egress.nullai.tech
 github_url: https://github.com/1nc0gn30/agent-egress-sentinel
 cli_bin: /usr/local/bin/agent-egress-sentinel
-repo_path: ~/NullAITech/agent-egress-sentinel
+repo_path: /opt/agent-egress-sentinel
 license: 100% Free & Open Access
 stripe_coffee: https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X
 solana_tip: GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK
@@ -53,7 +53,7 @@ tags:
 ### Part I — Developer Perspective: Repository Architecture & 27-Test Pytest Suite
 
 #### Step 01: Repository Inspection & Automated Pytest Suite (`27/27 Passed`)
-From a developer's perspective, we inspect `~/NullAITech/agent-egress-sentinel` (`collector.py`, `proxy.py`, `rules_engine.py`, `process_runner.py`, `server.py`, `cli.py`) and run `pytest -v` across all 27 unit and integration tests (`test_bind_host.py`, `test_origin_guard.py`, `test_sentinel.py`, `test_static_traversal.py`), verifying TLS ClientHello SNI extraction, domain taxonomy classification, quarantine policy enforcement, and HAR 1.2 / OpenAPI 3.0 export.
+From a developer's perspective, we inspect `/opt/agent-egress-sentinel` (`collector.py`, `proxy.py`, `rules_engine.py`, `process_runner.py`, `server.py`, `cli.py`) and run `pytest -v` across all 27 unit and integration tests (`test_bind_host.py`, `test_origin_guard.py`, `test_sentinel.py`, `test_static_traversal.py`), verifying TLS ClientHello SNI extraction, domain taxonomy classification, quarantine policy enforcement, and HAR 1.2 / OpenAPI 3.0 export.
 
 ![[attachments/tools/agent-egress-sentinel_01_dev_pytest_suite.jpg]]
 

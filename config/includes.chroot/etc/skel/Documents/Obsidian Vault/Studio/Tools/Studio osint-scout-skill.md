@@ -4,7 +4,7 @@ tool_id: osint-scout-skill
 category: Security & Recon
 local_port: 8085
 studio_route: http://127.0.0.1:3000/tools/osint-scout-skill
-repo_path: ~/NullAITech/osint-scout-skill
+repo_path: /opt/osint-scout-skill
 cli_binary: /usr/local/bin/osint-scout-skill
 test_status: PASS (12-Step Gallery Verified)
 open_access: true
@@ -32,7 +32,7 @@ tags:
 ## Part I — Developer Perspective: Architecture, Automated Pytest Suite & REST API Contracts
 
 ### Step 01 — Repository Architecture & ZothOS Binary Parity
-Inspecting `~/NullAITech/osint-scout-skill` structure (`server.py`, `SKILL.md`, `public/index.html`, `tests/test_osint_scout.py`) and verifying global CLI binary parity across `/usr/local/bin/osint-scout-skill` and `~/.local/bin/osint-scout-skill`.
+Inspecting `/opt/osint-scout-skill` structure (`server.py`, `SKILL.md`, `public/index.html`, `tests/test_osint_scout.py`) and verifying global CLI binary parity across `/usr/local/bin/osint-scout-skill` and `~/.local/bin/osint-scout-skill`.
 
 ![Step 01 — Developer Perspective: Repository Architecture & ZothOS Binary Parity](Artifacts/osint-scout-skill/osint-scout-skill_01_dev_repo_architecture.jpg)
 

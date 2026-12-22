@@ -2,7 +2,7 @@
 title: "◈ VAELOR (`VLR`) — Sovereign Account-Lattice DAG & Proof-of-Useful-Work Protocol"
 date: 2026-10-26
 created: "2026-10-26 02:06:25"
-source: "~/NullAITech/vaelor-network/README.md"
+source: "/opt/vaelor-network/README.md"
 tags:
   - ingested
   - second-brain
@@ -19,7 +19,7 @@ stdp_weight: 0.95
 # ◈ VAELOR (`VLR`) — Sovereign Account-Lattice DAG & Proof-of-Useful-Work Protocol
 
 > [!note] Second Brain Ingested Artifact
-> **Source:** `~/NullAITech/vaelor-network/README.md`
+> **Source:** `/opt/vaelor-network/README.md`
 > **Ingested on:** `2026-10-26 02:06:25`
 
 <div align="center">

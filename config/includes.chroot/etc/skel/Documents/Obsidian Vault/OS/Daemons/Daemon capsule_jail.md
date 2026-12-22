@@ -6,7 +6,7 @@ port: 8105
 subsystem: "Security & Firewall"
 status: "standby"
 health_url: "http://127.0.0.1:8105/api/health"
-repo: "~/NullAITech/agent-capsule-jail"
+repo: "/opt/agent-capsule-jail"
 ---
 
 # agent-capsule-jail
@@ -17,7 +17,7 @@ Kernel Enclave Sandbox & Ephemeral Execution
 - **Ports:** 8105
 - **Health:** `http://127.0.0.1:8105/api/health`
 - **Stats:** `http://127.0.0.1:8105/api/stats`
-- **Repo:** `~/NullAITech/agent-capsule-jail`
+- **Repo:** `/opt/agent-capsule-jail`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

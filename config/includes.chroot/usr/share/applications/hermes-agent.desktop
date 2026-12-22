@@ -2,11 +2,11 @@
 Version=1.0
 Type=Application
 Name=Hermes Agent
-Comment=Hermes Agent Autonomous Gateway
+Comment=Cloud agent by Nous Research
 Exec=/usr/local/bin/zoth-konsole --title "Hermes Agent" -- hermes
 Icon=hermes-agent
 Terminal=false
 Categories=X-Zoth-AI;Development;ArtificialIntelligence;
-Keywords=hermes;agent;gateway;autonomous;ai;
+Keywords=hermes;nous;research;agent;gateway;autonomous;ai;
 MimeType=application/x-hermes-agent;
 StartupNotify=true

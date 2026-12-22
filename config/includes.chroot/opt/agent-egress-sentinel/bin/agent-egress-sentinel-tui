@@ -21,7 +21,7 @@ VERSION = "2.6.0"
 
 # Ensure local package importable for SQLite offline fallback
 for _candidate in (
-    os.path.expanduser("~/NullAITech/agent-egress-sentinel/src"),
+    next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', "agent-egress-sentinel/src"), "/opt/agent-egress-sentinel/src", "/opt/zoth/agent-egress-sentinel/src") if os.path.exists(p)), "/opt/agent-egress-sentinel/src"),
     "/opt/agent-egress-sentinel/src",
 ):
     if os.path.isdir(_candidate) and _candidate not in sys.path:

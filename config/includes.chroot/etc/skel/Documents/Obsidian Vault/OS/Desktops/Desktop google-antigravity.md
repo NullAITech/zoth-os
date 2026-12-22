@@ -6,12 +6,12 @@ aliases: ["google-antigravity", "Google Antigravity Agent"]
 
 # Google Antigravity Agent
 
-Google Antigravity SDK & Autonomous Agent Harness.
+Cloud agent through AGY. Hermes Agent by Nous Research is the other cloud-agent path.
 
 ## Desktop Entry Details
 
 - **Name:** `Google Antigravity Agent`
-- **Comment:** `Google Antigravity SDK & Autonomous Agent Harness`
+- **Comment:** `Cloud agent through AGY`
 - **Exec:** `/usr/local/bin/zoth-konsole --title "Google Antigravity CLI" -- antigravity`
 - **Icon:** `/usr/share/pixmaps/zoth-ai.png`
 - **Terminal:** `false`

@@ -25,7 +25,7 @@ tags:
 ## 🛠️ Part 1 — Developer Walkthrough & Architecture Verification
 
 ### Step 1: Repository Structure, AST Modules & Server Entrypoint
-Inspecting `~/NullAITech/schema-illustrator-studio` confirms the modular pure-Python standard-library architecture inside `src/schema_illustrator_studio/` (`cli.py`, `diagram_engine.py`, `diff_engine.py`, `mcp_server.py`, `metrics.py`, `mock_generator.py`, `models.py`, `parsers/`, `transpilers/`, and `ui_server.py`) and the global ZothOS CLI binaries.
+Inspecting `/opt/schema-illustrator-studio` confirms the modular pure-Python standard-library architecture inside `src/schema_illustrator_studio/` (`cli.py`, `diagram_engine.py`, `diff_engine.py`, `mcp_server.py`, `metrics.py`, `mock_generator.py`, `models.py`, `parsers/`, `transpilers/`, and `ui_server.py`) and the global ZothOS CLI binaries.
 
 ![Step 1 — Developer Repo Architecture](Artifacts/schema-illustrator-studio/schema-illustrator-studio_01_dev_repo_architecture.jpg)
 

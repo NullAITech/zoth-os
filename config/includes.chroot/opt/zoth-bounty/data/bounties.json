@@ -180,7 +180,7 @@
       "cwe": "CWE-22 / CWE-59 / CWE-78 / CWE-88 / CWE-918",
       "confidence": "In Progress",
       "files": [
-        os.path.expanduser("~/NullAITech/bounty-hunter/repos/"
+        os.path.expanduser("/opt/bounty-hunter/repos/"
       ],
       "summary": "Active low-thermal static source code auditing across HackerOne & Bugcrowd open-source scopes. Completed deep-dive audits of @airtable/mcp-cli, @exodus/keychain, matomo-org/tracker-proxy, circlefin/arc-remote-signer, mattermost/mattermost-plugin-ai, mattermost/mattermost-plugin-github, and auth0/nextjs-auth0.",
       "whySolid": "Every candidate must pass the Triager Skepticism Filter before moving from Ongoing/Possible to Pending.",

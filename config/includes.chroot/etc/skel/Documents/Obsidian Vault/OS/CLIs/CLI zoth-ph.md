@@ -16,7 +16,7 @@ The script's header comment defines its operational constraint:
 
 ## Repository & Execution Dispatch
 The wrapper resolves against the `producthunt-connector` repository:
-- Repository path: defaults to `~/NullAITech/producthunt-connector` (overridable via the `ZOTH_PH_REPO` environment variable).
+- Repository path: defaults to `/opt/producthunt-connector` (overridable via the `ZOTH_PH_REPO` environment variable).
 
 It dispatches execution via the following fallback order:
 1. **Direct Binary**: If `/bin/zoth-ph` within the repository exists and is executable, it executes:

@@ -2,18 +2,21 @@
 // Zero plaintext keys, zero shell execution (execFile only), honest deterministic fallback.
 
 import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 
 const execFileAsync = promisify(execFile);
 const SAFE_MODEL_RE = /^[A-Za-z0-9._:/-]{1,80}$/;
+const HOME = os.homedir();
 
 const CLI_CANDIDATES = {
-  agy_cli: ['/home/zoth/.gemini/antigravity-cli/bin/agy', '/usr/local/bin/agy'],
-  hermes_cli: ['/home/zoth/.local/bin/hermes', '/usr/local/bin/hermes'],
-  codex_cli: ['/home/zoth/.local/bin/codex', '/usr/local/bin/codex'],
-  claude_code: ['/home/zoth/.local/bin/claude', '/usr/local/bin/claude'],
-  grok_cli: ['/home/zoth/.grok/grok', '/home/zoth/.grok/bin/grok', '/usr/local/bin/grok'],
+  agy_cli: [path.join(HOME, '.gemini/antigravity-cli/bin/agy'), '/usr/local/bin/agy'],
+  hermes_cli: [path.join(HOME, '.local/bin/hermes'), '/usr/local/bin/hermes'],
+  codex_cli: [path.join(HOME, '.local/bin/codex'), '/usr/local/bin/codex'],
+  claude_code: [path.join(HOME, '.local/bin/claude'), '/usr/local/bin/claude'],
+  grok_cli: [path.join(HOME, '.grok/grok'), path.join(HOME, '.grok/bin/grok'), '/usr/local/bin/grok'],
 };
 
 function findBin(paths) {

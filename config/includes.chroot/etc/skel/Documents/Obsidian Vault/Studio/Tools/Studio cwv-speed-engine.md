@@ -8,7 +8,7 @@ test_status: PASS (12-Step Gallery Verified)
 standalone_port: 8128
 studio_route: /tools/cwv-speed-engine
 cli_binary: cwv-speed-engine
-repo_path: ~/NullAITech/cwv-speed-engine
+repo_path: /opt/cwv-speed-engine
 live_url: https://cwv-speed-engine.nullai.tech
 verified_at: '2026-10-31'
 tags:
@@ -30,7 +30,7 @@ tags:
 ## 1. Executive Summary & Architecture
 
 - **What It Does**: **CWV Speed Engine** is a Core Web Vitals optimization and diagnostic workstation that audits raw HTML/DOM bundles for **LCP** (Largest Contentful Paint), **INP** (Interaction to Next Paint), and **CLS** (Cumulative Layout Shift) bottlenecks, injects `fetchpriority="high"` and intrinsic `width`/`height` attributes, extracts critical above-the-fold CSS, and synthesizes W3C `<script type="speculationrules">` prerender/prefetch JSON manifests.
-- **Repository Path**: `~/NullAITech/cwv-speed-engine`
+- **Repository Path**: `/opt/cwv-speed-engine`
 - **Standalone Workstation**: `http://127.0.0.1:8128`
 - **Zoth Studio v2 God-Mode**: `http://127.0.0.1:3000/tools/cwv-speed-engine`
 - **Global CLI Binary**: `/usr/local/bin/cwv-speed-engine` & `~/.local/bin/cwv-speed-engine`
@@ -41,7 +41,7 @@ tags:
 ## 2. Part A — Developer Architecture, Automated Test Suite & API Verification
 
 ### Step 1: Repository Structure, `pyproject.toml` & Core Python Modules
-Inspecting the repository layout, `pyproject.toml`, and core engine modules (`auditor.py`, `html_transformer.py`, `critical_css.py`, `speculation_engine.py`, `server.py`) inside `~/NullAITech/cwv-speed-engine`.
+Inspecting the repository layout, `pyproject.toml`, and core engine modules (`auditor.py`, `html_transformer.py`, `critical_css.py`, `speculation_engine.py`, `server.py`) inside `/opt/cwv-speed-engine`.
 
 ![[cwv-speed-engine_01_dev_repo_architecture.jpg]]
 

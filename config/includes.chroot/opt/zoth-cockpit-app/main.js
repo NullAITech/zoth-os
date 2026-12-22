@@ -383,7 +383,7 @@ const DAEMONS = [
     port: 8790,
     type: 'port',
     processName: 'swarm_daemon.py',
-    startCmd: 'nohup python3 /opt/zoth-studio/bin/swarm_daemon.py >/tmp/swarm.log 2>&1 || nohup python3 "$HOME/NullAITech/zoth-studio-v2/bin/swarm_daemon.py" >/tmp/swarm.log 2>&1 &',
+    startCmd: 'nohup python3 /opt/zoth-studio/bin/swarm_daemon.py >/tmp/swarm.log 2>&1 || nohup python3 /opt/zoth-swarm-multiplexer/swarm_daemon.py >/tmp/swarm.log 2>&1 &',
     stopCmd: 'pkill -f swarm_daemon.py || true',
   },
   {
@@ -445,7 +445,7 @@ const DAEMONS = [
     port: 8125,
     type: 'port',
     processName: 'zoth-civilization',
-    startCmd: 'PORT=8125 nohup node "$HOME/NullAITech/zoth-civilization/server.js" >/tmp/civilization.log 2>&1 &',
+    startCmd: 'PORT=8125 nohup node /opt/zoth-civilization/server.js >/tmp/civilization.log 2>&1 &',
     stopCmd: 'pkill -f "zoth-civilization/server.js" || true',
   },
   {
@@ -455,7 +455,7 @@ const DAEMONS = [
     port: 8151,
     type: 'port',
     processName: 'zoth-obsidian-tracker',
-    startCmd: 'nohup python3 "$HOME/NullAITech/zoth-obsidian-tracker/server.py" --port 8151 >/tmp/obsidian_tracker.log 2>&1 &',
+    startCmd: 'nohup python3 /opt/zoth-obsidian-tracker/server.py --port 8151 >/tmp/obsidian_tracker.log 2>&1 &',
     stopCmd: 'pkill -f "zoth-obsidian-tracker/server.py" || true',
   },
   {
@@ -465,7 +465,7 @@ const DAEMONS = [
     port: 8145,
     type: 'port',
     processName: 'zothos-lite',
-    startCmd: 'PORT=8145 nohup node "$HOME/NullAITech/zothos-lite/server.js" >/tmp/zothos_lite.log 2>&1 &',
+    startCmd: 'PORT=8145 nohup node /opt/zothos-lite/server.js >/tmp/zothos_lite.log 2>&1 &',
     stopCmd: 'pkill -f "zothos-lite/server.js" || true',
   },
   {
@@ -475,7 +475,7 @@ const DAEMONS = [
     port: 8096,
     type: 'port',
     processName: 'vaelor-network',
-    startCmd: 'PORT=8096 nohup node "$HOME/NullAITech/vaelor-network/server.js" >/tmp/vaelor.log 2>&1 &',
+    startCmd: 'PORT=8096 nohup node /opt/vaelor-network/server.js >/tmp/vaelor.log 2>&1 &',
     stopCmd: 'pkill -f "vaelor-network/server.js" || true',
   },
 ];

@@ -6,7 +6,7 @@ port: 8110
 subsystem: "Agent Mesh"
 status: "standby"
 health_url: "http://127.0.0.1:8110/health"
-repo: "~/NullAITech/agent-budget-sentinel"
+repo: "/opt/agent-budget-sentinel"
 ---
 
 # agent-budget-sentinel
@@ -17,7 +17,7 @@ Token Cost Circuit Breaker & Spending Radar
 - **Ports:** 8110, 8111
 - **Health:** `http://127.0.0.1:8110/health`
 - **Stats:** `http://127.0.0.1:8110/api/stats`
-- **Repo:** `~/NullAITech/agent-budget-sentinel`
+- **Repo:** `/opt/agent-budget-sentinel`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

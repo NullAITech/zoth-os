@@ -23,7 +23,7 @@ class TestPolicyBroker(unittest.TestCase):
         lease = self.broker.grant_lease(
             agent_id="test_agent",
             capability="FS_READ",
-            target="~/NullAITech/*",
+            target="~/work/*",
             duration_sec=60.0,
         )
         self.assertTrue(lease.is_valid())
@@ -32,7 +32,7 @@ class TestPolicyBroker(unittest.TestCase):
         allowed, reason = self.broker.verify_action(
             lease_id=lease.lease_id,
             capability="FS_READ",
-            target="~/NullAITech/project",
+            target="~/work/project",
         )
         self.assertTrue(allowed)
         self.assertIn("Authorized", reason)

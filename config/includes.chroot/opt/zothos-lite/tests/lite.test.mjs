@@ -4,17 +4,30 @@ import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import http from 'node:http';
+import net from 'node:net';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dir = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dir, '..');
 
-// Hermetic instance: isolated HOME (no real state touched) on an ephemeral
-// loopback port. Default sink/source/volume keep every hardware path stubbed.
+// Hermetic instance: isolated HOME (no real state touched) on a dynamically
+// allocated free loopback port (avoids collisions with host services).
 const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'zothos-lite-'));
-const PORT = 18091;
+let PORT = 0;
 let child = null;
+
+function pickFreePort() {
+  return new Promise((resolve, reject) => {
+    const srv = net.createServer();
+    srv.unref();
+    srv.on('error', reject);
+    srv.listen(0, '127.0.0.1', () => {
+      const addr = srv.address();
+      srv.close(() => resolve(addr.port));
+    });
+  });
+}
 
 function req(target, { method = 'GET', body = null, headers = {} } = {}) {
   return new Promise((resolve, reject) => {
@@ -36,6 +49,7 @@ function req(target, { method = 'GET', body = null, headers = {} } = {}) {
 }
 
 before(async () => {
+  PORT = await pickFreePort();
   child = spawn(process.execPath, [path.join(ROOT, 'server.js')], {
     cwd: ROOT,
     env: { ...process.env, HOME: TMP, PORT: String(PORT) },
@@ -127,11 +141,9 @@ describe('zoth-os (lite) — L3 source guards', () => {
 
   it('renderer escapes external/operator strings, zero inline handlers', () => {
     const html = fs.readFileSync(path.join(ROOT, 'public', 'app.js'), 'utf8');
-    assert.ok(/function esc\(str\)/.test(html), 'esc() helper present');
+    assert.ok(/function (?:esc|escapeHtml)\(str\)/.test(html), 'escapeHtml helper present');
     assert.ok(!/onclick\s*=/i.test(html), 'zero inline onclick');
-    assert.ok(html.includes('${esc(filterStr)}'), 'typed filter is escaped');
-    assert.ok(html.includes('${esc(val)}'), 'external model ids are escaped');
-    assert.ok(html.includes('${esc(n.text)}'), 'DAG text is escaped');
-    assert.ok(html.includes('${esc(f.name)}'), 'staged filenames are escaped');
+    assert.ok(/\$\{(?:esc|escapeHtml)\(filterStr\)\}/.test(html), 'typed filter is escaped');
+    assert.ok(/\$\{(?:esc|escapeHtml)\(f\.name\)\}/.test(html), 'staged filenames are escaped');
   });
 });

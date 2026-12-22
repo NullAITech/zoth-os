@@ -6,7 +6,7 @@ category: Media & 3D
 local_port: 8134
 studio_url: http://127.0.0.1:3000/tools/reality-shader-forge
 standalone_url: http://127.0.0.1:8134
-repo_path: ~/NullAITech/reality-shader-forge
+repo_path: /opt/reality-shader-forge
 cli_binary: /usr/local/bin/reality-shader-forge
 status: VERIFIED_100_PERCENT_OPEN_ACCESS
 step_screenshots: 12
@@ -33,7 +33,7 @@ tags:
 ## 🛠️ Part 1: Developer Perspective (Architecture, Automated Tests & API Verification)
 
 ### Step 1: Repository Architecture & Source Tree Inspection
-Developers cloning or inspecting `~/NullAITech/reality-shader-forge` can verify the standalone HTTP server (`server.py`), the ZothOS CLI binary (`bin/reality-shader-forge`), the interactive 60fps Canvas & theme compiler UI (`public/index.html`), and the 24-test `pytest` verification suite (`tests/test_reality_shader_forge.py`).
+Developers cloning or inspecting `/opt/reality-shader-forge` can verify the standalone HTTP server (`server.py`), the ZothOS CLI binary (`bin/reality-shader-forge`), the interactive 60fps Canvas & theme compiler UI (`public/index.html`), and the 24-test `pytest` verification suite (`tests/test_reality_shader_forge.py`).
 
 ![Step 01 — Developer Repo & Source Tree](Artifacts/reality-shader-forge/reality-shader-forge_01_dev_repo_architecture.jpg)
 

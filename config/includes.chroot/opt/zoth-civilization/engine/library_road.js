@@ -84,7 +84,7 @@ function libraryBuilding() {
     color: '#C4B5FD',
     accent: '#FDE68A',
     icon: '📚',
-    repo: os.path.expanduser('~/NullAITech/zoth-civilization',
+    repo: '/opt/zoth-civilization',
     desc: 'Stoic, strategy, scripture, and metaphysical shelves. A card names the book. It does not copy the pages.',
     stats: {
       keepers: 'Athena, Draco, Chronos',

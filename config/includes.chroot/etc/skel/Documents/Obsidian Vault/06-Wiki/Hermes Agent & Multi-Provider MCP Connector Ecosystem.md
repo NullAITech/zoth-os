@@ -13,6 +13,8 @@ status: "CANONICAL"
 
 > [!abstract] Executive Summary
 > The **Hermes Agent & Multi-Provider MCP Connector Ecosystem** is the sovereign autonomous agency layer within ZothOS. Built on Nous Research's Hermes Agent framework, Hermes provides an extensible, tool-calling agent operating across terminal CLI (`hermes chat`), desktop Electron interfaces, and OpenAI-compatible proxies. Hermes interfaces with **150+ modular skills** and standardized Model Context Protocol (MCP) servers, delegating bounded subtasks with persistent associative memory.
+>
+> Zoth Studio and ZothOS start the user on cloud agents from Hermes Agent by Nous Research or AGY. Claude Code, OpenAI Codex, Gemini CLI, and OpenCode stay installed, and their configs and probe results stay in the Connectors Hub.
 
 ## Conceptual Architecture
 

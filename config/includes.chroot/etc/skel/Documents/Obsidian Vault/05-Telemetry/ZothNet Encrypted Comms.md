@@ -56,7 +56,7 @@ sequenceDiagram
 
 ## 2. CLI Command Reference (`zoth-comm`)
 
-The `zoth-comm` CLI binary is installed at `~/NullAITech/zoth-os/bin/zoth-comm` and symlinked to `~/.local/bin/zoth-comm`.
+The `zoth-comm` CLI binary is installed at `/opt/zoth-os/bin/zoth-comm` and symlinked to `~/.local/bin/zoth-comm`.
 
 | Subcommand | Syntax / Description | Security / Mechanism |
 | :--- | :--- | :--- |

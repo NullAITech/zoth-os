@@ -6,7 +6,7 @@ port: 8108
 subsystem: "Commerce & POD"
 status: "standby"
 health_url: "http://127.0.0.1:8108/health"
-repo: "~/NullAITech/etsy-connector"
+repo: "/opt/etsy-connector"
 ---
 
 # etsy-connector
@@ -17,7 +17,7 @@ Etsy Open API v3 & Antigravity MCP Suite
 - **Ports:** 8108
 - **Health:** `http://127.0.0.1:8108/health`
 - **Stats:** `http://127.0.0.1:8108/api/stats`
-- **Repo:** `~/NullAITech/etsy-connector`
+- **Repo:** `/opt/etsy-connector`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

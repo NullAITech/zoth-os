@@ -8,9 +8,9 @@ TOOL_DESC = '100% in-browser security headers auditor, TLS cert inspector, CSP L
 TOOL_VERSION = '2.5.0'
 TOOL_CATEGORY = 'Security & Recon'
 TOOL_PORT = 8125
-REPO_DIR = os.path.expanduser('~/NullAITech/web-security-guard')
-PY_CLI = os.path.expanduser('~/NullAITech/web-security-guard/src/web_security_guard/cli.py')
-PKG_DIR = os.path.expanduser('~/NullAITech/web-security-guard/src')
+REPO_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'web-security-guard'), '/opt/web-security-guard', '/opt/zoth/web-security-guard') if os.path.exists(p)), '/opt/web-security-guard')
+PY_CLI = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'web-security-guard/src/web_security_guard/cli.py'), '/opt/web-security-guard/src/web_security_guard/cli.py', '/opt/zoth/web-security-guard/src/web_security_guard/cli.py') if os.path.exists(p)), '/opt/web-security-guard/src/web_security_guard/cli.py')
+PKG_DIR = next((p for p in (os.path.join((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev', 'web-security-guard/src'), '/opt/web-security-guard/src', '/opt/zoth/web-security-guard/src') if os.path.exists(p)), '/opt/web-security-guard/src')
 STUDIO_URL = f"http://127.0.0.1:3000/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 

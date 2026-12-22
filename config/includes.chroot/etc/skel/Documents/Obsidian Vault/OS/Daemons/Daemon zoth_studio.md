@@ -6,7 +6,7 @@ port: 3000
 subsystem: "Studio IDE"
 status: "active"
 health_url: "http://127.0.0.1:3000/"
-repo: "~/NullAITech/zoth-studio-v2"
+repo: "/opt/zoth-studio-v2"
 optional: false
 ---
 
@@ -18,7 +18,7 @@ Zoth Studio v2 Production Web IDE & Sovereign Workstation
 - **Ports:** 3000
 - **Health:** `http://127.0.0.1:3000/`
 - **Stats:** `http://127.0.0.1:3000/api/health`
-- **Repo:** `~/NullAITech/zoth-studio-v2`
+- **Repo:** `/opt/zoth-studio-v2`
 - **Optional:** `false`
 
 The main web application environment for ZothOS, hosting 53+ specialized engineering tools, 3D WebGL Cortex, HexStrike, Adytum, Agora, and Second Brain integration.

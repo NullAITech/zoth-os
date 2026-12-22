@@ -6,7 +6,7 @@ port: 8097
 subsystem: "Agent Mesh"
 status: "standby"
 health_url: "http://127.0.0.1:8097/api/health"
-repo: "~/NullAITech/agent-mock-twin"
+repo: "/opt/agent-mock-twin"
 ---
 
 # agent-mock-twin
@@ -17,7 +17,7 @@ Offline Deterministic Mock Twin
 - **Ports:** 8097
 - **Health:** `http://127.0.0.1:8097/api/health`
 - **Stats:** `http://127.0.0.1:8097/api/stats`
-- **Repo:** `~/NullAITech/agent-mock-twin`
+- **Repo:** `/opt/agent-mock-twin`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

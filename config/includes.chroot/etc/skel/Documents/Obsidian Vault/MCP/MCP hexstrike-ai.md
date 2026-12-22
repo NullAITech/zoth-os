@@ -10,7 +10,7 @@ last_verified: "2026-11-27"
 
 HexStrike local-first security arsenal MCP server. Off in coding agents by default until explicitly enabled (`zoth-mcp enable hexstrike-ai`).
 
-- **Canonical Entrypoint (v3.2.0):** `hexstrike-arsenal mcp` (resolves to `~/NullAITech/NullAI-HexStrike-AI-Terminal/mcp_server.py` or `/opt/hexstrike-arsenal/mcp_server.py`)
+- **Canonical Entrypoint (v3.2.0):** `hexstrike-arsenal mcp` (resolves to `/opt/NullAI-HexStrike-AI-Terminal/mcp_server.py` or `/opt/hexstrike-arsenal/mcp_server.py`)
 - **Transport:** JSON-RPC 2.0 over `stdio` (`protocolVersion: 2024-11-05`)
 - **On-Demand Loopback Companion:** `http://127.0.0.1:8138` (`python3 server.py --port 8138`, idle by default)
 - **Enabled in JSON:** `false` (operator opt-in policy)

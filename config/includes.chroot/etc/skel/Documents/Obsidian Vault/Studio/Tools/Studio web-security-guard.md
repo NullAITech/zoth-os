@@ -25,7 +25,7 @@ tags:
 ## Part I — Developer Architecture, Automated Test Suite & API / MCP Contracts
 
 ### Step 01 · Repository Architecture & Core SecOps Modules (`src/web_security_guard/`)
-Developers inspecting `~/NullAITech/web-security-guard` can examine the 22 specialized modules in `src/web_security_guard/` (`auditor.py`, `csp.py`, `sri.py`, `wcag.py`, `ssl_inspector.py`, `isolation_guard.py`, `secret_scanner.py`, `supply_chain_auditor.py`, `patcher.py`, `mcp_server.py`, `ui_server.py`) and the production entrypoint (`server.py` on `:8125`).
+Developers inspecting `/opt/web-security-guard` can examine the 22 specialized modules in `src/web_security_guard/` (`auditor.py`, `csp.py`, `sri.py`, `wcag.py`, `ssl_inspector.py`, `isolation_guard.py`, `secret_scanner.py`, `supply_chain_auditor.py`, `patcher.py`, `mcp_server.py`, `ui_server.py`) and the production entrypoint (`server.py` on `:8125`).
 
 ![[Studio/Tools/Artifacts/web-security-guard/web-security-guard_01_dev_repo_architecture.jpg]]
 

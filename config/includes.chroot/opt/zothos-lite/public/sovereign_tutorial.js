@@ -1,5 +1,5 @@
 /**
- * ZothOS-Lite v1.2 — Tails-Style Amnesic Monotone Quickstart Modal
+ * ZothOS-Lite v1.3 — Tails-Style Amnesic Monotone Quickstart Modal
  * Palette: Paper Ivory (#F7F7F4) & Pure Black Ink (#000000) • 2px Borders • Hard Shadows
  * Author: 1nc0gn30 (@1nc0gn30) • NullAI Platform
  */
@@ -10,7 +10,7 @@
   window.createSovereignTutorial = function (config) {
     const {
       toolId = 'zothos-lite',
-      toolName = 'ZothOS-Lite v1.2 Onboarding',
+      toolName = 'ZothOS-Lite v1.3 Onboarding',
       tagline = 'Tails-Style Amnesic Monotone OS • toram noswap',
       steps = [],
     } = config || {};

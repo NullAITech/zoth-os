@@ -23,8 +23,8 @@ Debian 13 (Trixie) + KDE Plasma 6.3 Wayland live/installable hybrid UEFI/BIOS IS
 - **Multi-Size Xcursor Binary Suite & `SWCursor` Visibility**: Replaced corrupted 4,160-byte (`32×4`, `yhot=50`) Xcursor stubs in `Zoth-Azoth-Gold`, `Zoth-Ghost-NullAI`, and `Zoth-Hermetic-Matrix` with the complete 166,688-byte multi-size (`16×16` to `48×48`, 90+ X11/Wayland/GTK/Qt symlinks) `Zoth-Gold-Cursors` suite and enabled `Option "SWCursor" "true"` (`20-zoth-cursor.conf`) + `KWIN_FORCE_SW_CURSOR=1` so the cursor never vanishes under GTK, Qt, or Electron app windows.
 
 ### 5. ZothOS-Lite v1.0 Companion Distro (`:8145`) & Vaelor L1 Blockchain (`:8140`)
-- **ZothOS-Lite v1.0 (`~/NullAITech/zothos-lite` · `:8145`)**: Tails-style Amnesic Monotone Edition featuring a zero-scroll windowed desktop GUI, 60fps Unicode `U+2800` Braille + Ordered Bayer 8×8 Dither engine, armed live root terminal, and interactive tool documentation manual.
-- **Vaelor L1 Account-Lattice DAG (`~/NullAITech/vaelor-network` · `:8140`)**: 100-agent Proof-of-Useful-Work (PoUW) blockchain with Hermes Agent Lab and sub-15ms BFT quorum finality.
+- **ZothOS-Lite v1.0 (`/opt/zothos-lite` · `:8145`)**: Tails-style Amnesic Monotone Edition featuring a zero-scroll windowed desktop GUI, 60fps Unicode `U+2800` Braille + Ordered Bayer 8×8 Dither engine, armed live root terminal, and interactive tool documentation manual.
+- **Vaelor L1 Account-Lattice DAG (`/opt/vaelor-network` · `:8140`)**: 100-agent Proof-of-Useful-Work (PoUW) blockchain with Hermes Agent Lab and sub-15ms BFT quorum finality.
 
 ### 6. CLI & Workstation Arsenal Upgrades
 - **`zoth-tool-nexus`**: `--doctor` diagnostic optimized from >6.6s to **109ms** (`93/93 tools ready — 100.0% operational`).

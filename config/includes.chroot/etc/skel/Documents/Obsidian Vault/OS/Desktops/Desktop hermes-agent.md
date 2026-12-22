@@ -6,18 +6,18 @@ aliases: ["hermes-agent", "Hermes Agent"]
 
 # Hermes Agent
 
-Hermes Agent Autonomous Gateway desktop launcher.
+Cloud agent on ZothOS, by Nous Research. AGY is the other cloud-agent path. Claude Code, Codex, Gemini CLI, and OpenCode keep their own launchers.
 
 ## Desktop Entry Details
 
 - **Name:** `Hermes Agent`
-- **Comment:** `Hermes Agent Autonomous Gateway`
+- **Comment:** `Cloud agent by Nous Research`
 - **Exec:** `/usr/local/bin/zoth-konsole --title "Hermes Agent" -- hermes`
 - **Icon:** `hermes-agent`
 - **Terminal:** `false`
 - **Type:** `Application`
 - **Categories:** `X-Zoth-AI;Development;ArtificialIntelligence;`
-- **Keywords:** `hermes;agent;gateway;autonomous;ai;`
+- **Keywords:** `hermes;nous;research;agent;gateway;autonomous;ai;`
 - **MIME Type:** `application/x-hermes-agent;`
 - **Startup Notify:** `true`
 - **File:** `/usr/share/applications/hermes-agent.desktop`

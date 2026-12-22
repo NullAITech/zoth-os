@@ -479,7 +479,7 @@
     <!-- 3. Zoth Studio Pro & Workstations -->
     <section class="doc-section" id="studio">
       <h2>Zoth Studio v2</h2>
-      <p class="section-subtitle">Public catalog at zoth.nullai.tech. Local Vite app at 127.0.0.1:3000. ISO launcher <code>zoth-studio</code> prefers ~/NullAITech/zoth-studio-v2 then /opt/zoth-studio.</p>
+      <p class="section-subtitle">Public catalog at zoth.nullai.tech. Local Vite app at 127.0.0.1:3000. ISO launcher <code>zoth-studio</code> prefers /opt/zoth-studio-v2, then the dev tree when ZOTH_DEV_ROOT is set.</p>
 
       <h3>Architecture & Multi-Tier Runtime</h3>
       <p><strong>Zoth Studio v2</strong> is the Vite + React 19 catalog (Celtic Garamond, gold #D4AF37). Legacy orchestrator remains at <code>/opt/zoth-studio</code>. When launched via <code>zoth-studio</code>, the system executes the following boot sequence:</p>
@@ -532,11 +532,11 @@ zoth-studio --update</code>
       <div class="code-block">
         <span class="code-badge">BASH</span>
         <code># Rebuild and test Zoth Studio v2 locally:
-cd ~/NullAITech/zoth-studio-v2
+cd /opt/zoth-studio-v2
 npm run dev
 # production preview:
 npm run build && npm run test:routes</code>
-        <button class="copy-btn" data-action="copy" data-text="cd ~/NullAITech/zoth-studio-v2 && npm run dev">Copy</button>
+        <button class="copy-btn" data-action="copy" data-text="cd /opt/zoth-studio-v2 && npm run dev">Copy</button>
       </div>
       <p>OS showcase route is <code>/zoth-os</code>. Primary CTA is <strong>https://zothos.nullai.tech</strong>. WebGen is <code>/webgen</code>. Memory daemon is <code>127.0.0.1:8094</code>.</p>
     </section>
@@ -554,7 +554,7 @@ npm run build && npm run test:routes</code>
           <tr><td><strong>Zoth Studio</strong></td><td><code>https://zoth.nullai.tech</code></td><td>62/62 in-browser 60fps God-Mode workstations + ASCII/Braille motion showreels.</td></tr>
           <tr><td><strong>Product Hunt</strong></td><td><code>https://www.producthunt.com/products/zothos</code></td><td>Featured post 1276873. Review product 1333989.</td></tr>
           <tr><td><strong>GitHub OS</strong></td><td><code>https://github.com/NullAITech/zoth-os</code></td><td>homepageUrl still nullai.tech until admin sets it.</td></tr>
-          <tr><td><strong>WebGen foundry</strong></td><td><code>https://github.com/1nc0gn30/zoth-webgen</code></td><td>Local folder remains <code>~/NullAITech/bolt.diy</code>.</td></tr>
+          <tr><td><strong>WebGen foundry</strong></td><td><code>https://github.com/1nc0gn30/zoth-webgen</code></td><td>Local folder is <code>/opt/bolt.diy</code>.</td></tr>
           <tr><td><strong>PromptMaster</strong></td><td><code>https://promptmaster-studio.netlify.app</code></td><td>Pro $19.</td></tr>
         </tbody>
       </table>
@@ -581,7 +581,7 @@ npm run build && npm run test:routes</code>
     <!-- WebGen -->
     <section class="doc-section" id="webgen">
       <h2>Zoth WebGen Foundry</h2>
-      <p class="section-subtitle">Local Remix foundry on 127.0.0.1:5173. GitHub 1nc0gn30/zoth-webgen. Folder ~/NullAITech/bolt.diy.</p>
+      <p class="section-subtitle">Local Remix foundry on 127.0.0.1:5173. GitHub 1nc0gn30/zoth-webgen. Folder /opt/bolt.diy.</p>
       <div class="code-block">
         <span>bolt-diy</span>
         <button data-action="copy" data-text="bolt-diy">Copy</button>
@@ -898,7 +898,7 @@ npm run build && npm run test:routes</code>
           <tr><td><code>zoth-vault</code></td><td>Terminal</td><td>Sovereign Vault interactive terminal manager</td></tr>
           <tr><td><code>zoth-cockpit</code></td><td>Terminal</td><td>Full-screen terminal operations center</td></tr>
           <tr><td><code>zoth-fastfetch</code></td><td>Terminal</td><td>Display alchemical system banner and telemetry</td></tr>
-          <tr><td><code>zoth-studio</code></td><td>Terminal / GUI</td><td>Launch Studio v2 (prefers ~/NullAITech/zoth-studio-v2)</td></tr>
+          <tr><td><code>zoth-studio</code></td><td>Terminal / GUI</td><td>Launch Studio v2 (prefers /opt/zoth-studio-v2)</td></tr>
           <tr><td><code>bolt-diy</code></td><td>Terminal</td><td>WebGen foundry TUI → 127.0.0.1:5173</td></tr>
           <tr><td><code>zoth-memory</code></td><td>Terminal</td><td>Neuro-Memory viewer 127.0.0.1:8094</td></tr>
           <tr><td><code>zoth-mcp status</code></td><td>Terminal</td><td>MCP catalog is all off until you enable a name</td></tr>

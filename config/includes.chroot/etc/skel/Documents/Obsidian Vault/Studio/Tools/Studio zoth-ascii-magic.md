@@ -8,7 +8,7 @@ local_port: 8132
 local_url: http://127.0.0.1:8132
 studio_url: http://127.0.0.1:3000/tools/zoth-ascii-magic
 github_url: https://github.com/1nc0gn30/zoth-ascii-magic
-repo_path: ~/NullAITech/zoth-ascii-magic
+repo_path: /opt/zoth-ascii-magic
 status: verified
 access: 100% Free & Open Access
 stripe_coffee: https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X
@@ -34,7 +34,7 @@ tags:
 
 ## Architecture & Operational Overview
 
-1. **Developer Architecture (`~/NullAITech/zoth-ascii-magic`)**:
+1. **Developer Architecture (`/opt/zoth-ascii-magic`)**:
    - `bin/zoth-ascii-magic`: Core Python synthesis engine implementing `BAYER_4X4`, `BAYER_8X8`, `RAMPS`, `PALETTES`, `eval_sdf()`, Sobel horizontal/vertical gradient contour mapping (`gx`, `gy`), and `generate_svg()`.
    - `server.py`: Multi-threaded HTTP daemon on port `8132` serving `public/index.html` and REST endpoints `GET /health`, `GET /api/status`, and `GET /api/render`.
    - `tests/test_zoth_ascii_magic.py`: Automated `pytest` suite verifying Braille/Bayer8/SVG synthesis and HTTP render contracts.
@@ -50,12 +50,12 @@ tags:
 ## Part I — Developer Perspective (Architecture, Automated Pytest Suite & API Contracts)
 
 ### Step 1: Repository Structure & Bayer/Braille Quantizer Matrices (`bin/zoth-ascii-magic`)
-Inspecting `~/NullAITech/zoth-ascii-magic` directory structure and the `BAYER_4X4`, `BAYER_8X8`, `RAMPS`, and `PALETTES` definitions in `bin/zoth-ascii-magic`:
+Inspecting `/opt/zoth-ascii-magic` directory structure and the `BAYER_4X4`, `BAYER_8X8`, `RAMPS`, and `PALETTES` definitions in `bin/zoth-ascii-magic`:
 
 ![Step 01 - Developer Architecture & Quantizer Matrices](Artifacts/zoth-ascii-magic/zoth-ascii-magic_01_dev_repo_architecture.jpg)
 
 ### Step 2: Running the Automated `pytest -v` Verification Suite
-Executing `pytest -v` in `~/NullAITech/zoth-ascii-magic` to validate 3D SDF evaluation, Braille/Bayer8/SVG synthesis, and `/health` + `/api/render` HTTP endpoints (`2 passed in 0.54s`):
+Executing `pytest -v` in `/opt/zoth-ascii-magic` to validate 3D SDF evaluation, Braille/Bayer8/SVG synthesis, and `/health` + `/api/render` HTTP endpoints (`2 passed in 0.54s`):
 
 ![Step 02 - Developer Automated Test Suite](Artifacts/zoth-ascii-magic/zoth-ascii-magic_02_dev_pytest_suite.jpg)
 

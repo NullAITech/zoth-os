@@ -114,7 +114,7 @@ function getLiveTelemetry(state) {
   };
 
   try {
-    const vPath = os.path.expanduser('~/NullAITech/vaelor-network/data/lattice_state.json';
+    const vPath = '/opt/vaelor-network/data/lattice_state.json';
     if (fs.existsSync(vPath)) {
       const raw = JSON.parse(fs.readFileSync(vPath, 'utf8'));
       const accounts = raw.accounts ? Object.values(raw.accounts) : [];
@@ -144,14 +144,14 @@ function getLiveTelemetry(state) {
   } catch (_) {}
 
   const checkDirs = [
-    ['Vaelor Network & Zoth Node ($VLR)', os.path.expanduser('~/NullAITech/vaelor-network'],
-    ['Zoth Civilization', os.path.expanduser('~/NullAITech/zoth-civilization'],
-    ['PromptMaster Studio', os.path.expanduser('~/NullAITech/promptmaster-studio'],
-    ['AEO Knowledge Graph Engine', os.path.expanduser('~/NullAITech/aeo-graph-engine'],
-    ['EnvGuard Secrets Vault', os.path.expanduser('~/NullAITech/envguard-secrets-vault'],
-    ['CWV Speed Optimization Studio', os.path.expanduser('~/NullAITech/cwv-speed-engine'],
-    ['Badge3D Coin Studio', os.path.expanduser('~/NullAITech/badge3d-coin-generator'],
-    ['Robots.txt & AEO Auditor', os.path.expanduser('~/NullAITech/robots-txt-auditor']
+    ['Vaelor Network & Zoth Node ($VLR)', '/opt/vaelor-network'],
+    ['Zoth Civilization', '/opt/zoth-civilization'],
+    ['PromptMaster Studio', '/opt/promptmaster-studio'],
+    ['AEO Knowledge Graph Engine', '/opt/aeo-graph-engine'],
+    ['EnvGuard Secrets Vault', '/opt/envguard-secrets-vault'],
+    ['CWV Speed Optimization Studio', '/opt/cwv-speed-engine'],
+    ['Badge3D Coin Studio', '/opt/badge3d-coin-generator'],
+    ['Robots.txt & AEO Auditor', '/opt/robots-txt-auditor']
   ];
 
   for (const [label, dir] of checkDirs) {
@@ -288,7 +288,7 @@ function nameTheWork(agent, state) {
   if (named) {
     const tools = postedTools(state);
     const hit = tools.find((t) => t.name === task.targetApp || path.basename(t.path) === appId);
-    ledger.work = hit || { surface: 'tool', name: task.targetApp, path: (ledger.work && ledger.work.path) || os.path.expanduser('~/NullAITech/zoth-civilization' };
+    ledger.work = hit || { surface: 'tool', name: task.targetApp, path: (ledger.work && ledger.work.path) || '/opt/zoth-civilization' };
   } else if (!ledger.work) {
     ledger.work = pickAgentWork(agent, state);
   }

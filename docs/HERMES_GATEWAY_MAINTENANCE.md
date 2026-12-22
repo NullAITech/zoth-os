@@ -65,8 +65,8 @@ rm -f ~/.local/state/hermes/gateway-locks/host-serve.json
 Replace legacy literal-path units with the hardened `%h`-portable ZothOS template (`UMask=0077`, `NoNewPrivileges=yes`, `PrivateTmp=yes`, `MemoryHigh=3G`, `MemoryMax=4G`, `CPUQuota=400%`, `SyslogIdentifier=hermes-gateway`):
 
 ```bash
-systemd-analyze --user verify ~/NullAITech/zoth-os/config/includes.chroot/etc/systemd/user/hermes-gateway.service
-cp ~/NullAITech/zoth-os/config/includes.chroot/etc/systemd/user/hermes-gateway.service ~/.config/systemd/user/hermes-gateway.service
+systemd-analyze --user verify /opt/zoth-os/config/includes.chroot/etc/systemd/user/hermes-gateway.service
+cp /opt/zoth-os/config/includes.chroot/etc/systemd/user/hermes-gateway.service ~/.config/systemd/user/hermes-gateway.service
 systemctl --user daemon-reload
 systemctl --user start hermes-gateway.service
 hermes-gateway status --json

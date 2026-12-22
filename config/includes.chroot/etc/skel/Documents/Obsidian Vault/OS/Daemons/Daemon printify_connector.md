@@ -6,7 +6,7 @@ port: 8115
 subsystem: "Commerce & POD"
 status: "standby"
 health_url: "http://127.0.0.1:8115/health"
-repo: "~/NullAITech/printify-connector"
+repo: "/opt/printify-connector"
 ---
 
 # printify-connector
@@ -17,7 +17,7 @@ Printify Open API v1 & 20% Premium Margin Engine
 - **Ports:** 8115
 - **Health:** `http://127.0.0.1:8115/health`
 - **Stats:** `http://127.0.0.1:8115/api/stats`
-- **Repo:** `~/NullAITech/printify-connector`
+- **Repo:** `/opt/printify-connector`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

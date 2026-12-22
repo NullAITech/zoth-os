@@ -8,7 +8,7 @@ test_status: PASS (12-Step Gallery Verified)
 standalone_port: 8081
 studio_route: /tools/datamosh-glitch-studio
 cli_binary: datamosh-glitch-studio
-repo_path: ~/NullAITech/datamosh-glitch-studio
+repo_path: /opt/datamosh-glitch-studio
 live_url: https://datamosh-glitch-studio.netlify.app
 verified_at: '2026-10-31'
 tags:
@@ -30,7 +30,7 @@ tags:
 ## 1. Executive Summary & Architecture
 
 - **What It Does**: **Datamosh Glitch Studio** is a parametric video datamoshing and digital artifact synthesis workstation that simulates H.264 I-frame drop macroblock drag, magnetic VCR tracking rolls, RGB chromatic aberration, optical-flow motion vector warping, bitplane channel slicing, and spatial boolean XOR fractals.
-- **Repository Path**: `~/NullAITech/datamosh-glitch-studio`
+- **Repository Path**: `/opt/datamosh-glitch-studio`
 - **Standalone Workstation**: `http://127.0.0.1:8081`
 - **Zoth Studio v2 God-Mode**: `http://127.0.0.1:3000/tools/datamosh-glitch-studio`
 - **Global CLI Binary**: `/usr/local/bin/datamosh-glitch-studio` & `~/.local/bin/datamosh-glitch-studio`
@@ -41,7 +41,7 @@ tags:
 ## 2. Part A — Developer Architecture, Automated Test Suite & API Verification
 
 ### Step 1: Repository Structure, `pyproject.toml` & Core Python Modules
-Inspecting the repository layout, `pyproject.toml`, and core engine modules (`glitch_core.py`, `motion_vector_engine.py`, `bitplane_glitch.py`, `frame_io.py`, `presets.py`, `mcp_server.py`, `ui_server.py`) inside `~/NullAITech/datamosh-glitch-studio`.
+Inspecting the repository layout, `pyproject.toml`, and core engine modules (`glitch_core.py`, `motion_vector_engine.py`, `bitplane_glitch.py`, `frame_io.py`, `presets.py`, `mcp_server.py`, `ui_server.py`) inside `/opt/datamosh-glitch-studio`.
 
 ![[datamosh-glitch-studio_01_dev_repo_architecture.jpg]]
 

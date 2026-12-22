@@ -48,7 +48,7 @@ reality-forge --reality cyan --format css
 reality-forge --reality purple --format json
 
 # Launch local web workstation daemon
-python3 ~/NullAITech/reality-shader-forge/server.py --port 8134
+python3 /opt/reality-shader-forge/server.py --port 8134
 ```
 
 ---

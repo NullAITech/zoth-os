@@ -57,7 +57,7 @@ cli_shot: "aeo-graph-engine_03_cli_bundle_and_visual_ascii.jpg"
 ## Complete 12-Step Developer & User Screenshot Gallery
 
 ### Step 01/12 — Developer Perspective: Zero-Dependency Python Test Suite (8/8) & Platform Audit
-- **What we did**: Executed `aeo-graph-engine --test` inside `~/NullAITech/aeo-graph-engine` to verify all 8 core subsystems (Schema.org JSON-LD `@graph`, `llms.txt` / `llms-full.txt`, `ai.txt` / `robots.txt`, idempotent HTML `<head>` injection, metadata extraction, AI prompt synthesizer, framework exporter & MCP server, and cross-platform compatibility), followed by `aeo-graph-engine platform`.
+- **What we did**: Executed `aeo-graph-engine --test` inside `/opt/aeo-graph-engine` to verify all 8 core subsystems (Schema.org JSON-LD `@graph`, `llms.txt` / `llms-full.txt`, `ai.txt` / `robots.txt`, idempotent HTML `<head>` injection, metadata extraction, AI prompt synthesizer, framework exporter & MCP server, and cross-platform compatibility), followed by `aeo-graph-engine platform`.
 ![[aeo-graph-engine_01_dev_test_and_platform.jpg]]
 
 ### Step 02/12 — ZothOS Native User: Global Binary Symlinks & 20-Subcommand CLI Reference
@@ -110,7 +110,7 @@ cli_shot: "aeo-graph-engine_03_cli_bundle_and_visual_ascii.jpg"
 
 ### 1. Developer Perspective (Repository Test Suite & Server)
 ```bash
-cd ~/NullAITech/aeo-graph-engine
+cd /opt/aeo-graph-engine
 
 # Run all 8 automated verification suites (100% spec conformance)
 aeo-graph-engine --test

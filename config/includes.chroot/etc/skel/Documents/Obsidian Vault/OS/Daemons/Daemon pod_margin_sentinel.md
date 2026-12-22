@@ -6,7 +6,7 @@ port: 8120
 subsystem: "Commerce & POD"
 status: "standby"
 health_url: "http://127.0.0.1:8120/health"
-repo: "~/NullAITech/pod-margin-sentinel"
+repo: "/opt/pod-margin-sentinel"
 ---
 
 # pod-margin-sentinel
@@ -17,7 +17,7 @@ Autonomous Profit Sentinel & Break-Even Matrix
 - **Ports:** 8120
 - **Health:** `http://127.0.0.1:8120/health`
 - **Stats:** `http://127.0.0.1:8120/api/stats`
-- **Repo:** `~/NullAITech/pod-margin-sentinel`
+- **Repo:** `/opt/pod-margin-sentinel`
 - **Optional:** `false`
 
 Registered in `NullAITech/src/conductor.py`. Bind is loopback unless the spec says otherwise. Civilization remains paused.

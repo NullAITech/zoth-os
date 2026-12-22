@@ -24,7 +24,7 @@ LOCAL_URL = "http://127.0.0.1:8131"
 
 _SELF_ROOT = Path(__file__).resolve().parent.parent
 REPO_DIR = Path("/opt/ghidra-mcp-bridge")
-for _c in (_SELF_ROOT, Path("/opt/ghidra-mcp-bridge"), Path.home() / "NullAITech" / "ghidra-mcp-bridge"):
+for _c in (_SELF_ROOT, Path("/opt/ghidra-mcp-bridge"), Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "ghidra-mcp-bridge"):
     if (_c / "analyzer.py").exists():
         REPO_DIR = _c
         break
