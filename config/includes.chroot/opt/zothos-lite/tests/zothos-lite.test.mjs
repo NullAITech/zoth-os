@@ -63,7 +63,7 @@ test('public/sitemap.xml is well-formed with canonical URLs and lastmod', () => 
   const sitemap = fs.readFileSync(path.join(ROOT, 'public', 'sitemap.xml'), 'utf8');
   assert.ok(sitemap.includes('<?xml version="1.0"'));
   assert.ok(sitemap.includes('<urlset'));
-  assert.ok(sitemap.includes('<loc>https://zoth.tech/</loc>'));
+  assert.ok(sitemap.includes('<loc>https://zoth.tech/lite/</loc>'));
   assert.match(sitemap, /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
 });
 
