@@ -56,7 +56,7 @@ test('public/robots.txt allows all frontier crawlers and declares sitemap', () =
     assert.ok(robots.includes(`User-agent: ${bot}`), `robots.txt missing ${bot}`);
   }
   assert.ok(robots.includes('Allow: /'));
-  assert.match(robots, /Sitemap:\s+https:\/\/zoth\.tech\/sitemap\.xml/);
+  assert.match(robots, /Sitemap:\s+https:\/\/zoth\.tech\/lite\/sitemap\.xml/);
 });
 
 test('public/sitemap.xml is well-formed with canonical URLs and lastmod', () => {
