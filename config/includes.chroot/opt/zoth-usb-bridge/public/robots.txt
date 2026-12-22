@@ -16,4 +16,4 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-Sitemap: https://zoth.nullai.tech/sitemap.xml
+Sitemap: https://zoth.tech/sitemap.xml

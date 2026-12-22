@@ -6,7 +6,7 @@
 
 **Zero-dependency Python 3.9+ IT, cloud, AI, and cybersecurity certification prerequisite DAG solver, career roadmap planner, Monte Carlo study-velocity simulator (`P50/P80/P95`), financial ROI & skill-overlap calculator, and JSON-RPC 2.0 MCP server.**
 
-- **Zoth Studio v2 Route**: [https://zoth.nullai.tech/tools/certpath-roadmap-studio](https://zoth.nullai.tech/tools/certpath-roadmap-studio)
+- **Zoth Studio v2 Route**: [https://zoth.tech/tools/certpath-roadmap-studio](https://zoth.tech/tools/certpath-roadmap-studio)
 - **Default Loopback Workstation**: `http://127.0.0.1:8093`
 - **Catalog**: `137` verified credentials (`0` cycles, `0` dangling prerequisites), `8` career role archetypes, `12` stdio MCP tools
 - **Runtime Dependencies**: Zero third-party Python runtime packages (`100% Python stdlib`)

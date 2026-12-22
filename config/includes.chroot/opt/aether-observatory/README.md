@@ -40,7 +40,7 @@ Open the standalone workstation at `http://127.0.0.1:8160` (supports `?theme=lig
 
 ## HTTP & SSE API (`127.0.0.1:8160`)
 
-All API, SSE, and `OPTIONS` preflight endpoints enforce strict loopback-only CORS (`127.0.0.1`, `localhost`, `[::1]`, `zoth.nullai.tech`) and reject foreign `Origin` headers with `HTTP 403`.
+All API, SSE, and `OPTIONS` preflight endpoints enforce strict loopback-only CORS (`127.0.0.1`, `localhost`, `[::1]`, `zoth.tech`) and reject foreign `Origin` headers with `HTTP 403`.
 
 | Method & Endpoint | Description |
 | :--- | :--- |

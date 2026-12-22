@@ -4,7 +4,7 @@
 
 **Agent Capsule Jail** (`agent-capsule-jail`) is a zero-dependency Python 3.10+ ephemeral Linux namespace sandbox, cgroup/rlimit resource quota enforcer, environment secret scrubber, stdio MCP server, and authenticated loopback HTTP enclave (`127.0.0.1:8105`) for AI agents.
 
-- **Zoth Studio v2 Route**: [https://zoth.nullai.tech/tools/agent-capsule-jail](https://zoth.nullai.tech/tools/agent-capsule-jail)
+- **Zoth Studio v2 Route**: [https://zoth.tech/tools/agent-capsule-jail](https://zoth.tech/tools/agent-capsule-jail)
 - **Repository**: [https://github.com/1nc0gn30/agent-capsule-jail](https://github.com/1nc0gn30/agent-capsule-jail)
 - **Default Loopback Endpoint**: `http://127.0.0.1:8105` (on-demand local daemon)
 

@@ -8,7 +8,7 @@ Parametric 3D coin, medallion, and relief mesh generator written in pure Python 
 
 - **Version**: `2.6.0`
 - **Local Workstation Port**: `127.0.0.1:8084`
-- **Zoth Studio Dossier**: [https://zoth.nullai.tech/tools/badge3d-coin-generator](https://zoth.nullai.tech/tools/badge3d-coin-generator)
+- **Zoth Studio Dossier**: [https://zoth.tech/tools/badge3d-coin-generator](https://zoth.tech/tools/badge3d-coin-generator)
 - **Author**: Neal Frazier Tech ([@1nc0gn30](https://github.com/1nc0gn30)) · [NullAI Platform](https://nullai.tech)
 
 ## Overview

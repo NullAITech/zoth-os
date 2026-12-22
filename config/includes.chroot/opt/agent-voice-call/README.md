@@ -4,7 +4,7 @@
 
 **Agent Voice Call** (`agent-voice-call`) is a zero-dependency Python 3.9+ local-first voice calling workstation, REST daemon (`127.0.0.1:8114`), live terminal monitor, and JSON-RPC 2.0 stdio MCP server. It pairs a dual-theme browser voice cockpit (Web Speech API / text input + Web Audio API playback) with a strict local-first TTS pipeline, local Ollama (`127.0.0.1:11434`) dialogue routing, and `0600`-permissioned local debrief persistence.
 
-- **Zoth Studio v2 Route**: [https://zoth.nullai.tech/tools/agent-voice-call](https://zoth.nullai.tech/tools/agent-voice-call)
+- **Zoth Studio v2 Route**: [https://zoth.tech/tools/agent-voice-call](https://zoth.tech/tools/agent-voice-call)
 - **Repository**: [https://github.com/1nc0gn30/agent-voice-call](https://github.com/1nc0gn30/agent-voice-call)
 - **Default Loopback Endpoint**: `http://127.0.0.1:8114`
 

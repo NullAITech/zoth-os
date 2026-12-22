@@ -9,7 +9,7 @@
 > **Autonomous 21-Agent Living Civilization, Game Boy Bird's-Eye Simulation, and The Adytum Hermetic Path Engine.**  
 > Real-world workspace accomplishments construct living pixel architecture while agents meditate across the 22 Major Arcana (The Fool $\rightarrow$ The World) to cultivate emergent subconscious intuition and superconscious sovereign alignment.
 
-[![ZothOS Compatible](https://img.shields.io/badge/ZothOS-3.3%20Matrix-gold.svg)](https://zoth.nullai.tech)
+[![ZothOS Compatible](https://img.shields.io/badge/ZothOS-3.3%20Matrix-gold.svg)](https://zoth.tech)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Zero NPM Dependencies](https://img.shields.io/badge/dependencies-0%20runtime%20npm-brightgreen.svg)](#architecture)
 [![Hermetic Tradition](https://img.shields.io/badge/B.O.T.A.-Adytum%20Path-purple.svg)](#-the-adytum-hermetic-path)
@@ -170,7 +170,7 @@ If you appreciate the living sovereign architecture of Zoth Civilization, consid
 * **Creator**: 1nc0gn30
 * **Entity**: 1nc0gn30 • NullAI
 * **GitHub**: [1nc0gn30](https://github.com/1nc0gn30)
-* **Hub**: [nullai.tech](https://nullai.tech) • [zoth.nullai.tech](https://zoth.nullai.tech)
+* **Hub**: [nullai.tech](https://nullai.tech) • [zoth.tech](https://zoth.tech)
 
 ## Stream overlay (OBS) and UI pass 2
 
@@ -225,7 +225,7 @@ flowchart LR
 | Surface | Endpoint / Binary | Capabilities |
 | :--- | :--- | :--- |
 | **Standalone Workstation** | `http://127.0.0.1:9393` | 100% Free & Open-Access Web Deck, live `/health` & REST telemetry |
-| **Zoth Studio v2 Route** | `http://127.0.0.1:3000/tools/zoth-civilization` | Interactive God-Mode component inside Zoth Studio (`https://zoth.nullai.tech`) |
+| **Zoth Studio v2 Route** | `http://127.0.0.1:3000/tools/zoth-civilization` | Interactive God-Mode component inside Zoth Studio (`https://zoth.tech`) |
 | **ZothOS v3.4 CLI & TUI** | `zoth-civilization` / `zoth-civilization-tui` | Global binary in `/usr/local/bin/` with Unicode `U+2800` Braille TUI & `--json` output |
 | **ZothOS-Lite Web Desktop** | `http://127.0.0.1:8145` | Browser-native KDE-style window manager & terminal launcher |
 | **Zoth Obsidian Tracker** | `http://127.0.0.1:8151` | Interactive Obsidian Second Brain vault explorer (`~/Documents/Obsidian Vault/Studio/Tools/Studio zoth-civilization.md`) |

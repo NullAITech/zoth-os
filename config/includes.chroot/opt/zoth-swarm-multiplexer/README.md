@@ -6,10 +6,10 @@
 
 # ⚡ Zoth Swarm Multiplexer (`zoth-swarm-multiplexer`)
 
-[![Access: 100% Free](https://img.shields.io/badge/Access-100%25%20Free%20%26%20Open-10B981?style=flat)](https://zoth.nullai.tech/tools/zoth-swarm-multiplexer)
+[![Access: 100% Free](https://img.shields.io/badge/Access-100%25%20Free%20%26%20Open-10B981?style=flat)](https://zoth.tech/tools/zoth-swarm-multiplexer)
 [![Buy Us a Coffee](https://img.shields.io/badge/☕%20Buy%20Us%20a%20Coffee-Stripe-D4AF37?style=flat)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
-[![Solana Tip](https://img.shields.io/badge/Solana-Tip%20Wallet-14F195?style=flat&logo=solana)](https://zoth.nullai.tech/tools/zoth-swarm-multiplexer)
-[![Zoth Studio Ready](https://img.shields.io/badge/Zoth%20Studio-God%20Mode%20Active-D4AF37?style=flat)](https://zoth.nullai.tech/tools/zoth-swarm-multiplexer)
+[![Solana Tip](https://img.shields.io/badge/Solana-Tip%20Wallet-14F195?style=flat&logo=solana)](https://zoth.tech/tools/zoth-swarm-multiplexer)
+[![Zoth Studio Ready](https://img.shields.io/badge/Zoth%20Studio-God%20Mode%20Active-D4AF37?style=flat)](https://zoth.tech/tools/zoth-swarm-multiplexer)
 [![Loopback Port](https://img.shields.io/badge/Port-8141%20%2F%208989-38BDF8?style=flat)](http://127.0.0.1:8141)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0%20runtime%20deps-brightgreen.svg)](pyproject.toml)
 [![MCP Server](https://img.shields.io/badge/MCP-FastMCP%202024--11--05-blueviolet.svg)](mcp_server.py)
@@ -304,7 +304,7 @@ flowchart LR
 | Surface | Endpoint / Binary | Capabilities |
 | :--- | :--- | :--- |
 | **Standalone Workstation** | `http://127.0.0.1:8141` | 100% Free & Open-Access Web Deck, live `/health` & REST telemetry |
-| **Zoth Studio v2 Route** | `http://127.0.0.1:3000/tools/zoth-swarm-multiplexer` | Interactive God-Mode component inside Zoth Studio (`https://zoth.nullai.tech`) |
+| **Zoth Studio v2 Route** | `http://127.0.0.1:3000/tools/zoth-swarm-multiplexer` | Interactive God-Mode component inside Zoth Studio (`https://zoth.tech`) |
 | **ZothOS v3.4 CLI & TUI** | `zoth-swarm-multiplexer` / `zoth-swarm-multiplexer-tui` | Global binary in `/usr/local/bin/` with Unicode `U+2800` Braille TUI & `--json` output |
 | **ZothOS-Lite Web Desktop** | `http://127.0.0.1:8145` | Browser-native KDE-style window manager & terminal launcher |
 | **Zoth Obsidian Tracker** | `http://127.0.0.1:8151` | Interactive Obsidian Second Brain vault explorer (`~/Documents/Obsidian Vault/Studio/Tools/Studio zoth-swarm-multiplexer.md`) |

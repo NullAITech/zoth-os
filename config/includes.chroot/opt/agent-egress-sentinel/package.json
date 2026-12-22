@@ -3,7 +3,7 @@
   "version": "2.6.0",
   "description": "Zero-dependency network traffic sniffer, domain classifier, SSRF guard, and egress radar for AI agents and LLM runtimes.",
   "main": "public/radar_engine.js",
-  "homepage": "https://zoth.nullai.tech/tools/agent-egress-sentinel",
+  "homepage": "https://zoth.tech/tools/agent-egress-sentinel",
   "repository": {
     "type": "git",
     "url": "https://github.com/1nc0gn30/agent-egress-sentinel.git"

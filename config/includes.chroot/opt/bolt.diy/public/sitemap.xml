@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://webgen.nullai.tech/</loc>
+    <loc>https://zoth.tech/tools/zoth-webgen/</loc>
     <lastmod>2026-10-06T17:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://webgen.nullai.tech/terms</loc>
+    <loc>https://zoth.tech/tools/zoth-webgen/terms</loc>
     <lastmod>2026-10-06T17:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://webgen.nullai.tech/privacy</loc>
+    <loc>https://zoth.tech/tools/zoth-webgen/privacy</loc>
     <lastmod>2026-10-06T17:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://webgen.nullai.tech/support</loc>
+    <loc>https://zoth.tech/tools/zoth-webgen/support</loc>
     <lastmod>2026-10-06T17:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

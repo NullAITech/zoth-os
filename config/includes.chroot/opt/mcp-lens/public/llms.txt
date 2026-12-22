@@ -3,7 +3,7 @@
 > Zero-dependency Python 3.10+ Model Context Protocol (MCP) stdio/SSE traffic sniffer, BPE token-weight schema auditor, JSON Schema minifier, Dual-Theme Web Cockpit (`127.0.0.1:8109`), and real stdio JSON-RPC 2.0 MCP server.
 
 - Canonical Web URL: https://mcp-lens.nullai.tech/
-- Zoth Studio v2 Route: https://zoth.nullai.tech/tools/mcp-lens
+- Zoth Studio v2 Route: https://zoth.tech/tools/mcp-lens
 - Source Repository: https://github.com/1nc0gn30/mcp-lens
 - Platform: https://nullai.tech
 - Attribution: Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform

@@ -6,7 +6,7 @@
 
 Zero-dependency Python 3.10+ toolkit and dual-theme loopback browser workstation for Gelato print-on-demand operations: a 7-product reference catalog with Gelato Order API v4 `product_uid`s, a 10-hub local production shipping engine (`US, CA, UK/GB, DE, FR, IT, ES, NL, AU, JP`), an FX-safe multi-currency (`USD, EUR, GBP, CAD, AUD, JPY`) margin calculator, a 300-DPI artwork & bleed auditor, an SSRF-guarded Order API v4 draft payload builder, a hardened loopback HTTP workstation (`127.0.0.1:8116`), and a 6-tool JSON-RPC 2.0 stdio MCP server.
 
-- Zoth Studio v2 route: `https://zoth.nullai.tech/tools/gelato-connector` (`http://127.0.0.1:3000/tools/gelato-connector`)
+- Zoth Studio v2 route: `https://zoth.tech/tools/gelato-connector` (`http://127.0.0.1:3000/tools/gelato-connector`)
 - Local workstation: `http://127.0.0.1:8116`
 - Runtime dependencies: none (100% Python Standard Library)
 - License: MIT

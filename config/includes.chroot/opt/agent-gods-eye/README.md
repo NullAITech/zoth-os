@@ -5,7 +5,7 @@
 Zero-dependency Shodan OSINT reconnaissance engine, dual-theme 3D planetary attack-surface radar, host exposure scorer, SQLite telemetry daemon, live TUI, and stdio JSON-RPC 2.0 MCP server.
 
 - **Local Workstation**: `http://127.0.0.1:8112`
-- **Zoth Studio v2 Dossier**: [https://zoth.nullai.tech/tools/agent-gods-eye](https://zoth.nullai.tech/tools/agent-gods-eye)
+- **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/agent-gods-eye](https://zoth.tech/tools/agent-gods-eye)
 - **Repository**: [https://github.com/1nc0gn30/agent-gods-eye](https://github.com/1nc0gn30/agent-gods-eye)
 
 ## What It Does

@@ -56,14 +56,14 @@ test('public/robots.txt allows all frontier crawlers and declares sitemap', () =
     assert.ok(robots.includes(`User-agent: ${bot}`), `robots.txt missing ${bot}`);
   }
   assert.ok(robots.includes('Allow: /'));
-  assert.match(robots, /Sitemap:\s+https:\/\/zothos-lite\.nullai\.tech\/sitemap\.xml/);
+  assert.match(robots, /Sitemap:\s+https:\/\/zoth\.tech\/sitemap\.xml/);
 });
 
 test('public/sitemap.xml is well-formed with canonical URLs and lastmod', () => {
   const sitemap = fs.readFileSync(path.join(ROOT, 'public', 'sitemap.xml'), 'utf8');
   assert.ok(sitemap.includes('<?xml version="1.0"'));
   assert.ok(sitemap.includes('<urlset'));
-  assert.ok(sitemap.includes('<loc>https://zothos-lite.nullai.tech/</loc>'));
+  assert.ok(sitemap.includes('<loc>https://zoth.tech/</loc>'));
   assert.match(sitemap, /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
 });
 
@@ -125,7 +125,7 @@ test('fleet baseline: loopback-only CORS, no wildcard, no XFO in server.js', () 
 
 test('netlify.toml ships frame-ancestors CSP for the canonical host', () => {
   const toml = fs.readFileSync(path.join(ROOT, 'netlify.toml'), 'utf8');
-  assert.match(toml, /Content-Security-Policy\s*=\s*"frame-ancestors 'self' https:\/\/zothos-lite\.nullai\.tech/);
+  assert.match(toml, /Content-Security-Policy\s*=\s*"frame-ancestors 'self' https:\/\/zoth\.tech/);
 });
 
 test('public/app.js escapes untrusted interpolation (model/provider/filter/file slots)', () => {

@@ -8,7 +8,7 @@ Deterministic static site compiler and local trade offer page publisher generati
 
 - **Version**: `2.6.0`
 - **Local Workstation Port**: `127.0.0.1:8087` (on-demand)
-- **Zoth Studio Route**: [https://zoth.nullai.tech/tools/city-desk](https://zoth.nullai.tech/tools/city-desk)
+- **Zoth Studio Route**: [https://zoth.tech/tools/city-desk](https://zoth.tech/tools/city-desk)
 - **Author**: Neal Frazier Tech ([@1nc0gn30](https://github.com/1nc0gn30)) • [NullAI Platform](https://nullai.tech)
 
 ## What It Does

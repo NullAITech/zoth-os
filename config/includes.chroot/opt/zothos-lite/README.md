@@ -15,8 +15,8 @@ Amnesic Debian 13 Live builder, ZothNet ephemeral privacy enclave, CLI/TUI suite
 | :---: | :--- | :---: | :--- |
 | 58 curated / 9 providers (`bin/zoth-lite-models`) | RAM Ed25519/X25519 `.zoth` · 3/5-hop Sphinx + chaff | `http://127.0.0.1:8145` (`server.js`, `PORT`, default `8145`) | `toram noswap`, zero host-disk mounts |
 
-- **Web Desktop & Live Spec**: [https://zothos-lite.nullai.tech](https://zothos-lite.nullai.tech)
-- **Zoth Studio v2 Dossier**: [https://zoth.nullai.tech/tools/zothos-lite](https://zoth.nullai.tech/tools/zothos-lite)
+- **Web Desktop & Live Spec**: [https://zoth.tech/lite](https://zoth.tech/lite)
+- **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/zothos-lite](https://zoth.tech/tools/zothos-lite)
 - **Support Development**: [https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 
 ---
@@ -139,7 +139,7 @@ Configure `zoth-cot-mcp` in Claude Desktop, Cursor, or Hermes Agent:
 
 ## ZothOS & Zoth Studio Integration
 
-- **Zoth Studio v2**: indexed as `zothos-lite` at [https://zoth.nullai.tech/tools/zothos-lite](https://zoth.nullai.tech/tools/zothos-lite) (`http://127.0.0.1:3000/tools/zothos-lite`).
+- **Zoth Studio v2**: indexed as `zothos-lite` at [https://zoth.tech/tools/zothos-lite](https://zoth.tech/tools/zothos-lite) (`http://127.0.0.1:3000/tools/zothos-lite`).
 - **ZothOS v3.4.0 CLI**: pre-linked in `/usr/local/bin/zothos-lite` and `/usr/local/bin/zothos-lite-tui`.
 
 ---

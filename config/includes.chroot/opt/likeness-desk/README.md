@@ -10,7 +10,7 @@
 [![Runtime](https://img.shields.io/badge/Runtime-Node.js%20%2B%20Python%20GPU%20Workers-0F766E?style=flat-square)](#quickstart)
 [![Privacy](https://img.shields.io/badge/Biometrics-Gitignored%20Local%20Only-B45309?style=flat-square)](#security--privacy-model)
 [![License](https://img.shields.io/badge/License-MIT%20Open%20Access-7A5600?style=flat-square)](LICENSE)
-[![Zoth Studio](https://img.shields.io/badge/Zoth%20Studio-Dossier-334155?style=flat-square)](https://zoth.nullai.tech/tools/likeness-desk)
+[![Zoth Studio](https://img.shields.io/badge/Zoth%20Studio-Dossier-334155?style=flat-square)](https://zoth.tech/tools/likeness-desk)
 
 ---
 

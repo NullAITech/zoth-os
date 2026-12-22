@@ -5,7 +5,7 @@
 <br />
 
 <div align="center">
-  <a href="https://zoth.nullai.tech/tools/anderson-security-sentinel"><img src="https://img.shields.io/badge/Zoth_Studio_v2-Dossier-D4AF37?style=for-the-badge" alt="Zoth Studio v2 Dossier" /></a>
+  <a href="https://zoth.tech/tools/anderson-security-sentinel"><img src="https://img.shields.io/badge/Zoth_Studio_v2-Dossier-D4AF37?style=for-the-badge" alt="Zoth Studio v2 Dossier" /></a>
   <a href="http://127.0.0.1:8103"><img src="https://img.shields.io/badge/Local_Daemon-127.0.0.1:8103-00FF88?style=for-the-badge" alt="Loopback Port 8103" /></a>
   <a href="https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X"><img src="https://img.shields.io/badge/Support-Buy_Us_a_Coffee-FFDD00?style=for-the-badge" alt="Buy Us a Coffee" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License" /></a>
@@ -25,7 +25,7 @@ Local loopback biometric workstation perimeter daemon (`127.0.0.1:8103`) combini
 | **Execution Type** | `local-daemon` (`127.0.0.1:8103`) |
 | **Loopback Workstation** | `http://127.0.0.1:8103` (`python3 server.py --host 127.0.0.1 --port 8103`) |
 | **Offline OpenAPI Docs** | `http://127.0.0.1:8103/docs` (zero CDN egress) |
-| **Zoth Studio v2 Dossier** | [`https://zoth.nullai.tech/tools/anderson-security-sentinel`](https://zoth.nullai.tech/tools/anderson-security-sentinel) (`http://127.0.0.1:3000/tools/anderson-security-sentinel`) |
+| **Zoth Studio v2 Dossier** | [`https://zoth.tech/tools/anderson-security-sentinel`](https://zoth.tech/tools/anderson-security-sentinel) (`http://127.0.0.1:3000/tools/anderson-security-sentinel`) |
 | **ZothOS CLI & Live TUI** | `anderson-security-sentinel` (aliases `anderson-sentinel`, `anderson`) & `anderson-security-sentinel-tui` |
 | **Stdio MCP Server** | `anderson-security-sentinel mcp` (`sentinel_status`, `sentinel_scan_rf`, `sentinel_perimeter`, `sentinel_dossier`) |
 | **Biometric Pipeline** | OpenCV ONNX `YuNet` (5-point landmarks) + `SFace` (128-D cosine similarity `>= 0.363`) |

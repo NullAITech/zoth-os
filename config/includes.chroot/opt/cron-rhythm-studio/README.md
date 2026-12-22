@@ -6,7 +6,7 @@
 
 **Zero-dependency Python 3.9+ stdlib & in-browser POSIX/Quartz cron AST parser, natural-language humanizer, interactive 24x7 weekly rhythm heatmap, multi-job thundering-herd optimizer, Daylight Saving Time (DST) anomaly auditor, cross-dialect transpiler, Unicode Braille TUI, and 12-tool MCP server.**
 
-- **Zoth Studio v2 Dossier**: [https://zoth.nullai.tech/tools/cron-rhythm-studio](https://zoth.nullai.tech/tools/cron-rhythm-studio)
+- **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/cron-rhythm-studio](https://zoth.tech/tools/cron-rhythm-studio)
 - **Default Loopback Endpoint**: `http://127.0.0.1:5174` (on-demand loopback daemon)
 - **Runtime Dependencies**: Zero external Python runtime packages (100% Python `stdlib`) and zero external CDN/font egress
 - **License**: MIT (100% free and open-access)

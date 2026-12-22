@@ -1,6 +1,6 @@
 # PixelCast
 
-[![Zoth Studio v2](https://img.shields.io/badge/Zoth_Studio_v2-Dossier-D4AF37?style=for-the-badge)](https://zoth.nullai.tech/tools/pixel-cast)
+[![Zoth Studio v2](https://img.shields.io/badge/Zoth_Studio_v2-Dossier-D4AF37?style=for-the-badge)](https://zoth.tech/tools/pixel-cast)
 [![Workstation](https://img.shields.io/badge/Workstation-127.0.0.1:8148-38BDF8?style=for-the-badge)](http://127.0.0.1:8148)
 [![Scrcpy](https://img.shields.io/badge/scrcpy-3.x-10B981?style=for-the-badge)](https://github.com/Genymobile/scrcpy)
 [![Support](https://img.shields.io/badge/Support-Buy_Us_a_Coffee-FFDD00?style=for-the-badge)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
@@ -16,7 +16,7 @@ Low-latency Google Pixel wireless ADB bridge, `scrcpy 3.x` desktop mirroring orc
 | **Category** | `Hardware & OS` |
 | **Loopback Workstation** | `http://127.0.0.1:8148` (`python3 server.py --host 127.0.0.1 --port 8148`) |
 | **Tailscale Companion** | `http://<tailscale-ip>:8148/mobile` |
-| **Zoth Studio v2 Dossier** | [`https://zoth.nullai.tech/tools/pixel-cast`](https://zoth.nullai.tech/tools/pixel-cast) (`http://127.0.0.1:3000/tools/pixel-cast`) |
+| **Zoth Studio v2 Dossier** | [`https://zoth.tech/tools/pixel-cast`](https://zoth.tech/tools/pixel-cast) (`http://127.0.0.1:3000/tools/pixel-cast`) |
 | **ZothOS v3.4.0 CLI** | `pixel-cast` (`bin/pixel-cast`) and `pixel-cast-tui` (`bin/pixel-cast-tui`) |
 | **Video & Audio Engine** | `scrcpy 3.x` (H.264 video + Opus `--audio-codec=opus --audio-dup`) |
 | **License** | MIT — 100% Free & Open-Source |

@@ -5,7 +5,7 @@
 <br />
 
 <div align="center">
-  <a href="https://zoth.nullai.tech/tools/storefront-catalog"><img src="https://img.shields.io/badge/Zoth_Studio_v2-Workspace-D4AF37?style=for-the-badge&logo=sparkles&logoColor=black" alt="Zoth Studio Workspace" /></a>
+  <a href="https://zoth.tech/tools/storefront-catalog"><img src="https://img.shields.io/badge/Zoth_Studio_v2-Workspace-D4AF37?style=for-the-badge&logo=sparkles&logoColor=black" alt="Zoth Studio Workspace" /></a>
   <a href="http://127.0.0.1:8143"><img src="https://img.shields.io/badge/Daemon-Port_:8143-38BDF8?style=for-the-badge&logo=linux&logoColor=black" alt="Port :8143" /></a>
   <a href="https://nullai.tech"><img src="https://img.shields.io/badge/Access-100%25_Free_&_Open-10B981?style=for-the-badge&logo=shield&logoColor=black" alt="100% Free" /></a>
 </div>
@@ -18,7 +18,7 @@
 
 ## 🏛️ Architectural Overview
 
-**Storefront Catalog** is an official sovereign tool in the **[Zoth Studio v2](https://zoth.nullai.tech)** (72-Tool Matrix) and **[ZothOS Linux 3.3](https://zothos.nullai.tech)** ecosystem, engineered by **1nc0gn30 • NullAI ([@1nc0gn30](https://github.com/1nc0gn30))**.
+**Storefront Catalog** is an official sovereign tool in the **[Zoth Studio v2](https://zoth.tech)** (72-Tool Matrix) and **[ZothOS Linux 3.3](https://zoth.tech/os)** ecosystem, engineered by **1nc0gn30 • NullAI ([@1nc0gn30](https://github.com/1nc0gn30))**.
 
 | Property | Specification |
 | :--- | :--- |
@@ -77,7 +77,7 @@ If you appreciate the sovereign architecture of YourDigitalSpace, consider suppo
 ---
 
 <div align="center">
-  <sub>Engineered by <b>1nc0gn30 • NullAI</b> (<a href="https://github.com/1nc0gn30">@1nc0gn30</a>) &bull; <a href="https://nullai.tech">NullAI Platform</a> &bull; <a href="https://zoth.nullai.tech">Zoth Studio v2</a></sub>
+  <sub>Engineered by <b>1nc0gn30 • NullAI</b> (<a href="https://github.com/1nc0gn30">@1nc0gn30</a>) &bull; <a href="https://nullai.tech">NullAI Platform</a> &bull; <a href="https://zoth.tech">Zoth Studio v2</a></sub>
 </div>
 
 ---
@@ -120,7 +120,7 @@ flowchart LR
 | Surface | Endpoint / Binary | Capabilities |
 | :--- | :--- | :--- |
 | **Standalone Workstation** | `http://127.0.0.1:3000` | 100% Free & Open-Access Web Deck, live `/health` & REST telemetry |
-| **Zoth Studio v2 Route** | `http://127.0.0.1:3000/tools/storefront-catalog` | Interactive God-Mode component inside Zoth Studio (`https://zoth.nullai.tech`) |
+| **Zoth Studio v2 Route** | `http://127.0.0.1:3000/tools/storefront-catalog` | Interactive God-Mode component inside Zoth Studio (`https://zoth.tech`) |
 | **ZothOS v3.4 CLI & TUI** | `storefront-catalog` / `storefront-catalog-tui` | Global binary in `/usr/local/bin/` with Unicode `U+2800` Braille TUI & `--json` output |
 | **ZothOS-Lite Web Desktop** | `http://127.0.0.1:8145` | Browser-native KDE-style window manager & terminal launcher |
 | **Zoth Obsidian Tracker** | `http://127.0.0.1:8151` | Interactive Obsidian Second Brain vault explorer (`~/Documents/Obsidian Vault/Studio/Tools/Studio storefront-catalog.md`) |

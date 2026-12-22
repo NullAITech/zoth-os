@@ -4,7 +4,7 @@
   "description": "Local AI video double and voice/lip-sync workstation (Node.js :9395 coordinator + Chatterbox Turbo CPU :9396 + Wav2Lip CUDA :9397).",
   "license": "MIT",
   "author": "Neal Frazier Tech (@1nc0gn30) <contact@nullai.tech>",
-  "homepage": "https://zoth.nullai.tech/tools/likeness-desk",
+  "homepage": "https://zoth.tech/tools/likeness-desk",
   "repository": {
     "type": "git",
     "url": "https://github.com/1nc0gn30/likeness-desk.git"

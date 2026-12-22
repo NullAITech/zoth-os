@@ -6,7 +6,7 @@
 
 HexStrike (`NullAI-HexStrike-AI-Terminal`) is a local-first defensive and red-team security workstation: a 156-tool command synthesizer, bounded loopback TCP socket probe, live/offline HTTP security header auditor, Shannon byte entropy analyzer, local static repository auditor, and 8-tool Model Context Protocol (MCP) JSON-RPC 2.0 `stdio` server running on `127.0.0.1:8138`.
 
-- **Zoth Studio v2 Dossier**: [https://zoth.nullai.tech/tools/hexstrike-arsenal](https://zoth.nullai.tech/tools/hexstrike-arsenal)
+- **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/hexstrike-arsenal](https://zoth.tech/tools/hexstrike-arsenal)
 - **Standalone Loopback Daemon (On-Demand)**: `http://127.0.0.1:8138`
 - **Support Development**: [Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) · Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`
 

@@ -14,7 +14,7 @@
 [![Tests](https://img.shields.io/badge/Pytest-167%20Passed-15803D?style=flat-square)](#building--verifying-the-iso)
 [![License: MIT](https://img.shields.io/badge/License-MIT-101828?style=flat-square)](LICENSE)
 
-[Website](https://zothos.nullai.tech) &nbsp;&middot;&nbsp; [ISO Releases](https://github.com/NullAITech/zoth-os/releases) &nbsp;&middot;&nbsp; [Zoth Studio](https://zoth.nullai.tech) &nbsp;&middot;&nbsp; [Verify Signatures](docs/VERIFYING.md) &nbsp;&middot;&nbsp; [Security Scope](SECURITY.md)
+[Website](https://zoth.tech/os) &nbsp;&middot;&nbsp; [ISO Releases](https://github.com/NullAITech/zoth-os/releases) &nbsp;&middot;&nbsp; [Zoth Studio](https://zoth.tech) &nbsp;&middot;&nbsp; [Verify Signatures](docs/VERIFYING.md) &nbsp;&middot;&nbsp; [Security Scope](SECURITY.md)
 
 </div>
 

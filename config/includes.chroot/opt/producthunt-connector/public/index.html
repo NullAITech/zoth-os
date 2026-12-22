@@ -7,15 +7,15 @@
   <meta name="description" content="Zero-dependency Product Hunt GraphQL v2 connector &amp; localhost cockpit (:8139) that diffs live listing URLs, tracks votes/ranks/comments, and generates official badges. 100% free &amp; open-access." />
   <meta property="og:title" content="Zoth PH · Product Hunt Connector — Sovereign Launch Telemetry" />
   <meta property="og:description" content="Zero-dependency Product Hunt GraphQL v2 connector &amp; localhost cockpit (:8139) for URL drift detection, vote/comment tracking, and badge generation." />
-  <meta property="og:url" content="https://zoth.nullai.tech/tools/producthunt-connector" />
+  <meta property="og:url" content="https://zoth.tech/tools/producthunt-connector" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://zoth.nullai.tech/og-image.png" />
+  <meta property="og:image" content="https://zoth.tech/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@1nc0gn30" />
   <meta name="twitter:creator" content="@1nc0gn30" />
   <meta name="twitter:title" content="Zoth PH · Product Hunt Connector" />
   <meta name="twitter:description" content="Zero-dependency Product Hunt GraphQL v2 connector &amp; localhost cockpit (:8139)." />
-  <meta name="twitter:image" content="https://zoth.nullai.tech/og-image.png" />
+  <meta name="twitter:image" content="https://zoth.tech/og-image.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -23,7 +23,7 @@
       {
         "@type": ["WebApplication", "SoftwareApplication"],
         "name": "Product Hunt Connector (zoth-ph)",
-        "url": "https://zoth.nullai.tech/tools/producthunt-connector",
+        "url": "https://zoth.tech/tools/producthunt-connector",
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Linux, macOS, Windows, Web",
         "description": "Local ZothOS cockpit and GraphQL v2 client that diffs Product Hunt listings against canonical website and GitHub release URLs, tracks votes and comments, and renders official badges.",
@@ -204,7 +204,7 @@
           row("auth state", "offline desired-state mode (run `zoth-ph login` or click Simulate URL Drift Audit)", "ok"),
           row("target slug", d.slug || "zothos", "ok"),
           row("product / post id", `${d.product_id || 1333989} / ${d.post_id || 1276873}`),
-          row("desired website", d.desired_website || "https://zothos.nullai.tech", "ok"),
+          row("desired website", d.desired_website || "https://zoth.tech/os", "ok"),
           row("desired github release", d.desired_github || "https://github.com/NullAITech/zoth-os/releases/tag/v3.2.0", "ok"),
           row("desired github repo", d.desired_github_repo || "https://github.com/NullAITech/zoth-os", "ok"),
           row("maker dashboard", d.dashboard_hint || "https://www.producthunt.com/products/zothos"),
@@ -259,11 +259,11 @@
         row("reviews", "4 (5.0 ★)", "ok"),
         row("week rank", "#4 Developer Tools", "ok"),
         row("website live", "https://github.com/NullAITech/zoth-os?ref=producthunt (DRIFT DETECTED)", "bad"),
-        row("website desired", "https://zothos.nullai.tech", "ok"),
+        row("website desired", "https://zoth.tech/os", "ok"),
         row("github live", "https://github.com/NullAITech/zoth-os (MISSING RELEASE TAG)", "bad"),
         row("github desired", "https://github.com/NullAITech/zoth-os/releases/tag/v3.2.0", "ok"),
         row("api can patch URLs", "no — dashboard only"),
-        row("website action", "Open https://www.producthunt.com/products/zothos → Edit Product → Set Website URL to https://zothos.nullai.tech", "bad"),
+        row("website action", "Open https://www.producthunt.com/products/zothos → Edit Product → Set Website URL to https://zoth.tech/os", "bad"),
         row("github action", "Open Maker Dashboard → Links → Add GitHub Release link https://github.com/NullAITech/zoth-os/releases/tag/v3.2.0", "bad")
       ].join("");
       comments.innerHTML = [

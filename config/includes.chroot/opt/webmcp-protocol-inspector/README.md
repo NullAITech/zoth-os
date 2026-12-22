@@ -2,7 +2,7 @@
 
 > Sovereign in-browser and local daemon Model Context Protocol (MCP) JSON-RPC 2.0 inspector, tool schema dispatcher, token meter, and schema security firewall.
 
-[![100% Free & Open Access](https://img.shields.io/badge/Access-100%25%20Free%20%26%20Open-emerald?style=flat-square)](https://zoth.nullai.tech)
+[![100% Free & Open Access](https://img.shields.io/badge/Access-100%25%20Free%20%26%20Open-emerald?style=flat-square)](https://zoth.tech)
 [![ZothOS Installed](https://img.shields.io/badge/ZothOS-Ready%20%26%20Hardened-D4AF37?style=flat-square)](/usr/local/bin/webmcp-protocol-inspector)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 
@@ -101,7 +101,7 @@ flowchart LR
 | Surface | Endpoint / Binary | Capabilities |
 | :--- | :--- | :--- |
 | **Standalone Workstation** | `http://127.0.0.1:3000` | 100% Free & Open-Access Web Deck, live `/health` & REST telemetry |
-| **Zoth Studio v2 Route** | `http://127.0.0.1:3000/tools/webmcp-protocol-inspector` | Interactive God-Mode component inside Zoth Studio (`https://zoth.nullai.tech`) |
+| **Zoth Studio v2 Route** | `http://127.0.0.1:3000/tools/webmcp-protocol-inspector` | Interactive God-Mode component inside Zoth Studio (`https://zoth.tech`) |
 | **ZothOS v3.4 CLI & TUI** | `webmcp-protocol-inspector` / `webmcp-protocol-inspector-tui` | Global binary in `/usr/local/bin/` with Unicode `U+2800` Braille TUI & `--json` output |
 | **ZothOS-Lite Web Desktop** | `http://127.0.0.1:8145` | Browser-native KDE-style window manager & terminal launcher |
 | **Zoth Obsidian Tracker** | `http://127.0.0.1:8151` | Interactive Obsidian Second Brain vault explorer (`~/Documents/Obsidian Vault/Studio/Tools/Studio webmcp-protocol-inspector.md`) |

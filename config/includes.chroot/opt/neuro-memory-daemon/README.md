@@ -113,8 +113,8 @@ gitleaks detect --no-git --source .
 - **Version**: `2.9.0`
 - **License**: `Apache-2.0`
 - **Open Access**: 100% free and open-source with zero paywalls or locked tools.
-- **Zoth Studio Route**: [https://zoth.nullai.tech/tools/neuro-memory-daemon](https://zoth.nullai.tech/tools/neuro-memory-daemon)
+- **Zoth Studio Route**: [https://zoth.tech/tools/neuro-memory-daemon](https://zoth.tech/tools/neuro-memory-daemon)
 - **Buy Us a Coffee (Stripe)**: [https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - **Solana Tip Address**: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` (`solana:GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`)
 
-Engineered by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30) · [https://github.com/1nc0gn30/neuro-memory-daemon](https://github.com/1nc0gn30/neuro-memory-daemon)) · [NullAI Platform](https://nullai.tech) · [Zoth Studio](https://zoth.nullai.tech)
+Engineered by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30) · [https://github.com/1nc0gn30/neuro-memory-daemon](https://github.com/1nc0gn30/neuro-memory-daemon)) · [NullAI Platform](https://nullai.tech) · [Zoth Studio](https://zoth.tech)

@@ -3,7 +3,7 @@
 > Ultra-lightweight amnesic RAM-only Linux operating system (`toram noswap`) designed strictly in Paper Ivory (`#F7F7F4`) and Pure Black Ink (`#000000`) with 2px solid borders, Ordered Bayer 8x8 dither, and Unicode `U+2800` Braille. Pre-configured with ZothNet Tor-grade volatile RAM Ed25519/X25519 `.zoth` ephemeral identity rotation (`zoth-lite-net`) over 3/5-hop Sphinx routing + cover-traffic chaff, dual-boot `/mnt/zoth-dev` sandbox readiness telemetry, 58 curated AI models across 9 cloud, CLI, and LAN providers, volatile RAM key isolation, first-boot onboarding (`zoth-lite-welcome`), and intentional external USB/NVMe & cloud persistence (`zoth-lite-storage`).
 
 ## Core OS Specifications
-- **Canonical Website**: https://zothos-lite.nullai.tech
+- **Canonical Website**: https://zoth.tech/lite
 - **Source & ISO Builder**: https://github.com/1nc0gn30/zothos-lite | https://github.com/NullAITech/zothos-lite
 - **OS Base & Kernel**: Debian 13 Trixie Live · Linux 6.12 amd64 (`boot=live components toram noswap slab_nomerge init_on_free=1`)
 - **Design System**: Tails-style Amnesic Monotone (`#F7F7F4` Paper Ivory, `#000000` Black Ink, `SWCursor` X11 hardware-agnostic visibility, Unicode `U+2800` Braille TUI)
@@ -35,8 +35,8 @@ Bearer keys are stored strictly in volatile RAM (`/run/user/$UID/zoth-keys.env` 
 - `zothos-lite-tui`: Monotone Unicode `U+2800` Braille telemetry terminal
 
 ## Sovereign Ecosystem Cross-Links
-- Full ZothOS v3.4.0 (23 Loopback Daemons · 163 MCP Servers): https://zothos.nullai.tech
-- Zoth Studio v2 (77 Free Open-Access Tools: 55 Web + 22 CLI · 74 Public GitHub Repos): https://zoth.nullai.tech
+- Full ZothOS v3.4.0 (23 Loopback Daemons · 163 MCP Servers): https://zoth.tech/os
+- Zoth Studio v2 (77 Free Open-Access Tools: 55 Web + 22 CLI · 74 Public GitHub Repos): https://zoth.tech
 - Zoth Civilization v3.0 (23 Pantheon Agents & 22-Key Sanctuary): https://zoth-civilization.netlify.app
 - 1nc0gn30 Sovereign Systems Hub: https://1nc0gn30.si
 - NullAI Platform: https://nullai.tech
