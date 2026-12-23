@@ -11,7 +11,7 @@ build_system: "Gradle Kotlin (Wear OS)"
 fdroid_official: "READY"
 fdroid_sovereign: "READY"
 play_store: "READY"
-github: "https://github.com/1nc0gn30/zoth-bot"
+github: "https://github.com/NullAITech/zoth-bot"
 apk_path: "~/Documents/Archives/zoth-bot-wear.apk"
 tags: [android-apk, mobile, wear-os, zothbot, fdroid, play-store]
 ---

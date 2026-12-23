@@ -11,7 +11,7 @@ build_system: "Go PIE .so + AAPT2/D8"
 fdroid_official: "READY"
 fdroid_sovereign: "READY"
 play_store: "DECLARATION"
-github: "https://github.com/1nc0gn30/zothnet"
+github: "https://github.com/NullAITech/zothnet"
 apk_path: "/opt/zothnet/bin/zothnet-arm64.apk"
 tags: [android-apk, mobile, zothnet, fdroid, play-store]
 ---

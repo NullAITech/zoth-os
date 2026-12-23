@@ -7,7 +7,7 @@ version: 2.7.0
 local_port: 8132
 local_url: http://127.0.0.1:8132
 studio_url: http://127.0.0.1:3000/tools/zoth-ascii-magic
-github_url: https://github.com/1nc0gn30/zoth-ascii-magic
+github_url: https://github.com/NullAITech/zoth-ascii-magic
 repo_path: /opt/zoth-ascii-magic
 status: verified
 access: 100% Free & Open Access

@@ -111,7 +111,7 @@
 
 ### 8. zoth-civilization (Zoth Civilization Hub)
 - **Studio Route:** https://zoth.tech/tools/zoth-civilization • **Local Port:** `http://127.0.0.1:9393`
-- **GitHub:** https://github.com/1nc0gn30/zoth-civilization
+- **GitHub:** https://github.com/NullAITech/zoth-civilization
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-civilization --help` & `zoth-civilization-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -120,7 +120,7 @@
 
 ### 9. zoth-relay (Zoth Relay (MCP Agent Bridge))
 - **Studio Route:** https://zoth.tech/tools/zoth-relay • **Local Port:** `http://127.0.0.1:8765`
-- **GitHub:** https://github.com/1nc0gn30/zoth-relay
+- **GitHub:** https://github.com/NullAITech/zoth-relay
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-relay --help` & `zoth-relay-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -129,7 +129,7 @@
 
 ### 10. zela-glasses-guide (Zela Glasses Guide)
 - **Studio Route:** https://zoth.tech/tools/zela-glasses-guide • **Local Port:** `http://127.0.0.1:8144`
-- **GitHub:** https://github.com/1nc0gn30/zela-glasses-guide
+- **GitHub:** https://github.com/NullAITech/zela-glasses-guide
 - **Category:** Swarm & Core
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `zela-glasses-guide --help` & `zela-glasses-guide-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -138,7 +138,7 @@
 
 ### 11. zoth-bot (Zoth Bot Desktop Companion)
 - **Studio Route:** https://zoth.tech/tools/zoth-bot • **Local Port:** `http://127.0.0.1:8146`
-- **GitHub:** https://github.com/1nc0gn30/zoth-bot
+- **GitHub:** https://github.com/NullAITech/zoth-bot
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-bot --help` & `zoth-bot-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -147,7 +147,7 @@
 
 ### 12. zoth-x-connector (Zoth X Connector)
 - **Studio Route:** https://zoth.tech/tools/zoth-x-connector • **Local Port:** `http://127.0.0.1:8152`
-- **GitHub:** https://github.com/1nc0gn30/zoth-x-connector
+- **GitHub:** https://github.com/NullAITech/zoth-x-connector
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-x-connector --help` & `zoth-x-connector-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -297,7 +297,7 @@
 
 ### 27. yara-sigma-forge (YARA-X & Sigma Threat Rule Forge)
 - **Studio Route:** https://zoth.tech/tools/yara-sigma-forge • **Local Port:** `http://127.0.0.1:8133`
-- **GitHub:** https://github.com/1nc0gn30/yara-sigma-forge
+- **GitHub:** https://github.com/NullAITech/yara-sigma-forge
 - **Category:** Security & Recon
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `yara-sigma-forge --help` & `yara-sigma-forge-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -433,7 +433,7 @@
 
 ### 41. zoth-ascii-magic (Zoth ASCII Magic Studio)
 - **Studio Route:** https://zoth.tech/tools/zoth-ascii-magic • **Local Port:** `http://127.0.0.1:8132`
-- **GitHub:** https://github.com/1nc0gn30/zoth-ascii-magic
+- **GitHub:** https://github.com/NullAITech/zoth-ascii-magic
 - **Category:** Media & 3D
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `zoth-ascii-magic --help` & `zoth-ascii-magic-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -442,7 +442,7 @@
 
 ### 42. reality-shader-forge (Zoth Reality Shader & Theme Forge)
 - **Studio Route:** https://zoth.tech/tools/reality-shader-forge • **Local Port:** `http://127.0.0.1:8134`
-- **GitHub:** https://github.com/1nc0gn30/reality-shader-forge
+- **GitHub:** https://github.com/NullAITech/reality-shader-forge
 - **Category:** Media & 3D
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `reality-shader-forge --help` & `reality-shader-forge-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -451,7 +451,7 @@
 
 ### 43. zoth-scene-foundry (Zoth Scene Foundry)
 - **Studio Route:** https://zoth.tech/tools/zoth-scene-foundry • **Local Port:** `http://127.0.0.1:8823`
-- **GitHub:** https://github.com/1nc0gn30/zoth-scene-foundry
+- **GitHub:** https://github.com/NullAITech/zoth-scene-foundry
 - **Category:** Media & 3D
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `zoth-scene-foundry --help` & `zoth-scene-foundry-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -529,7 +529,7 @@
 
 ### 50. robots-txt-auditor (Robots.txt & AEO Auditor)
 - **Studio Route:** https://zoth.tech/tools/robots-txt-auditor • **Local Port:** `http://127.0.0.1:8086`
-- **GitHub:** https://github.com/1nc0gn30/robots-txt-auditor
+- **GitHub:** https://github.com/NullAITech/robots-txt-auditor
 - **Category:** Growth & SEO
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `robots-txt-auditor --help` & `robots-txt-auditor-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -639,7 +639,7 @@
 
 ### 60. shodan-surface-sentinel (Shodan Attack Surface Sentinel)
 - **Studio Route:** https://zoth.tech/tools/shodan-surface-sentinel • **Local Port:** `http://127.0.0.1:8130`
-- **GitHub:** https://github.com/1nc0gn30/shodan-surface-sentinel
+- **GitHub:** https://github.com/NullAITech/shodan-surface-sentinel
 - **Category:** Security & Enclave
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `shodan-surface-sentinel --help` & `shodan-surface-sentinel-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -657,7 +657,7 @@
 
 ### 62. zoth-bounty (Zoth Bounty Research Hub)
 - **Studio Route:** https://zoth.tech/tools/zoth-bounty • **Local Port:** `http://127.0.0.1:9494`
-- **GitHub:** https://github.com/1nc0gn30/zoth-bounty
+- **GitHub:** https://github.com/NullAITech/zoth-bounty
 - **Category:** Security & Enclave
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-bounty --help` & `zoth-bounty-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -680,7 +680,7 @@
 
 ### 64. storefront-catalog (YourDigitalSpace POD Showcase)
 - **Studio Route:** https://zoth.tech/tools/storefront-catalog • **Local Port:** `http://127.0.0.1:8143`
-- **GitHub:** https://github.com/1nc0gn30/storefront-catalog
+- **GitHub:** https://github.com/NullAITech/storefront-catalog
 - **Category:** Commerce & POD
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `storefront-catalog --help` & `storefront-catalog-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -689,7 +689,7 @@
 
 ### 65. producthunt-connector (Product Hunt Connector (zoth-ph))
 - **Studio Route:** https://zoth.tech/tools/producthunt-connector • **Local Port:** `http://127.0.0.1:8139`
-- **GitHub:** https://github.com/1nc0gn30/producthunt-connector
+- **GitHub:** https://github.com/NullAITech/producthunt-connector
 - **Category:** Commerce & POD
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `producthunt-connector --help` & `producthunt-connector-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -712,7 +712,7 @@
 
 ### 67. shopify-connector (Shopify Connector)
 - **Studio Route:** https://zoth.tech/tools/shopify-connector • **Local Port:** `http://127.0.0.1:8113`
-- **GitHub:** https://github.com/1nc0gn30/shopify-connector
+- **GitHub:** https://github.com/NullAITech/shopify-connector
 - **Category:** Commerce & MCP
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `shopify-connector --help` & `shopify-connector-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -721,7 +721,7 @@
 
 ### 68. printify-connector (Printify Connector)
 - **Studio Route:** https://zoth.tech/tools/printify-connector • **Local Port:** `http://127.0.0.1:8115`
-- **GitHub:** https://github.com/1nc0gn30/printify-connector
+- **GitHub:** https://github.com/NullAITech/printify-connector
 - **Category:** Commerce & MCP
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `printify-connector --help` & `printify-connector-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -858,7 +858,7 @@
 
 ### 82. zoth-obsidian-tracker (Zoth Obsidian Tracker)
 - **Studio Route:** https://zoth.tech/tools/zoth-obsidian-tracker • **Local Port:** `http://127.0.0.1:8151`
-- **GitHub:** https://github.com/1nc0gn30/zoth-obsidian-tracker
+- **GitHub:** https://github.com/NullAITech/zoth-obsidian-tracker
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-obsidian-tracker --status` & `zoth-obsidian-tracker-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -876,7 +876,7 @@
 
 ### 84. zoth-bot-os (Zoth Bot OS)
 - **Studio Route:** https://zoth.tech/tools/zoth-bot-os • **Local Port:** `http://127.0.0.1:8190`
-- **GitHub:** https://github.com/1nc0gn30/zoth-bot-os
+- **GitHub:** https://github.com/NullAITech/zoth-bot-os
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-bot-os --help`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)

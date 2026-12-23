@@ -7,7 +7,7 @@ version: 1.0.0
 local_port: 9494
 local_url: http://127.0.0.1:9494
 studio_url: http://127.0.0.1:3000/tools/zoth-bounty
-github_url: https://github.com/1nc0gn30/zoth-bounty
+github_url: https://github.com/NullAITech/zoth-bounty
 repo_path: /opt/zoth-bounty
 status: verified
 access: 100% Free & Open Access

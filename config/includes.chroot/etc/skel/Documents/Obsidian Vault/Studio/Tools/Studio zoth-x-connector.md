@@ -7,7 +7,7 @@ version: 1.0.0
 local_port: 8152
 local_url: http://127.0.0.1:8152
 studio_url: http://127.0.0.1:3000/tools/zoth-x-connector
-github_url: https://github.com/1nc0gn30/zoth-x-connector
+github_url: https://github.com/NullAITech/zoth-x-connector
 repo_path: /opt/zoth-x-connector
 status: verified
 access: 100% Free & Open Access
@@ -26,7 +26,7 @@ tags:
 
 # Zoth X Connector (`zoth-x-connector`)
 
-> **Sovereign Local X (Twitter) Multi-Account API Controller & Configurator** — Local-first Express/Node workstation on `:8152`, Zoth Vault OAuth 1.0a/2.0 credential configurator (`~/.config/zoth-vault/`), persistent `systemd --user` campaign timer (`x-multi-hub.timer` firing `09,12,15,18,21:00:00`), 4-step screenshot walkthrough & 16s MP4 showreel, and zero-secret GitHub repository (`https://github.com/1nc0gn30/zoth-x-connector`).
+> **Sovereign Local X (Twitter) Multi-Account API Controller & Configurator** — Local-first Express/Node workstation on `:8152`, Zoth Vault OAuth 1.0a/2.0 credential configurator (`~/.config/zoth-vault/`), persistent `systemd --user` campaign timer (`x-multi-hub.timer` firing `09,12,15,18,21:00:00`), 4-step screenshot walkthrough & 16s MP4 showreel, and zero-secret GitHub repository (`https://github.com/NullAITech/zoth-x-connector`).
 > **100% Free & Open-Access** • **Zero Paywalls** • [☕ Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`
 
 ---

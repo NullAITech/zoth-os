@@ -15,7 +15,7 @@ local_port: 8143
 cli_binary: "storefront-catalog"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/storefront-catalog"
+github: "https://github.com/NullAITech/storefront-catalog"
 live_url: "http://127.0.0.1:8143"
 studio_url: "http://127.0.0.1:3000/tools/storefront-catalog"
 braille_archetype: "Tactile Commerce Matrix & Grid"

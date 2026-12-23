@@ -7,7 +7,7 @@ version: 0.5.0
 local_port: 8144
 local_url: http://127.0.0.1:8144
 studio_url: http://127.0.0.1:3000/tools/zela-glasses-guide
-github_url: https://github.com/1nc0gn30/zela-glasses-guide
+github_url: https://github.com/NullAITech/zela-glasses-guide
 repo_path: /opt/zela-glasses-guide
 status: verified
 access: 100% Free & Open Access

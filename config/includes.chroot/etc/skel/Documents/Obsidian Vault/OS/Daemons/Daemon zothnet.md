@@ -19,7 +19,7 @@ Sovereign Darknet Overlay Mesh, Sphinx 1,280-Byte Constant-Size Onion Router, Va
 - **Ports:** `9900` (Embedded Alabaster & Gold Web Workstation) · `42069` (UDP P2P Wire Frame & LAN Beacon)
 - **Health / Status:** `http://127.0.0.1:9900/api/status`
 - **Public Portal:** [https://zoth.tech/net](https://zoth.tech/net) · [https://zml.nullai.tech](https://zml.nullai.tech)
-- **Repo:** `/opt/zothnet` (`https://github.com/1nc0gn30/zothnet`)
+- **Repo:** `/opt/zothnet` (`https://github.com/NullAITech/zothnet`)
 - **Android 17 API 37 PIE APK:** `/opt/zothnet/bin/zothnet-arm64.apk` (Verified on Google Pixel 10 Pro, Moto G 2025, Moto G Stylus)
 
 ## See also
