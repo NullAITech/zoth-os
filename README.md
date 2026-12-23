@@ -182,4 +182,4 @@ zoth-os/
 
 100% free and open-source under the [MIT License](LICENSE). Optional patronage: [Buy Us a Coffee](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X).
 
-Engineered by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30)) &bull; **NullAI Platform** ([nullai.tech](https://nullai.tech)) &bull; Mirrors: [NullAITech/zoth-os](https://github.com/NullAITech/zoth-os) &middot; [1nc0gn30/zoth-os](https://github.com/1nc0gn30/zoth-os).
+Engineered by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30)) &bull; **NullAI Platform** ([nullai.tech](https://nullai.tech)) &bull; Mirrors: [NullAITech/zoth-os](https://github.com/NullAITech/zoth-os) &middot; [1nc0gn30/zoth-os](https://github.com/NullAITech/zoth-os).
