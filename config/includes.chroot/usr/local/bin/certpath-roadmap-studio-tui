@@ -25,7 +25,7 @@ def _resolve_src_path() -> Path:
     candidates = [
         Path("/opt/certpath-roadmap-studio/src"),
         Path(__file__).resolve().parent.parent / "src",
-        Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "certpath-roadmap-studio" / "src",
+        Path((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "certpath-roadmap-studio" / "src",
     ]
     for p in candidates:
         if (p / "certpath_roadmap_studio" / "catalog.py").exists():

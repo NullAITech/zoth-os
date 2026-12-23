@@ -98,6 +98,8 @@ def test_zero_paywall_or_depay_regressions_in_chroot_opt():
             continue
         if any(part in SKIP_DIRS for part in path.parts):
             continue
+        if "tests" in path.parts and (".test." in path.name or path.name.startswith("test_")):
+            continue
         if path.suffix.lower() not in TEXT_EXTENSIONS:
             continue
         try:

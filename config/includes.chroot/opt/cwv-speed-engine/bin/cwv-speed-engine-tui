@@ -28,7 +28,7 @@ def _resolve_root() -> Path:
         candidates.append(Path(os.environ["CWV_SPEED_HOME"]).expanduser())
     candidates.append(Path("/opt/cwv-speed-engine"))
     candidates.append(Path(__file__).resolve().parent.parent)
-    candidates.append(Path(((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "cwv-speed-engine")
+    candidates.append(Path((os.environ.get('ZOTH_DEV_ROOT') or '/mnt/zoth-dev').strip() or '/mnt/zoth-dev') / "cwv-speed-engine")
     for cand in candidates:
         if (cand / "src" / "cwv_speed_engine").is_dir():
             return cand.resolve()
