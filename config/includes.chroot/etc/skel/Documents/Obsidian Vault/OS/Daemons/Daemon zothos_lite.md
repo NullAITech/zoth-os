@@ -18,7 +18,7 @@ ZothOS-Lite v1.1 A100 3D WebGL Lattice Desktop, Multi-Window Compositor & Braill
 - **Name:** `zothos-lite-daemon`
 - **Ports:** `8145`
 - **Health / Telemetry:** `http://127.0.0.1:8145/api/telemetry`
-- **Public Surface:** [https://zothos.nullai.tech](https://zothos.nullai.tech)
+- **Public Surface:** [https://zoth.tech/os](https://zoth.tech/os)
 - **Repo:** `/opt/zothos-lite`
 
 ## See also

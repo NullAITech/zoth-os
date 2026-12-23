@@ -241,7 +241,7 @@ def run_inference(pid: str, model: str, prompt: str, ram_env: dict, offline_only
             if api_key:
                 headers["Authorization"] = f"Bearer {api_key}"
             if pid == "openrouter":
-                headers["HTTP-Referer"] = "https://zothos-lite.nullai.tech"
+                headers["HTTP-Referer"] = "https://zoth.tech/lite"
                 headers["X-Title"] = "ZothOS-Lite v1.2 Amnesic OS"
             payload = {
                 "model": model,

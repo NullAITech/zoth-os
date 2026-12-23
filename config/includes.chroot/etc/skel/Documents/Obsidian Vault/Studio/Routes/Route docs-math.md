@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/docs/math` renders `MathPillarsPage`.
 
 - **Local:** `http://127.0.0.1:3000/docs/math`
-- **Live:** `https://zoth.nullai.tech/docs/math`
+- **Live:** `https://zoth.tech/docs/math`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page MathPillarsPage|MathPillarsPage]]

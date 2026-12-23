@@ -164,8 +164,8 @@ CORE_DESKTOP_APPS: List[Dict[str, Any]] = [
         "cli_bins": ["zoth-studio"],
         "local_port": 3000,
         "local_url": "http://127.0.0.1:3000",
-        "live_url": "https://zoth.nullai.tech",
-        "studio_url": "https://zoth.nullai.tech",
+        "live_url": "https://zoth.tech",
+        "studio_url": "https://zoth.tech",
         "github": "https://github.com/NullAITech/zoth-studio-v2",
         "pull": "zoth-studio",
         "core_app": True,
@@ -220,7 +220,7 @@ CORE_DESKTOP_APPS: List[Dict[str, Any]] = [
         "local_url": "",
         "live_url": "",
         "studio_url": "",
-        "github": "https://github.com/1nc0gn30/zoth-os",
+        "github": "https://github.com/NullAITech/zoth-os",
         "pull": "zoth-ghost --help",
         "core_app": True,
         "desktop_exec": "zoth-ghost",
@@ -238,7 +238,7 @@ CORE_DESKTOP_APPS: List[Dict[str, Any]] = [
         "local_url": "",
         "live_url": "",
         "studio_url": "",
-        "github": "https://github.com/1nc0gn30/zoth-os",
+        "github": "https://github.com/NullAITech/zoth-os",
         "pull": "zoth-sec",
         "core_app": True,
         "desktop_exec": "zoth-sec",
@@ -274,7 +274,7 @@ CORE_DESKTOP_APPS: List[Dict[str, Any]] = [
         "local_url": "",
         "live_url": "",
         "studio_url": "",
-        "github": "https://github.com/1nc0gn30/zoth-os",
+        "github": "https://github.com/NullAITech/zoth-os",
         "pull": "zoth-chrome",
         "core_app": True,
         "desktop_exec": "zoth-chrome",
@@ -292,7 +292,7 @@ CORE_DESKTOP_APPS: List[Dict[str, Any]] = [
         "local_url": "",
         "live_url": "",
         "studio_url": "",
-        "github": "https://github.com/1nc0gn30/zoth-os",
+        "github": "https://github.com/NullAITech/zoth-os",
         "pull": "konsole",
         "core_app": True,
         "desktop_exec": "konsole",
@@ -310,7 +310,7 @@ CORE_DESKTOP_APPS: List[Dict[str, Any]] = [
         "local_url": "",
         "live_url": "",
         "studio_url": "",
-        "github": "https://github.com/1nc0gn30/zoth-os",
+        "github": "https://github.com/NullAITech/zoth-os",
         "pull": "launch-calamares",
         "core_app": True,
         "desktop_exec": "launch-calamares",
@@ -328,7 +328,7 @@ CORE_DESKTOP_APPS: List[Dict[str, Any]] = [
         "local_url": "",
         "live_url": "",
         "studio_url": "",
-        "github": "https://github.com/1nc0gn30/zoth-os",
+        "github": "https://github.com/NullAITech/zoth-os",
         "pull": "zoth-control-center",
         "core_app": True,
         "desktop_exec": "zoth-control-center",
@@ -346,7 +346,7 @@ CORE_DESKTOP_APPS: List[Dict[str, Any]] = [
         "local_url": "",
         "live_url": "",
         "studio_url": "",
-        "github": "https://github.com/1nc0gn30/zoth-os",
+        "github": "https://github.com/NullAITech/zoth-os",
         "pull": "zoth-workspaces --help",
         "core_app": True,
         "desktop_exec": "zoth-workspaces",
@@ -445,9 +445,9 @@ def build_catalog(tools_js_path: Path = DEFAULT_TOOLS_JS) -> Dict[str, Any]:
         raw_live = t.get("liveUrl")
         live_url = str(raw_live).strip() if isinstance(raw_live, str) and raw_live.strip() else ""
         if live_url.startswith("/"):
-            live_url = f"https://zoth.nullai.tech{live_url}"
+            live_url = f"https://zoth.tech{live_url}"
 
-        studio_url = f"https://zoth.nullai.tech/tools/{tid}"
+        studio_url = f"https://zoth.tech/tools/{tid}"
         exec_type = str(t.get("executionType") or "local_cli").strip()
 
         items.append(

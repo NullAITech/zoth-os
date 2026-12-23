@@ -53,7 +53,7 @@ The loopback HTTP server (`zoth-ph serve --port 8139`) exposes `/api/health`, `/
 ## Part 2 — End-User CLI & Terminal Workflow (`producthunt-connector` / `zoth-ph`)
 
 ### Step 2.1: CLI Subcommands & Desired Target State Inspection
-Users run `producthunt-connector --help` and `zoth-ph status --json` to inspect all subcommands (`login`, `whoami`, `status`, `comments`, `badges`, `serve`) and verify the canonical target URLs (`slug: zothos`, `product_id: 1333989`, `post_id: 1276873`, `desired_website: https://zothos.nullai.tech`, `desired_github: https://github.com/NullAITech/zoth-os/releases/tag/v3.2.0`).
+Users run `producthunt-connector --help` and `zoth-ph status --json` to inspect all subcommands (`login`, `whoami`, `status`, `comments`, `badges`, `serve`) and verify the canonical target URLs (`slug: zothos`, `product_id: 1333989`, `post_id: 1276873`, `desired_website: https://zoth.tech/os`, `desired_github: https://github.com/NullAITech/zoth-os/releases/tag/v3.2.0`).
 
 ![Step 2.1: Global CLI & Desired State JSON](Artifacts/producthunt-connector/producthunt-connector_04_user_cli_help_and_status.jpg)
 
@@ -63,7 +63,7 @@ Executing `zoth-ph badges` and `zoth-ph badges --json` outputs the official Prod
 ![Step 2.2: CLI Badge Generator](Artifacts/producthunt-connector/producthunt-connector_05_user_cli_badges_embed.jpg)
 
 ### Step 2.3: GraphQL v2 Snapshot URL Drift Evaluation
-Evaluating a GraphQL v2 `PostBySlug` snapshot where the live website points to `https://github.com/NullAITech/zoth-os?ref=producthunt` instead of `https://zothos.nullai.tech` automatically flags `website_ok: false` and `github_release_ok: false`, emitting exact step-by-step Maker Dashboard instructions.
+Evaluating a GraphQL v2 `PostBySlug` snapshot where the live website points to `https://github.com/NullAITech/zoth-os?ref=producthunt` instead of `https://zoth.tech/os` automatically flags `website_ok: false` and `github_release_ok: false`, emitting exact step-by-step Maker Dashboard instructions.
 
 ![Step 2.3: GraphQL v2 URL Drift Audit](Artifacts/producthunt-connector/producthunt-connector_06_user_cli_drift_engine_demo.jpg)
 
@@ -72,7 +72,7 @@ Evaluating a GraphQL v2 `PostBySlug` snapshot where the live website points to `
 ## Part 3 — End-User Standalone Web Workstation (`http://127.0.0.1:8139`)
 
 ### Step 3.1: Standalone Cockpit — Desired Target State & Token Vault
-Opening `http://127.0.0.1:8139` launches the **Zoth OS · Product Hunt** cockpit (`Keep the listing honest.`) with the `mode 0600` Developer Token vault and the Live Listing table displaying the canonical desired state (`zothos`, `1333989 / 1276873`, `https://zothos.nullai.tech`, `v3.2.0`).
+Opening `http://127.0.0.1:8139` launches the **Zoth OS · Product Hunt** cockpit (`Keep the listing honest.`) with the `mode 0600` Developer Token vault and the Live Listing table displaying the canonical desired state (`zothos`, `1333989 / 1276873`, `https://zoth.tech/os`, `v3.2.0`).
 
 ![Step 3.1: Standalone GUI Desired State](Artifacts/producthunt-connector/producthunt-connector_07_standalone_gui_desired_state.jpg)
 

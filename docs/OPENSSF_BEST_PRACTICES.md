@@ -11,7 +11,7 @@
 | Criterion | Status | Evidence / Implementation |
 | :--- | :--- | :--- |
 | **Open Source License** | **PASS** | Licensed under the MIT License ([`LICENSE`](../LICENSE)). |
-| **Project Website / Hub** | **PASS** | [`https://zothos.nullai.tech`](https://zothos.nullai.tech) and [`https://github.com/NullAITech/zoth-os`](https://github.com/NullAITech/zoth-os). |
+| **Project Website / Hub** | **PASS** | [`https://zoth.tech/os`](https://zoth.tech/os) and [`https://github.com/NullAITech/zoth-os`](https://github.com/NullAITech/zoth-os). |
 | **Documentation** | **PASS** | Complete architectural and operational guides in [`docs/`](./) and [`README.md`](../README.md). |
 | **English Language** | **PASS** | All documentation, source comments, and error messages are written in clear, technical English. |
 

@@ -34,7 +34,7 @@ Operator knowledge graph and master architectural index for **[[Zoth OS|ZothOS v
 > [!info] Live Workstation & Public Domain Topology
 > - **Workstation**: Laptop `eDP-1` @ `0,0` · Samsung `LS32D39xG` @ `1920,0` · 8 Named Virtual Desktops (`Forge` → `Sanctum`)
 > - **Primary Domains**: [nealfrazier.tech](https://nealfrazier.tech) · [757tech.pro](https://757tech.pro) · [nullai.tech](https://nullai.tech) · [1nc0gn30.si](https://1nc0gn30.si) · [1nc0gn30.github.io](https://1nc0gn30.github.io)
-> - **Platform & Product Domains**: [zoth.nullai.tech](https://zoth.nullai.tech) · [zothos.nullai.tech](https://zothos.nullai.tech) · [zothnet.nullai.tech](https://zothnet.nullai.tech) · [zml.nullai.tech](https://zml.nullai.tech) · [30-days-of-linux.netlify.app](https://30-days-of-linux.netlify.app)
+> - **Platform & Product Domains**: [zoth.nullai.tech](https://zoth.tech) · [zothos.nullai.tech](https://zoth.tech/os) · [zothnet.nullai.tech](https://zoth.tech/net) · [zml.nullai.tech](https://zml.nullai.tech) · [30-days-of-linux.netlify.app](https://30-days-of-linux.netlify.app)
 
 Open [[Maps]] for all interactive canvases and relational bases. Live verification dashboard: `http://127.0.0.1:8151` (`zoth-obsidian-tracker`).
 
@@ -96,21 +96,21 @@ flowchart TD
 
 | Pillar | Canon Note | Local Port / Binary | Public Surface / Download |
 | :--- | :--- | :--- | :--- |
-| **ZothOS v3.4 (Full Live ISO)** | [[Zoth OS]] | `zoth-cockpit`, `zoth-control-center`, `pack-iso.sh` | [zothos.nullai.tech](https://zothos.nullai.tech) |
-| **ZothOS-Lite v1.1 (A100 Web Desktop)** | [[ZothOS-Lite Web Desktop]] | `:8145` (`zothos-lite`) | [zothos.nullai.tech/#lite](https://zothos.nullai.tech) |
-| **Zoth Studio v2 (80-Tool Cockpit)** | [[Zoth Studio]] | `:3000` (`zoth-studio`) | [zoth.nullai.tech](https://zoth.nullai.tech) |
-| **ZothNet v1.2.2 Sovereign Mesh** | [[ZothNet Sovereign Mesh]] | `:9900` HTTP / `:42069` UDP (`zothnet`) | [zothnet.nullai.tech](https://zothnet.nullai.tech) · [zml.nullai.tech](https://zml.nullai.tech) |
-| **Zoth Civilization & Pantheon 21** | [[Zoth Civilization & Pantheon 21]] | `:8120` / `:9393` / `:3000/world` (`zoth-civ`) | [zoth.nullai.tech/world](https://zoth.nullai.tech/world) |
+| **ZothOS v3.4 (Full Live ISO)** | [[Zoth OS]] | `zoth-cockpit`, `zoth-control-center`, `pack-iso.sh` | [zothos.nullai.tech](https://zoth.tech/os) |
+| **ZothOS-Lite v1.1 (A100 Web Desktop)** | [[ZothOS-Lite Web Desktop]] | `:8145` (`zothos-lite`) | [zothos.nullai.tech/#lite](https://zoth.tech/os) |
+| **Zoth Studio v2 (80-Tool Cockpit)** | [[Zoth Studio]] | `:3000` (`zoth-studio`) | [zoth.nullai.tech](https://zoth.tech) |
+| **ZothNet v1.2.2 Sovereign Mesh** | [[ZothNet Sovereign Mesh]] | `:9900` HTTP / `:42069` UDP (`zothnet`) | [zothnet.nullai.tech](https://zoth.tech/net) · [zml.nullai.tech](https://zml.nullai.tech) |
+| **Zoth Civilization & Pantheon 21** | [[Zoth Civilization & Pantheon 21]] | `:8120` / `:9393` / `:3000/world` (`zoth-civ`) | [zoth.nullai.tech/world](https://zoth.tech/world) |
 | **World of Zoth (3D Lattice RPG)** | [[World of Zoth]] | `:8120` / `window.WOZ` (`world-of-zoth.apk`) | [1nc0gn30.si/game.html](https://1nc0gn30.si/game.html) · [world-of-zoth.apk](https://1nc0gn30.si/world-of-zoth.apk) |
-| **Adytum 22 Tarot 3D Engine** | [[Adytum 22 Tarot 3D Engine]] | `:3000/adytum` & `:8099` (`adytum`) | [zoth.nullai.tech/adytum](https://zoth.nullai.tech/adytum) |
-| **Vaelor L1 Feeless DAG (`◈ VLR`)** | [[Vaelor Network]] | `:8140` (`vaelor-cli`, `zothnet ledger`) | [zoth.nullai.tech/vaelor](https://zoth.nullai.tech) |
+| **Adytum 22 Tarot 3D Engine** | [[Adytum 22 Tarot 3D Engine]] | `:3000/adytum` & `:8099` (`adytum`) | [zoth.nullai.tech/adytum](https://zoth.tech/adytum) |
+| **Vaelor L1 Feeless DAG (`◈ VLR`)** | [[Vaelor Network]] | `:8140` (`vaelor-cli`, `zothnet ledger`) | [zoth.nullai.tech/vaelor](https://zoth.tech) |
 | **Neuro-Memory STDP Daemon** | [[Zoth Memory]] | `:8094` (`neuro-memory`, `zoth-second-brain`) | [neuro-memory.nullai.tech](https://neuro-memory.nullai.tech) |
 | **1nc0gn30 Sovereign Hub & Portals** | [[1nc0gn30 Sovereign Hub]] | `1nc0gn30`, `fieldkit`, `zoth-cursorz` (`:9990`) | [1nc0gn30.si](https://1nc0gn30.si) · [nealfrazier.tech](https://nealfrazier.tech) · [757tech.pro](https://757tech.pro) |
 | **Public Surfaces & APK Ecosystem** | [[Public Surfaces]] | All Netlify, GitHub Pages & APK Artifacts | [nullai.tech](https://nullai.tech) · [1nc0gn30.github.io](https://1nc0gn30.github.io) |
 | **Zoth Obsidian Tracker App** | [[Studio/Verification/Arsenal Verification & Test Tracker]] | `:8151` (`zoth-obsidian-tracker`) | `http://127.0.0.1:8151` |
 | **Zoth X Connector** | [[Studio/Tools/Studio zoth-x-connector\|Zoth X Connector]] | `:8152` (`zoth-x-connector`) | `http://127.0.0.1:8152` |
 | **30 Days of Linux Dojo v3.4** | [[30 Days of Linux Fundamentals]] | `./control-panel` & `:4321` | [30-days-of-linux.netlify.app](https://30-days-of-linux.netlify.app) |
-| **Zoth WebGen Foundry** | [[Zoth WebGen]] | `:5173` (`bolt-diy` / `zoth-webgen`) | `https://github.com/1nc0gn30/zoth-webgen` |
+| **Zoth WebGen Foundry** | [[Zoth WebGen]] | `:5173` (`bolt-diy` / `zoth-webgen`) | `https://github.com/NullAITech/zoth-webgen` |
 | **Supply-Chain Trust & Security** | [[Zoth Trust & Supply Chain]] | `cosign`, `syft`, `virustotal` | `NullAITech/zoth-os` & `zoth-studio-v2` |
 | **Repo vs Live OS Chroot Parity** | [[Repo vs Live OS]] | `config/includes.chroot/` | `https://github.com/NullAITech/zoth-os` |
 

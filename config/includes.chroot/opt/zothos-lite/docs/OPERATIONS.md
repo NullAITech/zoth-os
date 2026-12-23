@@ -73,4 +73,4 @@ The ZothOS ISO at `/mnt/zoth-dev/iso-builds/zothos-3.4-amd64.iso` (9482332160 by
 - No full Lite ISO (`sudo lb build`).
 - No QEMU guest boot.
 - No commit.
-- `NullAITech/zothos-lite` was not updated. The checkout remote is `https://github.com/1nc0gn30/zothos-lite.git`. A previous push to the NullAITech repo returned HTTP 403.
+- `NullAITech/zothos-lite` was not updated. The checkout remote is `https://github.com/NullAITech/zothos-lite.git`. A previous push to the NullAITech repo returned HTTP 403.

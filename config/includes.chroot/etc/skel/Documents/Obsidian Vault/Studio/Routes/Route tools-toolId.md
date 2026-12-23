@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/tools/:toolId` renders `RealToolWorkspacePage`.
 
 - **Local:** `http://127.0.0.1:3000/tools/:toolId`
-- **Live:** `https://zoth.nullai.tech/tools/:toolId`
+- **Live:** `https://zoth.tech/tools/:toolId`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page RealToolWorkspacePage|RealToolWorkspacePage]]

@@ -112,4 +112,4 @@ PYTHONPATH=src /opt/zothos-ai-env/bin/python3 -m pytest -v tests
 - ☕ [Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`
 
-Engineered by Neal Frazier Tech (@1nc0gn30) • [NullAI Platform](https://nullai.tech) · [GitHub](https://github.com/1nc0gn30/agy-hermes-proxy)
+Engineered by Neal Frazier Tech (@1nc0gn30) • [NullAI Platform](https://nullai.tech) · [GitHub](https://github.com/NullAITech/agy-hermes-proxy)

@@ -5,7 +5,7 @@ category: Security & Recon
 port: 8112
 local_url: http://127.0.0.1:8112
 studio_url: http://127.0.0.1:3000/tools/agent-gods-eye
-github: https://github.com/1nc0gn30/agent-gods-eye
+github: https://github.com/NullAITech/agent-gods-eye
 test_status: PASS (12-Step Gallery Verified)
 overflow_px: 0
 console_errors: 0

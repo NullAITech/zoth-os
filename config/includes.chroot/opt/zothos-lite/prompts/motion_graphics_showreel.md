@@ -15,7 +15,7 @@ Deterministic 60fps HTML5 Canvas + Headless Chromium CDP + Procedural `-14.0 LUF
   2. `3.2s – 6.8s` (`02_direct_konsole_pty`): **TYPE DIRECTLY IN THE TERMINAL.** (`konsole --direct-pty --split-dual --profile ZothMonotone.profile`)
   3. `6.8s – 10.8s` (`03_vaelor_zoth_node`): **ZERO GAS. 80°C THERMAL GUARD.** (`zoth-node status --quorum 5/5 --pouw-guardrail 80C/85C`)
   4. `10.8s – 14.5s` (`04_azoth_cot_dag`): **EMBODIED VOICE. MERKLE MEMORY.** (`azoth-agent --voice af_bella --cot-merkle-dag active`)
-  5. `14.5s – 18.0s` (`05_sovereign_resolve`): **ZOTHOS-LITE v1.1 SOVEREIGN OS** (`git clone https://github.com/1nc0gn30/zothos-lite && npm start`)
+  5. `14.5s – 18.0s` (`05_sovereign_resolve`): **ZOTHOS-LITE v1.1 SOVEREIGN OS** (`git clone https://github.com/NullAITech/zothos-lite && npm start`)
 
 ---
 

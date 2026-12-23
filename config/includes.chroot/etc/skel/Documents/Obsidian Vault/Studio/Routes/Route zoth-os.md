@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/zoth-os` renders `ZothOSShowcasePage`.
 
 - **Local:** `http://127.0.0.1:3000/zoth-os`
-- **Live:** `https://zoth.nullai.tech/zoth-os`
+- **Live:** `https://zoth.tech/zoth-os`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page ZothOSShowcasePage|ZothOSShowcasePage]]

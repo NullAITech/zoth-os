@@ -36,4 +36,4 @@ zoth-hub --list           # List all categorized tools with live status
 zoth-hub --list --json    # Full JSON catalog dump
 ```
 
-Engineered by Neal Frazier Tech ([@1nc0gn30](https://github.com/1nc0gn30/zoth-os)) • [NullAI Platform](https://nullai.tech)
+Engineered by Neal Frazier Tech ([@1nc0gn30](https://github.com/NullAITech/zoth-os)) • [NullAI Platform](https://nullai.tech)

@@ -38,7 +38,7 @@
 - **Action**: Open-access badge illuminates: "100% FREE & OPEN ACCESS · MIT LICENSE · ZERO PAYWALLS".
 - **On-Screen Kinetic Typography**:
   - "MCP LENS v2.6.0"
-  - "github.com/1nc0gn30/mcp-lens • nullai.tech"
+  - "github.com/NullAITech/mcp-lens • nullai.tech"
 - **Sound FX**: Clean bass resolve and chime decay.
 
 ---

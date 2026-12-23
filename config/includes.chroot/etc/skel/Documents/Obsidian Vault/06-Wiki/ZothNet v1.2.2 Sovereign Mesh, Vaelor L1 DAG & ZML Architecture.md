@@ -23,7 +23,7 @@ stdp_weight: 1.00
 # 🧅 ZothNet v1.2.2 Sovereign Mesh, Vaelor L1 DAG & ZML Architecture (`RFC-ZOTH-0102`)
 
 > [!abstract] Executive Summary
-> **ZothNet (`v1.2.2`)** is a zero-DNS, cryptographically sovereign peer-to-peer overlay network (`/opt/zothnet`, [https://zothnet.nullai.tech](https://zothnet.nullai.tech), [https://github.com/1nc0gn30/zothnet](https://github.com/1nc0gn30/zothnet)) engineered to eliminate metadata surveillance, cellular single-points-of-failure, and payment processor rent-seeking. It unifies **1,280-byte constant-size Sphinx Mixnet onion routing**, **ChaCha20-Poly1305 + X25519 + Ed25519** primitives, the **[[Vaelor Network|Vaelor L1 Feeless Account-Lattice DAG]]** (`0.00 VLR` gas fees forever, `+5.00 VLR` Proof-of-Relay rewards), **ZML (`Zoth Markup Language`, [https://zml.nullai.tech](https://zml.nullai.tech))**, and native binaries across Linux, Windows, macOS, and **Android 17 API 37 PIE (`zothnet-arm64.apk`)** verified on **Google Pixel 10 Pro**.
+> **ZothNet (`v1.2.2`)** is a zero-DNS, cryptographically sovereign peer-to-peer overlay network (`/opt/zothnet`, [https://zoth.tech/net](https://zoth.tech/net), [https://github.com/1nc0gn30/zothnet](https://github.com/1nc0gn30/zothnet)) engineered to eliminate metadata surveillance, cellular single-points-of-failure, and payment processor rent-seeking. It unifies **1,280-byte constant-size Sphinx Mixnet onion routing**, **ChaCha20-Poly1305 + X25519 + Ed25519** primitives, the **[[Vaelor Network|Vaelor L1 Feeless Account-Lattice DAG]]** (`0.00 VLR` gas fees forever, `+5.00 VLR` Proof-of-Relay rewards), **ZML (`Zoth Markup Language`, [https://zml.nullai.tech](https://zml.nullai.tech))**, and native binaries across Linux, Windows, macOS, and **Android 17 API 37 PIE (`zothnet-arm64.apk`)** verified on **Google Pixel 10 Pro**.
 
 Return to master index: [[00 Home]] · [[ZothNet Sovereign Mesh]].
 
@@ -101,7 +101,7 @@ Built directly into `pkg/web/dashboard.html` (`openOnboardingModal(0)`):
 
 ## 4. ZML (Zoth Markup Language) Reactive Compiler (`1.4ms`)
 
-**ZML** (`pkg/apps/zml.go`, [https://zml.nullai.tech](https://zml.nullai.tech), [https://zothnet.nullai.tech/zml/](https://zothnet.nullai.tech/zml/)) compiles declarative plain-English directives into sandboxed, zero-cloud P2P web apps in `1.4ms`:
+**ZML** (`pkg/apps/zml.go`, [https://zml.nullai.tech](https://zml.nullai.tech), [https://zoth.tech/net/zml/](https://zoth.tech/net/zml/)) compiles declarative plain-English directives into sandboxed, zero-cloud P2P web apps in `1.4ms`:
 
 | Directive | Compiled Output & Behavior |
 | :--- | :--- |
@@ -126,12 +126,12 @@ Built directly into `pkg/web/dashboard.html` (`openOnboardingModal(0)`):
 
 ### 5.2 Dedicated 24/7 Relay Deployment (Moto G 2025, Moto G Stylus, Linux VPS)
 - **Moto G 2025 / Moto G Stylus 24/7 Home & Field Relay**:
-  1. Install [`zothnet-arm64.apk`](https://zothnet.nullai.tech/downloads/zothnet-arm64.apk) (`adb install -r zothnet-arm64.apk`).
+  1. Install [`zothnet-arm64.apk`](https://zoth.tech/net/downloads/zothnet-arm64.apk) (`adb install -r zothnet-arm64.apk`).
   2. Set **Settings → Apps → ZothNet → Battery → Unrestricted**.
   3. Leave plugged into USB power or a solar battery bank; the phone continuously relays 1,280B Sphinx frames, caches ZASF offline mailbox messages, and earns `+5.00 VLR` PoR rewards.
 - **Linux VPS 24/7 WAN Anchor**:
   ```bash
-  curl -fsSL https://zothnet.nullai.tech/install.sh | bash
+  curl -fsSL https://zoth.tech/net/install.sh | bash
   zothnet run --alias "VPS-WAN-Relay" --port 42069
   ```
 

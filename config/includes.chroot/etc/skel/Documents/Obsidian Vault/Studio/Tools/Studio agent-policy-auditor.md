@@ -5,7 +5,7 @@ category: Security & Enclave
 local_port: 8106
 studio_route: http://127.0.0.1:3000/tools/agent-policy-auditor
 web_url: https://agent-policy-auditor.nullai.tech
-repo: https://github.com/1nc0gn30/agent-policy-auditor
+repo: https://github.com/NullAITech/agent-policy-auditor
 cli_binary: /usr/local/bin/agent-policy-auditor
 test_status: PASS (12-Step Gallery Verified)
 access_tier: 100% Free & Open Access (Zero Paywalls)

@@ -15,7 +15,7 @@ local_port: 5174
 cli_binary: "cron-rhythm-studio"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/cron-rhythm-studio"
+github: "https://github.com/NullAITech/cron-rhythm-studio"
 live_url: "http://127.0.0.1:5174"
 studio_url: "http://127.0.0.1:3000/tools/cron-rhythm-studio"
 workstation_shot: "Studio/Tools/Artifacts/cron-rhythm-studio/cron-rhythm-studio_07_gui_standalone_ast_and_heatmap.jpg"
@@ -48,7 +48,7 @@ cli_shot: "Studio/Tools/Artifacts/cron-rhythm-studio/cron-rhythm-studio_04_tui_u
 | **Local Port & URL** | `:5174` • [http://127.0.0.1:5174](http://127.0.0.1:5174) |
 | **Studio God-Mode Route** | [http://127.0.0.1:3000/tools/cron-rhythm-studio](http://127.0.0.1:3000/tools/cron-rhythm-studio) |
 | **CLI Binary** | `/usr/local/bin/cron-rhythm-studio` • `~/.local/bin/cron-rhythm-studio` |
-| **GitHub Repository** | [https://github.com/1nc0gn30/cron-rhythm-studio](https://github.com/1nc0gn30/cron-rhythm-studio) |
+| **GitHub Repository** | [https://github.com/NullAITech/cron-rhythm-studio](https://github.com/NullAITech/cron-rhythm-studio) |
 | **License & Pricing** | **100% Free & Open-Access** ($0) • Zero Paywalls |
 | **Support Rails** | [☕ Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` |
 

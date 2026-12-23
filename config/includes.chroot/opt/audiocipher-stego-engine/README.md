@@ -6,7 +6,7 @@
 
 Audio-keyed encryption (v2 key-separated PBKDF2-HMAC-SHA256), 16-bit PCM WAV LSB/parity steganography, statistical steganalysis, ITU Morse & DTMF synthesis/decoding, and audible/ultrasonic BFSK acoustic modem toolkit with zero external Python runtime dependencies.
 
-- **Repositories**: `https://github.com/1nc0gn30/audiocipher-stego-engine` • `https://github.com/NullAITech/audiocipher-stego-engine`
+- **Repositories**: `https://github.com/NullAITech/audiocipher-stego-engine` • `https://github.com/NullAITech/audiocipher-stego-engine`
 - **Zoth Studio v2 Dossier**: `https://zoth.tech/tools/audiocipher-stego-engine`
 - **Local Workstation**: `http://127.0.0.1:8096`
 - **Version**: `2.6.0`
@@ -75,7 +75,7 @@ audiocipher-stego-engine/
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/audiocipher-stego-engine.git
+git clone https://github.com/NullAITech/audiocipher-stego-engine.git
 cd audiocipher-stego-engine
 
 # Start the local web server on 127.0.0.1:8096

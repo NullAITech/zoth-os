@@ -5,7 +5,7 @@
 **Agent Budget Sentinel** (`agent-budget-sentinel`) is a zero-dependency Python 3.10+ spending guardrail, token-cost circuit breaker, SSRF-hardened inline LLM reverse proxy (`127.0.0.1:8111`), live telemetry cockpit (`127.0.0.1:8110`), and stdio JSON-RPC 2.0 MCP server. It intercepts runaway agent loops and enforces hard USD ceilings and per-minute velocity limits with SQLite persistence (`budget.db`).
 
 - **Zoth Studio v2 Route**: `http://127.0.0.1:3000/tools/agent-budget-sentinel`
-- **Repository**: [https://github.com/1nc0gn30/agent-budget-sentinel](https://github.com/1nc0gn30/agent-budget-sentinel)
+- **Repository**: [https://github.com/NullAITech/agent-budget-sentinel](https://github.com/NullAITech/agent-budget-sentinel)
 - **Loopback Endpoints**: Web Cockpit `http://127.0.0.1:8110` · Inline Breaker Proxy `http://127.0.0.1:8111`
 
 ---

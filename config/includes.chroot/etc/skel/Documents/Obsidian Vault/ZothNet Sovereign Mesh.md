@@ -27,8 +27,8 @@ stdp_weight: 1.00
 **Autonomous, Zero-DNS, Cryptographically Sovereign Peer-to-Peer Overlay Mesh** featuring **1,280-byte constant-size Sphinx Mixnet onion packets**, **ChaCha20-Poly1305 + X25519 + Ed25519** cryptography, the **[[Vaelor Network|Vaelor L1 Feeless Account-Lattice DAG]]** (`0.00 VLR` gas fees forever, `+5.00 VLR` Proof-of-Relay rewards), **ZML (`Zoth Markup Language`)**, and native binaries across Linux, Windows, macOS, and **Android 17 API 37 PIE (`zothnet-arm64.apk`)** verified on **Google Pixel 10 Pro**.
 
 > [!important] Live Production Endpoints & Repositories
-> - **Primary Web Portal & 3D Mixnet Globe**: [https://zothnet.nullai.tech](https://zothnet.nullai.tech) ([https://zothnet-mesh.netlify.app](https://zothnet-mesh.netlify.app))
-> - **ZML Live Studio & Specification**: [https://zml.nullai.tech](https://zml.nullai.tech) · [https://zothnet.nullai.tech/zml/](https://zothnet.nullai.tech/zml/)
+> - **Primary Web Portal & 3D Mixnet Globe**: [https://zoth.tech/net](https://zoth.tech/net) ([https://zothnet-mesh.netlify.app](https://zothnet-mesh.netlify.app))
+> - **ZML Live Studio & Specification**: [https://zml.nullai.tech](https://zml.nullai.tech) · [https://zoth.tech/net/zml/](https://zoth.tech/net/zml/)
 > - **GitHub Repository**: [https://github.com/1nc0gn30/zothnet](https://github.com/1nc0gn30/zothnet) (`/opt/zothnet`, `/opt/zothnet-android`, `/opt/zothnet-website`, `/opt/zml-website`)
 > - **Local Workstation Ports**: `http://127.0.0.1:9900` (Embedded Web Dashboard & ZothApp Host) · `UDP :42069` (P2P Wire Frame & LAN Beacon Transport)
 > - **Protocol Spec**: Formal `RFC-ZOTH-0102` specification & 11-Tool Model Context Protocol (MCP) server
@@ -120,7 +120,7 @@ Accessible via the **🚀 First Flight Tour** button in the top bar of `http://1
 
 ## 5. ZML (Zoth Markup Language) & 11 Built-In ZothApps
 
-**ZML** ([https://zml.nullai.tech](https://zml.nullai.tech) · [https://zothnet.nullai.tech/zml/](https://zothnet.nullai.tech/zml/)) compiles 5–15 lines of declarative directives (`HEADER`, `AMBIENT_DEVICE_AUTH`, `DITHER_BANNER`, `BRAILLE_RADAR`, `GRID`, `ITEM`, `PAY_LINK`, `CART_BAR`, `RECEIPT_BOX`, `COFFEE_BUTTON`) into CSP-hardened, zero-cloud HTML5 apps in **1.4ms**.
+**ZML** ([https://zml.nullai.tech](https://zml.nullai.tech) · [https://zoth.tech/net/zml/](https://zoth.tech/net/zml/)) compiles 5–15 lines of declarative directives (`HEADER`, `AMBIENT_DEVICE_AUTH`, `DITHER_BANNER`, `BRAILLE_RADAR`, `GRID`, `ITEM`, `PAY_LINK`, `CART_BAR`, `RECEIPT_BOX`, `COFFEE_BUTTON`) into CSP-hardened, zero-cloud HTML5 apps in **1.4ms**.
 
 ### The 11 Built-In Sovereign ZothApps (`zoth://<slug>`)
 1. `zoth://welcome` — **ZothNet Sovereign Portal** (Onboarding & ZothSDK bridge)
@@ -141,12 +141,12 @@ Accessible via the **🚀 First Flight Tour** button in the top bar of `http://1
 
 | Target Platform | Artifact | Size | SHA-256 Digest |
 | :--- | :--- | :--- | :--- |
-| **Linux (x86_64)** | [`zothnet-linux-amd64`](https://zothnet.nullai.tech/downloads/zothnet-linux-amd64) | 8.1 MB | `d51519302d2e6219f7f4daa96a09c605824c5a29fe59ba06d6f2cd98d8288825` |
-| **Linux (ARM64 / RPi)** | [`zothnet-linux-arm64`](https://zothnet.nullai.tech/downloads/zothnet-linux-arm64) | 7.6 MB | `b16a5691274ddf4799f7c0bf6657616d9eec6dd701816f55e5976dc9226bd2ae` |
-| **Windows (x64)** | [`zothnet-windows-amd64.exe`](https://zothnet.nullai.tech/downloads/zothnet-windows-amd64.exe) | 8.3 MB | `364bec8beceee49e21cc50d1a4cf405874ec41e71fcab64d9e09a73417ec7814` |
-| **macOS (Apple Silicon)** | [`zothnet-darwin-arm64`](https://zothnet.nullai.tech/downloads/zothnet-darwin-arm64) | 7.7 MB | `be797cf5e5d1df6757b2ce980815e61f9e387c781a812c34299936886c7cbd84` |
-| **macOS (Intel x86_64)** | [`zothnet-darwin-amd64`](https://zothnet.nullai.tech/downloads/zothnet-darwin-amd64) | 8.3 MB | `a9e961934a8881391540bc955ca816d7c1d5acd4a7e1960c4a9c54a57927ea5d` |
-| **Android (ARM64 Signed APK)** | [`zothnet-arm64.apk`](https://zothnet.nullai.tech/downloads/zothnet-arm64.apk) | 9.0 MB | `4600915e5837a6cf504401dbc158d02f5fd0d02d33e9de7097c9ed264332e69c` |
+| **Linux (x86_64)** | [`zothnet-linux-amd64`](https://zoth.tech/net/downloads/zothnet-linux-amd64) | 8.1 MB | `d51519302d2e6219f7f4daa96a09c605824c5a29fe59ba06d6f2cd98d8288825` |
+| **Linux (ARM64 / RPi)** | [`zothnet-linux-arm64`](https://zoth.tech/net/downloads/zothnet-linux-arm64) | 7.6 MB | `b16a5691274ddf4799f7c0bf6657616d9eec6dd701816f55e5976dc9226bd2ae` |
+| **Windows (x64)** | [`zothnet-windows-amd64.exe`](https://zoth.tech/net/downloads/zothnet-windows-amd64.exe) | 8.3 MB | `364bec8beceee49e21cc50d1a4cf405874ec41e71fcab64d9e09a73417ec7814` |
+| **macOS (Apple Silicon)** | [`zothnet-darwin-arm64`](https://zoth.tech/net/downloads/zothnet-darwin-arm64) | 7.7 MB | `be797cf5e5d1df6757b2ce980815e61f9e387c781a812c34299936886c7cbd84` |
+| **macOS (Intel x86_64)** | [`zothnet-darwin-amd64`](https://zoth.tech/net/downloads/zothnet-darwin-amd64) | 8.3 MB | `a9e961934a8881391540bc955ca816d7c1d5acd4a7e1960c4a9c54a57927ea5d` |
+| **Android (ARM64 Signed APK)** | [`zothnet-arm64.apk`](https://zoth.tech/net/downloads/zothnet-arm64.apk) | 9.0 MB | `4600915e5837a6cf504401dbc158d02f5fd0d02d33e9de7097c9ed264332e69c` |
 
 ### Android 17 (API 37) PIE Hardening & Google Pixel 10 Pro Verification
 - **PIE Native Binary (`-buildmode=pie`)**: Cross-compiled `CGO_ENABLED=0 GOOS=android GOARCH=arm64 go build -buildmode=pie` packaged as `lib/arm64-v8a/libzothnet.so` for strict SELinux W^X and Android 15/16/17 (API 37) compliance, verified live on **Google Pixel 10 Pro**.
@@ -157,7 +157,7 @@ Accessible via the **🚀 First Flight Tour** button in the top bar of `http://1
    - Install `zothnet-arm64.apk` via `adb install -r zothnet-arm64.apk` or direct download.
    - Set Android **Battery Usage → Unrestricted** for ZothNet so `PARTIAL_WAKE_LOCK` and `MulticastLock` stay active 24/7 with screen off, turning a `$100` Moto G 2025 or Moto G Stylus into an always-on home/neighborhood Sphinx relay and ZASF store-and-forward anchor earning `+5.00 VLR` PoR rewards.
 2. **Cloud / Bare-Metal Linux VPS Relay**:
-   - Run `curl -fsSL https://zothnet.nullai.tech/install.sh | bash` and start `zothnet run --alias "VPS-Relay-Anchor" --port 42069` (with UDP `42069` open) to provide public STUN reflexive discovery and intercontinental Sphinx mixnet routing.
+   - Run `curl -fsSL https://zoth.tech/net/install.sh | bash` and start `zothnet run --alias "VPS-Relay-Anchor" --port 42069` (with UDP `42069` open) to provide public STUN reflexive discovery and intercontinental Sphinx mixnet routing.
 
 ---
 

@@ -8,7 +8,7 @@ repo: pwa-manifest-builder
 localPort: 8100
 localUrl: http://127.0.0.1:8100
 studioUrl: http://127.0.0.1:3000/tools/pwa-manifest-builder
-github: https://github.com/1nc0gn30/pwa-manifest-builder
+github: https://github.com/NullAITech/pwa-manifest-builder
 liveUrl: https://pwabuilder.nullai.tech
 version: 2.5.0
 pricing: 100% Free & Open-Access

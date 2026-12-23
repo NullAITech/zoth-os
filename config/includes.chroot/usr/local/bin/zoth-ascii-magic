@@ -278,7 +278,7 @@ def main():
                     "status": "ready",
                     "port": 8132,
                     "local_url": "http://127.0.0.1:8132",
-                    "studio_url": "https://zoth.nullai.tech/tools/zoth-ascii-magic",
+                    "studio_url": "https://zoth.tech/tools/zoth-ascii-magic",
                     "quantizers": list(RAMPS.keys()),
                     "palettes": list(PALETTES.keys()),
                     "presets": ["cyberBust", "liquidChrome", "torus4d", "merkaba", "datamosh", "radar", "sigil"],

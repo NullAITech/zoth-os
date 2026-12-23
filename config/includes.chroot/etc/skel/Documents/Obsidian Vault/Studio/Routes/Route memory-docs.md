@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/memory/docs` renders `MemoryPage`.
 
 - **Local:** `http://127.0.0.1:3000/memory/docs`
-- **Live:** `https://zoth.nullai.tech/memory/docs`
+- **Live:** `https://zoth.tech/memory/docs`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page MemoryPage|MemoryPage]]

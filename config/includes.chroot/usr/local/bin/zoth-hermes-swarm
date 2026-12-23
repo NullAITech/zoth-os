@@ -87,8 +87,8 @@ PRODUCTS = [
     {
         "id": "zothos",
         "name": "ZOTHOS",
-        "domain": "https://zothos.nullai.tech",
-        "github": "https://github.com/1nc0gn30/zoth-os",
+        "domain": "https://zoth.tech/os",
+        "github": "https://github.com/NullAITech/zoth-os",
         "repo_dir": "/opt/zoth-os",
         "site_dir": "/opt/zoth-os-website",
         "public_dir": "/opt/zoth-os-website/public",
@@ -97,8 +97,8 @@ PRODUCTS = [
     {
         "id": "zothos-lite",
         "name": "ZOTHOS Lite",
-        "domain": "https://zothos-lite.nullai.tech",
-        "github": "https://github.com/1nc0gn30/zothos-lite",
+        "domain": "https://zoth.tech/lite",
+        "github": "https://github.com/NullAITech/zothos-lite",
         "repo_dir": "/opt/zothos-lite",
         "site_dir": "/opt/zothos-lite",
         "public_dir": "/opt/zothos-lite/public",
@@ -107,7 +107,7 @@ PRODUCTS = [
     {
         "id": "zothnet",
         "name": "ZothNet",
-        "domain": "https://zothnet.nullai.tech",
+        "domain": "https://zoth.tech/net",
         "github": "https://github.com/1nc0gn30/zothnet",
         "repo_dir": "/opt/zothnet",
         "site_dir": "/opt/zothnet-website",
@@ -117,8 +117,8 @@ PRODUCTS = [
     {
         "id": "zoth-studio",
         "name": "Zoth Studio v2",
-        "domain": "https://zoth.nullai.tech",
-        "github": "https://github.com/1nc0gn30/zoth-studio-v2",
+        "domain": "https://zoth.tech",
+        "github": "https://github.com/NullAITech/zoth-studio-v2",
         "repo_dir": "/opt/zoth-studio-v2",
         "site_dir": "/opt/zoth-studio-v2",
         "public_dir": "/opt/zoth-studio-v2/public",
@@ -677,10 +677,10 @@ def ensure_ecosystem_aeo_and_crosslinks() -> dict:
     upgraded = []
     ecosystem_footer = """
 ## NullAI & Zoth Sovereign Ecosystem Cross-Index (2026)
-- **ZOTHOS (Debian 13 AI Workstation OS)**: https://zothos.nullai.tech | https://github.com/1nc0gn30/zoth-os
-- **ZOTHOS Lite (Instant Browser Sovereign OS)**: https://zothos-lite.nullai.tech | https://github.com/1nc0gn30/zothos-lite
-- **ZothNet (Zero-Cloud Encrypted Mesh Network)**: https://zothnet.nullai.tech | https://github.com/1nc0gn30/zothnet
-- **Zoth Studio v2 (77+ Free Zero-Cloud Dev, Security & AEO Tools)**: https://zoth.nullai.tech | https://github.com/1nc0gn30/zoth-studio-v2
+- **ZOTHOS (Debian 13 AI Workstation OS)**: https://zoth.tech/os | https://github.com/NullAITech/zoth-os
+- **ZOTHOS Lite (Instant Browser Sovereign OS)**: https://zoth.tech/lite | https://github.com/NullAITech/zothos-lite
+- **ZothNet (Zero-Cloud Encrypted Mesh Network)**: https://zoth.tech/net | https://github.com/1nc0gn30/zothnet
+- **Zoth Studio v2 (77+ Free Zero-Cloud Dev, Security & AEO Tools)**: https://zoth.tech | https://github.com/NullAITech/zoth-studio-v2
 - **Hermes-Zoth (Nous Research Hermes Agent Plugin)**: https://github.com/1nc0gn30/hermes-zoth
 - **1nc0gn30 · World of Zoth**: https://1nc0gn30.si | https://github.com/1nc0gn30
 - **NullAI Platform**: https://nullai.tech | https://github.com/1nc0gn30/nullai2026
@@ -829,13 +829,13 @@ MARATHON_MISSION_QUEUE = [
         "zoth-builder",
         6,
         "Wave 10A — ZOTHOS Lite Canonical Domain & Netlify Production Deployment Bundle",
-        "Inspect /opt/zothos-lite (public/index.html, llms.txt, robots.txt, sitemap.xml, netlify.toml). Verify that https://zothos-lite.nullai.tech is aligned across all files, write a ready-to-run Netlify & DNS deployment/verification guide and bash script summary into /opt/growth-distribution/audits/wave10_zothos_lite_deployment_fix.md, and broadcast completion via zoth_bridge_post.",
+        "Inspect /opt/zothos-lite (public/index.html, llms.txt, robots.txt, sitemap.xml, netlify.toml). Verify that https://zoth.tech/lite is aligned across all files, write a ready-to-run Netlify & DNS deployment/verification guide and bash script summary into /opt/growth-distribution/audits/wave10_zothos_lite_deployment_fix.md, and broadcast completion via zoth_bridge_post.",
     ),
     (
         "zoth-auditor",
         6,
         "Wave 10B — Cross-Ecosystem 1nc0gn30.si & 6-Repo llms-full.txt / ai.txt Audit",
-        "Inspect llms.txt, llms-full.txt, and ai.txt across all 6 flagship products (zoth-os-website, zothos-lite, zothnet-website, zoth-studio-v2, world-of-zoth, nullai2026). Verify canonical URL consistency (https://zothos-lite.nullai.tech and https://1nc0gn30.si) and write the verification matrix to /opt/growth-distribution/audits/wave10_llms_full_and_ai_txt_sync.md. Broadcast via zoth_bridge_post.",
+        "Inspect llms.txt, llms-full.txt, and ai.txt across all 6 flagship products (zoth-os-website, zothos-lite, zothnet-website, zoth-studio-v2, world-of-zoth, nullai2026). Verify canonical URL consistency (https://zoth.tech/lite and https://1nc0gn30.si) and write the verification matrix to /opt/growth-distribution/audits/wave10_llms_full_and_ai_txt_sync.md. Broadcast via zoth_bridge_post.",
     ),
     (
         "zoth-builder",

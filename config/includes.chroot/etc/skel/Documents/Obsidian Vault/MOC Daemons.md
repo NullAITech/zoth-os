@@ -22,14 +22,14 @@ Loopback daemons registered in `conductor.py`, `zoth-arsenal-daemons.service`, a
 
 | Daemon / Service | Vault Note | Loopback Port | Public Surface / Role |
 | :--- | :--- | :--- | :--- |
-| **`zoth-studio-v2`** | [[Daemon zoth_studio\|zoth-studio-v2]] · [[Zoth Studio]] | `:3000` | [zoth.nullai.tech](https://zoth.nullai.tech) — 80-Tool Cockpit, 8-Planet 3D World, Adytum 22 |
+| **`zoth-studio-v2`** | [[Daemon zoth_studio\|zoth-studio-v2]] · [[Zoth Studio]] | `:3000` | [zoth.nullai.tech](https://zoth.tech) — 80-Tool Cockpit, 8-Planet 3D World, Adytum 22 |
 | **`neuro-memory-daemon`** | [[Daemon neuro_memory\|neuro-memory-daemon]] · [[Zoth Memory]] | `:8094` | [neuro-memory.nullai.tech](https://neuro-memory.nullai.tech) — 41,690+ STDP Engrams & 21-Tool MCP |
-| **`zoth-civilization`** | [[Daemon civilization\|zoth-civilization]] · [[Zoth Civilization & Pantheon 21]] | `:8120` / `:9393` / `:8088` | [zoth.nullai.tech/world](https://zoth.nullai.tech/world) — Pantheon 21 & [[World of Zoth]] |
+| **`zoth-civilization`** | [[Daemon civilization\|zoth-civilization]] · [[Zoth Civilization & Pantheon 21]] | `:8120` / `:9393` / `:8088` | [zoth.nullai.tech/world](https://zoth.tech/world) — Pantheon 21 & [[World of Zoth]] |
 | **`vaelor-daemon`** | [[Daemon vaelor\|vaelor-daemon]] · [[Vaelor Network]] | `:8140` | Feeless Account-Lattice L1 DAG, 5/5 BFT Quorum & PoUW |
-| **`zothos-lite`** | [[ZothOS-Lite Web Desktop]] | `:8145` | [zothos.nullai.tech](https://zothos.nullai.tech) — A100 3D Web Desktop & Window Manager |
+| **`zothos-lite`** | [[ZothOS-Lite Web Desktop]] | `:8145` | [zothos.nullai.tech](https://zoth.tech/os) — A100 3D Web Desktop & Window Manager |
 | **`zoth-obsidian-tracker`** | [[Studio/Verification/Arsenal Verification & Test Tracker]] | `:8151` | Obsidian Second Brain & 80-Tool Verification Dashboard |
 | **`zoth-x-connector`** | [[Studio/Tools/Studio zoth-x-connector\|Zoth X Connector]] | `:8152` | Sovereign X Multi-Account API Controller & Systemd Scheduler |
-| **`zothnet`** | [[ZothNet Sovereign Mesh]] | `:9900` (HTTP) / `:42069` (UDP) | [zothnet.nullai.tech](https://zothnet.nullai.tech) — Sphinx 1,280B Mixnet, Vaelor PoR & ZML Studio |
+| **`zothnet`** | [[ZothNet Sovereign Mesh]] | `:9900` (HTTP) / `:42069` (UDP) | [zothnet.nullai.tech](https://zoth.tech/net) — Sphinx 1,280B Mixnet, Vaelor PoR & ZML Studio |
 | **`zoth-cursorz`** | [[1nc0gn30 Sovereign Hub]] | `:9990` | 16 Concurrent Virtual Agent Cursors, 3D Braille Trails & CV Trainer |
 | **`bolt-diy` / `zoth-webgen`** | [[Daemon bolt_diy\|bolt-diy]] · [[Zoth WebGen]] | `:5173` | Full-Stack AI Web App Foundry |
 

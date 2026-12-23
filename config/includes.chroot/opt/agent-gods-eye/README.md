@@ -6,7 +6,7 @@ Zero-dependency Shodan OSINT reconnaissance engine, dual-theme 3D planetary atta
 
 - **Local Workstation**: `http://127.0.0.1:8112`
 - **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/agent-gods-eye](https://zoth.tech/tools/agent-gods-eye)
-- **Repository**: [https://github.com/1nc0gn30/agent-gods-eye](https://github.com/1nc0gn30/agent-gods-eye)
+- **Repository**: [https://github.com/NullAITech/agent-gods-eye](https://github.com/NullAITech/agent-gods-eye)
 
 ## What It Does
 
@@ -40,7 +40,7 @@ agent-gods-eye/
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/agent-gods-eye.git
+git clone https://github.com/NullAITech/agent-gods-eye.git
 cd agent-gods-eye
 pip install -e .
 

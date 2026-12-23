@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/gallery` renders `GalleryPage`.
 
 - **Local:** `http://127.0.0.1:3000/gallery`
-- **Live:** `https://zoth.nullai.tech/gallery`
+- **Live:** `https://zoth.tech/gallery`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page GalleryPage|GalleryPage]]

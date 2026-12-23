@@ -8,7 +8,7 @@ port: 8105
 local_url: http://127.0.0.1:8105
 studio_url: http://127.0.0.1:3000/tools/agent-capsule-jail
 live_url: https://capsule.nullai.tech
-github_url: https://github.com/1nc0gn30/agent-capsule-jail
+github_url: https://github.com/NullAITech/agent-capsule-jail
 cli_bin: /usr/local/bin/agent-capsule-jail
 repo_path: /opt/agent-capsule-jail
 license: 100% Free & Open Access

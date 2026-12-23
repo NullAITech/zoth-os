@@ -5,7 +5,7 @@
 **Agent Capsule Jail** (`agent-capsule-jail`) is a zero-dependency Python 3.10+ ephemeral Linux namespace sandbox, cgroup/rlimit resource quota enforcer, environment secret scrubber, stdio MCP server, and authenticated loopback HTTP enclave (`127.0.0.1:8105`) for AI agents.
 
 - **Zoth Studio v2 Route**: [https://zoth.tech/tools/agent-capsule-jail](https://zoth.tech/tools/agent-capsule-jail)
-- **Repository**: [https://github.com/1nc0gn30/agent-capsule-jail](https://github.com/1nc0gn30/agent-capsule-jail)
+- **Repository**: [https://github.com/NullAITech/agent-capsule-jail](https://github.com/NullAITech/agent-capsule-jail)
 - **Default Loopback Endpoint**: `http://127.0.0.1:8105` (on-demand local daemon)
 
 ---
@@ -39,7 +39,7 @@ CapsuleRunner (src/agent_capsule_jail/capsule.py)
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/agent-capsule-jail.git
+git clone https://github.com/NullAITech/agent-capsule-jail.git
 cd agent-capsule-jail
 python3 -m pip install -e .
 
@@ -116,4 +116,4 @@ agent-capsule-jail-tui --json
 
 - Optional support (Stripe): [☕ Buy Us a Coffee](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - Optional support (Solana): `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` (`solana:GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`)
-- Engineered by **Neal Frazier Tech (@1nc0gn30)** • **NullAI Platform** ([https://github.com/1nc0gn30/agent-capsule-jail](https://github.com/1nc0gn30/agent-capsule-jail) · [https://nullai.tech](https://nullai.tech))
+- Engineered by **Neal Frazier Tech (@1nc0gn30)** • **NullAI Platform** ([https://github.com/NullAITech/agent-capsule-jail](https://github.com/NullAITech/agent-capsule-jail) · [https://nullai.tech](https://nullai.tech))

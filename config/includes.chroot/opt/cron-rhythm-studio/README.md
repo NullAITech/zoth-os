@@ -52,7 +52,7 @@ bin/
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/cron-rhythm-studio.git
+git clone https://github.com/NullAITech/cron-rhythm-studio.git
 cd cron-rhythm-studio
 python3 -m pytest -q
 

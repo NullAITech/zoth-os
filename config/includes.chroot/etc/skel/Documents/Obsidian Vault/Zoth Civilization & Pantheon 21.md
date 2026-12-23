@@ -23,7 +23,7 @@ stdp_weight: 0.99
 Autonomous **21-agent living civilization simulation**, RPG character & ability engine (`84` `Q/W/E/R` abilities + `21×21` synergy matrix), **16-Bit Game Boy / 3D Surface Walk World**, and **8-Planet 3D Star System** running across **Zoth Civilization (`:8120` / `:9393`)**, **[[Zoth Studio]] (`:3000/world`)**, and **[[World of Zoth]] (`1nc0gn30.si/game.html` & `world-of-zoth.apk`)**.
 
 > [!tip] Multi-Surface Living World Topology
-> - **Zoth Studio 3D Star System & Pantheon Character Studio**: `http://127.0.0.1:3000/world` ([https://zoth.nullai.tech/world](https://zoth.nullai.tech/world))
+> - **Zoth Studio 3D Star System & Pantheon Character Studio**: `http://127.0.0.1:3000/world` ([https://zoth.tech/world](https://zoth.tech/world))
 > - **Zoth Civilization Standalone & Electron Daemon**: `/opt/zoth-civilization` (`http://127.0.0.1:8120` / `http://127.0.0.1:9393` & `/opt/zoth-civilization/bin/zoth-civ`)
 > - **World of Zoth 3D Lattice Cyber-RPG (Browser & Android APK)**: [[World of Zoth]] ([https://1nc0gn30.si/game.html](https://1nc0gn30.si/game.html) · [https://1nc0gn30.si/world-of-zoth.apk](https://1nc0gn30.si/world-of-zoth.apk))
 

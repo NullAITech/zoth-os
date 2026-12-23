@@ -48,7 +48,7 @@ public/                    # Editorial Ivory Light + Obsidian Gold Dark workstat
 ## Install & Run
 
 ```bash
-git clone https://github.com/1nc0gn30/gelato-connector.git
+git clone https://github.com/NullAITech/gelato-connector.git
 cd gelato-connector
 python3 server.py --host 127.0.0.1 --port 8116
 # or via CLI:

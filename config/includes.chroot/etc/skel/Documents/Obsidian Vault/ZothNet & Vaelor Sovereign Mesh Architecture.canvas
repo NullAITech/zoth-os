@@ -118,12 +118,12 @@
       "width": 880,
       "height": 420,
       "color": "4",
-      "text": "### 📡 24/7 Dedicated Relay Node Guide (Moto G 2025 / Moto G Stylus / VPS)\n1. **Moto G 2025 & Moto G Stylus 24/7 Home/Field Relay**:\n   - Install `zothnet-arm64.apk` via ADB or `zothnet.nullai.tech/downloads/zothnet-arm64.apk`.\n   - Set Android **Battery Usage ➔ Unrestricted** so `PARTIAL_WAKE_LOCK` stays active 24/7.\n   - Leaves UDP :42069 beacon, 3-hop Sphinx relay, and 500-slot ZASF offline mailbox running continuously while earning `+5.00 VLR` PoR rewards.\n2. **Linux VPS 24/7 WAN Relay Anchor**:\n   - `curl -fsSL https://zothnet.nullai.tech/install.sh | bash`\n   - `zothnet run --alias \"VPS-Relay-Anchor\" --port 42069`"
+      "text": "### 📡 24/7 Dedicated Relay Node Guide (Moto G 2025 / Moto G Stylus / VPS)\n1. **Moto G 2025 & Moto G Stylus 24/7 Home/Field Relay**:\n   - Install `zothnet-arm64.apk` via ADB or `zothnet.nullai.tech/downloads/zothnet-arm64.apk`.\n   - Set Android **Battery Usage ➔ Unrestricted** so `PARTIAL_WAKE_LOCK` stays active 24/7.\n   - Leaves UDP :42069 beacon, 3-hop Sphinx relay, and 500-slot ZASF offline mailbox running continuously while earning `+5.00 VLR` PoR rewards.\n2. **Linux VPS 24/7 WAN Relay Anchor**:\n   - `curl -fsSL https://zoth.tech/net/install.sh | bash`\n   - `zothnet run --alias \"VPS-Relay-Anchor\" --port 42069`"
     },
     {
       "id": "zn_lnk_portal003",
       "type": "link",
-      "url": "https://zothnet.nullai.tech",
+      "url": "https://zoth.tech/net",
       "x": 460,
       "y": 80,
       "width": 800,

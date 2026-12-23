@@ -8,7 +8,7 @@ aliases: ["bolt-diy"]
 
 `file`: Bourne-Again shell script.
 
-============================================================================== Zoth WebGen — localized full-stack site foundry ============================================================================== Platform: ZothOS • NullAI Author: 1nc0gn30 (@1nc0gn30) Repository: https://github.com/1nc0gn30/zoth-webgen ==============================================================================
+============================================================================== Zoth WebGen — localized full-stack site foundry ============================================================================== Platform: ZothOS • NullAI Author: 1nc0gn30 (@1nc0gn30) Repository: https://github.com/NullAITech/zoth-webgen ==============================================================================
 
 Image CLI `bolt-diy` at `/usr/local/bin/bolt-diy` (executable, 5,350 bytes).
 

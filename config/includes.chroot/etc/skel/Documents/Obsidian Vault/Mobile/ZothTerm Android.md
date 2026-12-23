@@ -11,7 +11,7 @@ build_system: "Gradle 9.2.1 + NDK 29"
 fdroid_official: "TWEAK"
 fdroid_sovereign: "READY"
 play_store: "BLOCKED"
-github: "https://github.com/1nc0gn30/zoth-os"
+github: "https://github.com/NullAITech/zoth-os"
 apk_path: "/opt/zoth-termux/dist/zothterm-0.5_arm64-v8a.apk"
 tags: [android-apk, mobile, zothterm, termux, fdroid]
 ---

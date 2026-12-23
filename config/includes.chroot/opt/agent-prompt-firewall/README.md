@@ -5,7 +5,7 @@
 **Agent Prompt Firewall** (`agent-prompt-firewall`) is a zero-dependency Python 3.10+ inline LLM security proxy (`127.0.0.1:8198`), prompt-injection and jailbreak detector, PII/secret redactor, SHA-256 hash-chained SQLite WAL audit ledger, 4-tool stdio MCP server, and real-time SSE threat radar (`127.0.0.1:8098`). It inspects OpenAI (`/v1/chat/completions`) and Anthropic (`/v1/messages`) traffic before payloads leave the host and inspects outbound completions for indirect prompt injection and secret leaks.
 
 - **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/agent-prompt-firewall](https://zoth.tech/tools/agent-prompt-firewall)
-- **Repository**: [https://github.com/1nc0gn30/agent-prompt-firewall](https://github.com/1nc0gn30/agent-prompt-firewall)
+- **Repository**: [https://github.com/NullAITech/agent-prompt-firewall](https://github.com/NullAITech/agent-prompt-firewall)
 - **Canonical Loopback Ports**: Web Threat Radar `http://127.0.0.1:8098` • Inline Interception Proxy `http://127.0.0.1:8198`
 
 ---
@@ -40,7 +40,7 @@ FirewallStorage (SQLite WAL, 0600, SHA-256 Hash Chain) ◄──► WebRadarServ
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/agent-prompt-firewall.git
+git clone https://github.com/NullAITech/agent-prompt-firewall.git
 cd agent-prompt-firewall
 python3 -m pip install -e .
 

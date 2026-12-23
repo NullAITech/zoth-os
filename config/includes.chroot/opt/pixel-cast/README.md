@@ -46,7 +46,7 @@ Low-latency Google Pixel wireless ADB bridge, `scrcpy 3.x` desktop mirroring orc
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/pixel-cast.git
+git clone https://github.com/NullAITech/pixel-cast.git
 cd pixel-cast
 python3 -m pip install fastapi uvicorn pydantic httpx pytest
 

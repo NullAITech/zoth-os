@@ -40,7 +40,7 @@ src/certpath_roadmap_studio/
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/certpath-roadmap-studio.git
+git clone https://github.com/NullAITech/certpath-roadmap-studio.git
 cd certpath-roadmap-studio
 python3 -m pip install -e ".[dev]"
 

@@ -91,7 +91,7 @@ Obsidian pid 872627 still Wayland. Scan: 0 empty See also, 0 dangling wikilinks 
   - Standalone SVG Vector generator with instant clipboard and download actions.
 - **Repository Synchronizations & Deployments**:
   - `zoth-ascii-magic`: commits `3788189` & `8cad3f1` live on Netlify (`https://zoth-ascii-magic.netlify.app`).
-  - `zoth-studio-v2`: commit `585ce7f` live on `https://zoth.nullai.tech`.
+  - `zoth-studio-v2`: commit `585ce7f` live on `https://zoth.tech`.
   - `zoth-os`: commit `5549a6c` upgrading native CLI `zoth-ascii-magic` to v2.7.0.
 
 ## Overnight Watch 2026-10-23 17:02 EDT — Badge3D Coin Studio Pro Overhaul (v2.7.0)
@@ -100,7 +100,7 @@ Obsidian pid 872627 still Wayland. Scan: 0 empty See also, 0 dangling wikilinks 
 - **1024×1024 Canvas Relief Bump Mapping**: Real-time generation of numismatic denticle beaded rims, perimeter obverse/reverse text along arc, and 8 interchangeable crest emblems (including active Zoth Bot: AURUM-IX, CIPHER-0x9D, SPECTER-V, KITSUNE-Q9, CORTEX-PRO).
 - **Procedural WebAudio Clink Feedback**: Zero-dependency acoustic feedback with audio mute toggle.
 - **Headless Verification**: Ran `scripts/capture.mjs` against `/tools/badge3d-coin-generator` achieving `overflowPx: 0`, `imgsMissingAlt: 0`, and `errors: []` across mobile (390×844) and desktop (1440×900).
-- **Deployments**: Pushed commit `8b9a7f0` to `zoth-studio-v2` and deployed live to production on Netlify (`https://zoth.nullai.tech`).
+- **Deployments**: Pushed commit `8b9a7f0` to `zoth-studio-v2` and deployed live to production on Netlify (`https://zoth.tech`).
 
 ## Overnight Watch 2026-10-23 17:14 EDT — ASCII Magic Engine v2.8.0 (Atkinson, Floyd, Audio-Reactive & WebM)
 - **Atkinson 1984 Error Diffusion**: Integrated Bill Atkinson's classic 6-neighbor ($\frac{1}{8}$) error diffusion matrix, discarding $25\%$ of residual error to maintain clean highlights and deep shadow silhouettes without stippling noise.
@@ -110,7 +110,7 @@ Obsidian pid 872627 still Wayland. Scan: 0 empty See also, 0 dangling wikilinks 
 - **Headless Browser Verification**: Tested with `scripts/capture.mjs` against `zoth-ascii-magic` and `zoth-studio-v2` (`overflowPx: 0`, `errors: []`).
 - **Synchronized Production Deployments**:
   - `zoth-ascii-magic`: commit `d96a1a0` live on Netlify (`https://zoth-ascii-magic.netlify.app`).
-  - `zoth-studio-v2`: commit `df4688a` live on Netlify (`https://zoth.nullai.tech`).
+  - `zoth-studio-v2`: commit `df4688a` live on Netlify (`https://zoth.tech`).
 
 ## Still true
 No commit. No ISO. MCP off. agy pid 3764 left alone.

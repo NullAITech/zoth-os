@@ -15,7 +15,7 @@ local_port: 8124
 cli_binary: "jwt-inspector-guard"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/jwt-inspector-guard"
+github: "https://github.com/NullAITech/jwt-inspector-guard"
 live_url: "http://127.0.0.1:8124"
 studio_url: "http://127.0.0.1:3000/tools/jwt-inspector-guard"
 ---
@@ -40,7 +40,7 @@ studio_url: "http://127.0.0.1:3000/tools/jwt-inspector-guard"
 | **Studio Route** | `http://127.0.0.1:3000/tools/jwt-inspector-guard` |
 | **CLI & TUI Binaries** | `/usr/local/bin/jwt-inspector-guard`, `~/.local/bin/jwt-inspector-guard`, `/usr/local/bin/jwt-inspector-guard-tui` |
 | **Chroot Runtime** | `/opt/jwt-inspector-guard` (lean `< 1 MiB` staging) |
-| **GitHub Repository** | [https://github.com/1nc0gn30/jwt-inspector-guard](https://github.com/1nc0gn30/jwt-inspector-guard) |
+| **GitHub Repository** | [https://github.com/NullAITech/jwt-inspector-guard](https://github.com/NullAITech/jwt-inspector-guard) |
 | **License & Support** | MIT • 100% Free & Open-Access • [Buy Us a Coffee](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • SOL: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` |
 
 ---

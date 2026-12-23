@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/faqs` renders `FaqsPage`.
 
 - **Local:** `http://127.0.0.1:3000/faqs`
-- **Live:** `https://zoth.nullai.tech/faqs`
+- **Live:** `https://zoth.tech/faqs`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page FaqsPage|FaqsPage]]

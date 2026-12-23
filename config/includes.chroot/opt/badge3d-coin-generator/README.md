@@ -46,7 +46,7 @@ badge3d-coin-generator/
 Clone the repository, install in editable mode, and start the local workstation on `127.0.0.1:8084`:
 
 ```bash
-git clone https://github.com/1nc0gn30/badge3d-coin-generator.git
+git clone https://github.com/NullAITech/badge3d-coin-generator.git
 cd badge3d-coin-generator
 python3 -m pip install -e .
 

@@ -20,7 +20,7 @@ stdp_weight: 0.99
 
 # 💻 ZothOS-Lite v1.1 — A100 3D Web & Docker Desktop (`:8145` & `zothos.nullai.tech`)
 
-Lightweight (`<800 MB RAM` / `958 MB` container footprint) browser-native and Docker-ready edition of **[[Zoth OS|ZothOS v3.4]]** running locally on `http://127.0.0.1:8145` and publicly at [https://zothos.nullai.tech](https://zothos.nullai.tech) (`https://zothos-lite.nullai.tech`). Engineered with the **A100 Web Desktop Architect** upgrades: a 60fps 3D WebGL Lattice Desktop background, hardware-accelerated multi-window compositor, Unicode `U+2800` Braille TUI applications, in-browser 72-tool launchpad, Pantheon 21 Agent Swarm Dock, and real backend API execution.
+Lightweight (`<800 MB RAM` / `958 MB` container footprint) browser-native and Docker-ready edition of **[[Zoth OS|ZothOS v3.4]]** running locally on `http://127.0.0.1:8145` and publicly at [https://zoth.tech/os](https://zoth.tech/os) (`https://zoth.tech/lite`). Engineered with the **A100 Web Desktop Architect** upgrades: a 60fps 3D WebGL Lattice Desktop background, hardware-accelerated multi-window compositor, Unicode `U+2800` Braille TUI applications, in-browser 72-tool launchpad, Pantheon 21 Agent Swarm Dock, and real backend API execution.
 
 > [!tip] Instant Zero-Install Sovereign Workstation
 > ZothOS-Lite requires zero ISO flashing or partitioning—operators can boot the full KDE/XFCE-inspired sovereign window manager directly in any browser or spin it up via `PORT=8145 node server.js` / Docker in under 2 seconds.
@@ -33,9 +33,9 @@ Lightweight (`<800 MB RAM` / `958 MB` container footprint) browser-native and Do
 | :--- | :--- |
 | **Version** | `v1.1.0` (A100 Web Desktop Architect Edition) |
 | **Local Repository** | `/opt/zothos-lite` → [https://github.com/NullAITech/zothos-lite](https://github.com/NullAITech/zothos-lite) |
-| **Website Repository** | `/opt/zoth-os-website` → [https://zothos.nullai.tech](https://zothos.nullai.tech) |
+| **Website Repository** | `/opt/zoth-os-website` → [https://zoth.tech/os](https://zoth.tech/os) |
 | **Local Loopback Daemon** | `http://127.0.0.1:8145` (`PORT=8145 node server.js`) |
-| **Public Web Desktop** | [https://zothos.nullai.tech](https://zothos.nullai.tech) (`#lite` interactive preview & standalone mode) |
+| **Public Web Desktop** | [https://zoth.tech/os](https://zoth.tech/os) (`#lite` interactive preview & standalone mode) |
 | **Architect** | 1nc0gn30 (`@1nc0gn30`) • [NullAI Platform](https://nullai.tech) |
 
 ---

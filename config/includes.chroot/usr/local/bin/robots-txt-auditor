@@ -26,7 +26,7 @@ TOOL_CATEGORY = 'Growth & SEO'
 TOOL_PORT = 8086
 REPO_DIR = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 SERVER_SCRIPT = os.path.join(REPO_DIR, 'server.py')
-STUDIO_URL = f"https://zoth.nullai.tech/tools/{TOOL_ID}"
+STUDIO_URL = f"https://zoth.tech/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 
 sys.path.insert(0, REPO_DIR)

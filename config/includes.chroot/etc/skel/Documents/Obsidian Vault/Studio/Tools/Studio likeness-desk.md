@@ -17,7 +17,7 @@ cli_binary: "likeness-desk"
 mcp_tools: ["likeness_status", "likeness_mouth_roi", "likeness_speak", "likeness_diagnostics"]
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/likeness-desk"
+github: "https://github.com/NullAITech/likeness-desk"
 live_url: "http://127.0.0.1:9395"
 studio_url: "http://127.0.0.1:3000/tools/likeness-desk"
 braille_shape: "orbit"
@@ -44,7 +44,7 @@ braille_archetype: "Elliptical N-Body Particle Orbit"
 | **Studio Route** | [http://127.0.0.1:3000/tools/likeness-desk](http://127.0.0.1:3000/tools/likeness-desk) (`?embed=1&theme=` synced) |
 | **4-Way CLI / TUI Binaries** | `/usr/local/bin/likeness-desk`, `~/.local/bin/likeness-desk`, `/opt/likeness-desk/bin/likeness-desk`, chroot `/usr/local/bin/likeness-desk` (+ `likeness` alias & `likeness-desk-tui`) |
 | **Stdio MCP Server** | `likeness-desk mcp` (`bin/likeness-desk-mcp`): `likeness_status`, `likeness_mouth_roi`, `likeness_speak`, `likeness_diagnostics` |
-| **GitHub Repository** | [https://github.com/1nc0gn30/likeness-desk](https://github.com/1nc0gn30/likeness-desk) |
+| **GitHub Repository** | [https://github.com/NullAITech/likeness-desk](https://github.com/NullAITech/likeness-desk) |
 | **License & Pricing** | MIT License — **100% Free & Open-Access** ($0, zero paywalls) |
 | **Optional Support** | [☕ Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` |
 

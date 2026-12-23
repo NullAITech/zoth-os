@@ -20,7 +20,7 @@ _LOCAL_ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.realpath(__fi
 REPO_DIR = _LOCAL_ROOT if os.path.exists(os.path.join(_LOCAL_ROOT, "src")) else "/opt/producthunt-connector"
 PY_CLI = os.path.join(REPO_DIR, "src", "producthunt_connector", "cli.py")
 PKG_DIR = os.path.join(REPO_DIR, "src")
-STUDIO_URL = f"https://zoth.nullai.tech/tools/{TOOL_ID}"
+STUDIO_URL = f"https://zoth.tech/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 
 

@@ -125,8 +125,8 @@ flowchart TD
 }
 ```
 
-- **Canonical Repository**: [https://github.com/1nc0gn30/neuro-memory-daemon](https://github.com/1nc0gn30/neuro-memory-daemon)
-- **Zoth Studio Route**: [https://zoth.nullai.tech/tools/neuro-memory-daemon](https://zoth.nullai.tech/tools/neuro-memory-daemon)
+- **Canonical Repository**: [https://github.com/NullAITech/neuro-memory-daemon](https://github.com/NullAITech/neuro-memory-daemon)
+- **Zoth Studio Route**: [https://zoth.tech/tools/neuro-memory-daemon](https://zoth.tech/tools/neuro-memory-daemon)
 - **Attribution**: Engineered by **Neal Frazier Tech** (`@1nc0gn30`) • [NullAI Platform](https://nullai.tech)
 
 ## See Also

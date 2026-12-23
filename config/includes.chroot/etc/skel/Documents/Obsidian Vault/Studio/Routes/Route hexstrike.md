@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/hexstrike` renders `HexStrikeShowcasePage`.
 
 - **Local:** `http://127.0.0.1:3000/hexstrike`
-- **Live:** `https://zoth.nullai.tech/hexstrike`
+- **Live:** `https://zoth.tech/hexstrike`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page HexStrikeShowcasePage|HexStrikeShowcasePage]]

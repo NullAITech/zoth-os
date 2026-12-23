@@ -16,7 +16,7 @@ local_port: 8108
 cli_binary: "etsy-connector"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/etsy-connector"
+github: "https://github.com/NullAITech/etsy-connector"
 live_url: "http://127.0.0.1:8108"
 studio_url: "http://127.0.0.1:3000/tools/etsy-connector"
 braille_shape: "lotus"
@@ -42,7 +42,7 @@ braille_archetype: "13-Tag SEO Matrix & Printify/Gelato POD Bridge"
 | **Studio God-Mode Route** | [http://127.0.0.1:3000/tools/etsy-connector](http://127.0.0.1:3000/tools/etsy-connector) |
 | **CLI & TUI Binaries** | `/usr/local/bin/etsy-connector` · `/usr/local/bin/etsy-connector-tui` |
 | **Staging Path** | `/opt/etsy-connector/` (lean `< 1 MiB` chroot & host staging) |
-| **GitHub Repository** | [https://github.com/1nc0gn30/etsy-connector](https://github.com/1nc0gn30/etsy-connector) |
+| **GitHub Repository** | [https://github.com/NullAITech/etsy-connector](https://github.com/NullAITech/etsy-connector) |
 | **License & Pricing** | **100% Free & Open-Access** ($0) • Zero Paywalls |
 | **Support Rails** | [Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` |
 

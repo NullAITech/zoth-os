@@ -20,7 +20,7 @@ TOOL_CATEGORY = "Media & 3D"
 TOOL_PORT = 8134
 _LOCAL_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO_DIR = _LOCAL_ROOT if os.path.isfile(os.path.join(_LOCAL_ROOT, "server.py")) else "/opt/reality-shader-forge"
-STUDIO_URL = f"https://zoth.nullai.tech/tools/{TOOL_ID}"
+STUDIO_URL = f"https://zoth.tech/tools/{TOOL_ID}"
 LOCAL_PORT_URL = f"http://127.0.0.1:{TOOL_PORT}"
 
 REALITIES = {

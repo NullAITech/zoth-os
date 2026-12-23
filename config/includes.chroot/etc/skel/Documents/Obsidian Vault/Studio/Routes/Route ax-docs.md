@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/ax/docs` renders `AXPage`.
 
 - **Local:** `http://127.0.0.1:3000/ax/docs`
-- **Live:** `https://zoth.nullai.tech/ax/docs`
+- **Live:** `https://zoth.tech/ax/docs`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page AXPage|AXPage]]

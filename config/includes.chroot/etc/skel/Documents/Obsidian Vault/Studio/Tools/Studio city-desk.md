@@ -15,7 +15,7 @@ local_port: 8087
 cli_binary: "city-desk"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/city-desk"
+github: "https://github.com/NullAITech/city-desk"
 live_url: "http://127.0.0.1:8087"
 studio_url: "http://127.0.0.1:3000/tools/city-desk"
 workstation_shot: "Studio/Tools/Artifacts/city-desk/city-desk_05_gui_standalone_hero_and_synthesizer.jpg"
@@ -48,7 +48,7 @@ cli_shot: "Studio/Tools/Artifacts/city-desk/city-desk_04_tui_build_and_json_tele
 | **Local Port & URL** | `:8087` • [http://127.0.0.1:8087](http://127.0.0.1:8087) |
 | **Studio God-Mode Route** | [http://127.0.0.1:3000/tools/city-desk](http://127.0.0.1:3000/tools/city-desk) |
 | **CLI Binary** | `/usr/local/bin/city-desk` • `~/.local/bin/city-desk` |
-| **GitHub Repository** | [https://github.com/1nc0gn30/city-desk](https://github.com/1nc0gn30/city-desk) |
+| **GitHub Repository** | [https://github.com/NullAITech/city-desk](https://github.com/NullAITech/city-desk) |
 | **License & Pricing** | **100% Free & Open-Access** ($0) • Zero Paywalls |
 | **Support Rails** | [☕ Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` |
 

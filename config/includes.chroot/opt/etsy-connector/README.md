@@ -106,4 +106,4 @@ PYTHONPATH=src pytest -q tests
 
 - MIT License — 100% Free & Open Access.
 - Optional support: [Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) · Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`
-- **Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform** · [GitHub](https://github.com/1nc0gn30/etsy-connector) · [NullAI](https://nullai.tech)
+- **Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform** · [GitHub](https://github.com/NullAITech/etsy-connector) · [NullAI](https://nullai.tech)

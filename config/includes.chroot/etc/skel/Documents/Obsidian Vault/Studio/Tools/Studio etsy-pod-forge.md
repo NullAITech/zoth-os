@@ -17,7 +17,7 @@ cli_binary: "etsy-pod-forge"
 mcp_tools: 6
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/etsy-pod-forge"
+github: "https://github.com/NullAITech/etsy-pod-forge"
 live_url: "http://127.0.0.1:8107"
 studio_url: "http://127.0.0.1:3000/tools/etsy-pod-forge"
 ---
@@ -41,7 +41,7 @@ studio_url: "http://127.0.0.1:3000/tools/etsy-pod-forge"
 | **Studio God-Mode Route** | `http://127.0.0.1:3000/tools/etsy-pod-forge` |
 | **CLI & TUI Binaries** | `/usr/local/bin/etsy-pod-forge` · `/usr/local/bin/etsy-pod-forge-tui` (4-way synced) |
 | **Stdio MCP Server** | `etsy-pod-forge mcp` (`6` tools: `pod_list_cadres`, `pod_generate_canvas`, `pod_generate_mockup`, `pod_synthesize_listing`, `pod_calculate_margins`, `pod_search_prompts`) |
-| **GitHub Repository** | [https://github.com/1nc0gn30/etsy-pod-forge](https://github.com/1nc0gn30/etsy-pod-forge) |
+| **GitHub Repository** | [https://github.com/NullAITech/etsy-pod-forge](https://github.com/NullAITech/etsy-pod-forge) |
 | **License & Pricing** | **100% Free & Open-Access** (`$0`) • Zero Paywalls |
 | **Support Rails** | [Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` |
 

@@ -113,4 +113,4 @@ GhidraMCP Binary Reverse Engineering Bridge is 100% free and open-access softwar
 - **Stripe**: [☕ Buy Us a Coffee](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - **Solana Tip**: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` (`solana:GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`)
 
-MIT License — **Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform** ([GitHub](https://github.com/1nc0gn30/ghidra-mcp-bridge) · [nullai.tech](https://nullai.tech)).
+MIT License — **Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform** ([GitHub](https://github.com/NullAITech/ghidra-mcp-bridge) · [nullai.tech](https://nullai.tech)).

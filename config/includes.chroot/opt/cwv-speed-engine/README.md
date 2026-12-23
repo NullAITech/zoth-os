@@ -20,7 +20,7 @@ Core Web Vitals diagnostic engine, HTML AST speed transformer, W3C Speculation R
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/cwv-speed-engine.git
+git clone https://github.com/NullAITech/cwv-speed-engine.git
 cd cwv-speed-engine
 
 # Launch the hardened Speed Studio UI and REST API on 127.0.0.1:8128
@@ -116,4 +116,4 @@ CWV Speed Engine is **100% free and open access**. Optional community support:
 - **Stripe**: [Buy Us a Coffee](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - **Solana Tip**: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`
 
-Engineered by Neal Frazier Tech ([@1nc0gn30](https://github.com/1nc0gn30/cwv-speed-engine)) • [NullAI Platform](https://nullai.tech)
+Engineered by Neal Frazier Tech ([@1nc0gn30](https://github.com/NullAITech/cwv-speed-engine)) • [NullAI Platform](https://nullai.tech)

@@ -16,7 +16,7 @@ local_port: 8088
 cli_binary: "envguard-secrets-vault"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/envguard-secrets-vault"
+github: "https://github.com/NullAITech/envguard-secrets-vault"
 live_url: "http://127.0.0.1:8088"
 studio_url: "http://127.0.0.1:3000/tools/envguard-secrets-vault"
 braille_shape: "astrolabe"
@@ -44,7 +44,7 @@ braille_archetype: "Sacred Orbital Armillary Sphere"
 | **Studio Route** | [http://127.0.0.1:3000/tools/envguard-secrets-vault](http://127.0.0.1:3000/tools/envguard-secrets-vault) |
 | **Systemd Unit** | `~/.config/systemd/user/envguard-secrets-vault.service` -> `/opt/envguard-secrets-vault/server.py` |
 | **CLI & TUI Binaries** | `/usr/local/bin/envguard-secrets-vault` · `/usr/local/bin/envguard-secrets-vault-tui` |
-| **GitHub Repository** | [https://github.com/1nc0gn30/envguard-secrets-vault](https://github.com/1nc0gn30/envguard-secrets-vault) |
+| **GitHub Repository** | [https://github.com/NullAITech/envguard-secrets-vault](https://github.com/NullAITech/envguard-secrets-vault) |
 | **License & Pricing** | MIT — 100% Free & Open-Access ($0) |
 | **Optional Support** | [Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` |
 

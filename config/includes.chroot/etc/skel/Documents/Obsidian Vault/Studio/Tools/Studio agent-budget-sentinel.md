@@ -15,7 +15,7 @@ local_port: 8110
 cli_binary: "agent-budget-sentinel"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/agent-budget-sentinel"
+github: "https://github.com/NullAITech/agent-budget-sentinel"
 live_url: "http://127.0.0.1:8110"
 studio_url: "http://127.0.0.1:3000/tools/agent-budget-sentinel"
 workstation_shot: "agent-budget-sentinel_08_gui_runaway_burst_tripped.jpg"
@@ -48,7 +48,7 @@ cli_shot: "agent-budget-sentinel_04_cli_trip_and_reset.jpg"
 | **Local Port & URL** | `:8110` (Web Deck) & `:8111` (Proxy) • [http://127.0.0.1:8110](http://127.0.0.1:8110) |
 | **Studio God-Mode Route** | [http://127.0.0.1:3000/tools/agent-budget-sentinel](http://127.0.0.1:3000/tools/agent-budget-sentinel) |
 | **CLI Binary** | `/usr/local/bin/agent-budget-sentinel` • `~/.local/bin/agent-budget-sentinel` |
-| **GitHub Repository** | [https://github.com/1nc0gn30/agent-budget-sentinel](https://github.com/1nc0gn30/agent-budget-sentinel) |
+| **GitHub Repository** | [https://github.com/NullAITech/agent-budget-sentinel](https://github.com/NullAITech/agent-budget-sentinel) |
 | **License & Pricing** | **100% Free & Open-Access** ($0) • Zero Paywalls |
 | **Support Rails** | [☕ Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` |
 

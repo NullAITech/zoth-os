@@ -141,14 +141,14 @@ def render_head(title: str, slug: str, escaped_desc: str, schema_graph: str) -> 
   <meta property="og:description" content="{escaped_desc}">
   <meta property="og:url" content="{site_url}">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://zoth.nullai.tech/brand/ghostbyte-dark.png">
+  <meta property="og:image" content="https://zoth.tech/brand/ghostbyte-dark.png">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@1nc0gn30">
   <meta name="twitter:creator" content="@1nc0gn30">
   <meta name="twitter:title" content="{title}">
   <meta name="twitter:description" content="{escaped_desc}">
-  <meta name="twitter:image" content="https://zoth.nullai.tech/brand/ghostbyte-dark.png">
+  <meta name="twitter:image" content="https://zoth.tech/brand/ghostbyte-dark.png">
 
   <script type="application/ld+json">
 {schema_graph}

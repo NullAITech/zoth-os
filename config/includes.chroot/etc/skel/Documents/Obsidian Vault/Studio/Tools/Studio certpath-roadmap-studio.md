@@ -15,7 +15,7 @@ local_port: 8093
 cli_binary: "certpath-roadmap-studio"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/certpath-roadmap-studio"
+github: "https://github.com/NullAITech/certpath-roadmap-studio"
 live_url: "http://127.0.0.1:8093"
 studio_url: "http://127.0.0.1:3000/tools/certpath-roadmap-studio"
 workstation_shot: "Artifacts/certpath-roadmap-studio/certpath-roadmap-studio_06_gui_standalone_dag_canvas.jpg"

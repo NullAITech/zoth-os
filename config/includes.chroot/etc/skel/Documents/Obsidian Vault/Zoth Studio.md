@@ -21,7 +21,7 @@ stdp_weight: 0.99
 
 # ⚡ Zoth Studio v2 — Sovereign AI Workstation & 3D Multi-World (`:3000` & `zoth.nullai.tech`)
 
-**Vite + React 19 + MUI 5 + Three.js / WebGL** sovereign AI engineering platform running locally on `http://127.0.0.1:3000` and publicly at [https://zoth.nullai.tech](https://zoth.nullai.tech).
+**Vite + React 19 + MUI 5 + Three.js / WebGL** sovereign AI engineering platform running locally on `http://127.0.0.1:3000` and publicly at [https://zoth.tech](https://zoth.tech).
 
 > [!important] 100% Free & Open-Access Architecture (Zero Paywalls)
 > All **85 Sovereign Tools** in `src/data/toolsData.js` are **100% free, unlocked, and open-access ($0.00)** with zero blur locks, zero license modals, and zero paywalls. Optional patronage is supported via a clean **"☕ Buy Us a Coffee"** link (`https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X`) and Solana tip address (`GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`).
@@ -33,7 +33,7 @@ stdp_weight: 0.99
 | Property | Value |
 | :--- | :--- |
 | **Primary Repository** | `/opt/zoth-studio-v2` → [https://github.com/NullAITech/zoth-studio-v2](https://github.com/NullAITech/zoth-studio-v2) |
-| **Public Production URL** | [https://zoth.nullai.tech](https://zoth.nullai.tech) |
+| **Public Production URL** | [https://zoth.tech](https://zoth.tech) |
 | **Local Workstation URL** | `http://127.0.0.1:3000` (bypass route intros anytime with `?intro=0`) |
 | **System Bundle Mirror** | `/opt/zoth-studio/dist/` (synced into [[Zoth OS]] chroot) |
 | **CLI Launcher** | `zoth-studio` / `npx @nullaitech/zoth` |

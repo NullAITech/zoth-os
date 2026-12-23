@@ -15,7 +15,7 @@ local_port: 8116
 cli_binary: "gelato-connector"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/gelato-connector"
+github: "https://github.com/NullAITech/gelato-connector"
 live_url: "http://127.0.0.1:8116"
 studio_url: "http://127.0.0.1:3000/tools/gelato-connector"
 workstation_shot: "Studio/Tools/Artifacts/gelato-connector/gelato-connector_07_gui_standalone_margin_router.jpg"

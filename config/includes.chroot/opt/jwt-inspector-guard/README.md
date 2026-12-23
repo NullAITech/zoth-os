@@ -4,7 +4,7 @@
 
 Offline JWT decoder, HMAC/RSA/ECDSA verifier, claims validator, linter, DPoP tool, and JWKS simulator (Python stdlib only).
 
-[![CI](https://github.com/1nc0gn30/jwt-inspector-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/1nc0gn30/jwt-inspector-guard/actions/workflows/ci.yml)
+[![CI](https://github.com/NullAITech/jwt-inspector-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/NullAITech/jwt-inspector-guard/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue?style=flat-square)](pyproject.toml)
 [![Port 8124](https://img.shields.io/badge/loopback-127.0.0.1%3A8124-lightgrey?style=flat-square)](#quickstart)
@@ -18,7 +18,7 @@ Offline JWT decoder, HMAC/RSA/ECDSA verifier, claims validator, linter, DPoP too
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/jwt-inspector-guard.git
+git clone https://github.com/NullAITech/jwt-inspector-guard.git
 cd jwt-inspector-guard
 python3 -m pip install -e .
 jwt-inspector-guard --version

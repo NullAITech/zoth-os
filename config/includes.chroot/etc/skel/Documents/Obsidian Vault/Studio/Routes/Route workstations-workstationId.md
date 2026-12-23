@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/workstations/:workstationId` renders local `WorkstationRedirect` in `zoth-studio-v2/src/App.jsx`, which `<Navigate>`s to `/tools/:workstationId`. It is not a page.
 
 - **Local:** `http://127.0.0.1:3000/workstations/:workstationId`
-- **Live:** `https://zoth.nullai.tech/workstations/:workstationId`
+- **Live:** `https://zoth.tech/workstations/:workstationId`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Redirects to:** [[Route tools-toolId|/tools/:toolId]] · [[Page RealToolWorkspacePage|RealToolWorkspacePage]]

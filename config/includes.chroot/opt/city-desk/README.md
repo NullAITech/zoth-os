@@ -55,7 +55,7 @@ city-desk/
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/city-desk.git
+git clone https://github.com/NullAITech/city-desk.git
 cd city-desk
 
 # Compile all 1,000 localized trade pages, legal pages, sitemaps, and JSON indexes

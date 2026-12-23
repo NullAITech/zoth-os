@@ -36,8 +36,8 @@ stdp_weight: 0.99
 | **Full ISO Version** | `v3.4.0` (`VERSION` = `3.4.0` in `NullAITech/zoth-os`) |
 | **Lite Web OS Version** | `v1.1.0` (`NullAITech/zothos-lite` on port `:8145`) |
 | **Primary GitHub Repo** | `/opt/zoth-os` → [https://github.com/NullAITech/zoth-os](https://github.com/NullAITech/zoth-os) (`main`) |
-| **Mirror GitHub Repo** | [https://github.com/1nc0gn30/zoth-os](https://github.com/1nc0gn30/zoth-os) (`main`) |
-| **Official Website** | `/opt/zoth-os-website` → [https://zothos.nullai.tech](https://zothos.nullai.tech) |
+| **Mirror GitHub Repo** | [https://github.com/NullAITech/zoth-os](https://github.com/NullAITech/zoth-os) (`main`) |
+| **Official Website** | `/opt/zoth-os-website` → [https://zoth.tech/os](https://zoth.tech/os) |
 | **Chroot Skeleton Path** | `/opt/zoth-os/config/includes.chroot/` (synced with [[Repo vs Live OS]]) |
 | **Architect** | 1nc0gn30 (`@1nc0gn30`) • [NullAI Platform](https://nullai.tech) • [1nc0gn30.si](https://1nc0gn30.si) |
 

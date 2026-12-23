@@ -15,7 +15,7 @@ local_port: 8118
 cli_binary: "digital-asset-forge"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/digital-asset-forge"
+github: "https://github.com/NullAITech/digital-asset-forge"
 live_url: "http://127.0.0.1:8118"
 studio_url: "http://127.0.0.1:3000/tools/digital-asset-forge"
 workstation_shot: "Studio/Tools/Artifacts/digital-asset-forge/digital-asset-forge_07_gui_standalone_hero_cockpit.jpg"

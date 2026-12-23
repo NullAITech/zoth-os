@@ -24,7 +24,7 @@ stdp_weight: 0.99
 Interactive **3D WebGL Hermetic Sanctuary**, **B.O.T.A. (Builders of the Adytum) Major Arcana Diorama**, and playable **Trials of Wisdom** video-game engine spanning all **22 Major Arcana Keys (`0 The Fool` → `XXI The World`)** inside **[[Zoth Studio]] (`/adytum`)**, **[[Zoth Civilization & Pantheon 21]] (`:8120` / `:9393`)**, **[[ZothOS-Lite Web Desktop]] (`:8145`)**, and the standalone **Adytum Alchemist AI Workflow (`:8099`)**.
 
 > [!tip] Live Routes & Repositories
-> - **Zoth Studio v2 3D Sanctuary**: `http://127.0.0.1:3000/adytum` ([https://zoth.nullai.tech/adytum](https://zoth.nullai.tech/adytum))
+> - **Zoth Studio v2 3D Sanctuary**: `http://127.0.0.1:3000/adytum` ([https://zoth.tech/adytum](https://zoth.tech/adytum))
 > - **Standalone Repository & CLI**: `/opt/adytum-alchemist-ai-workflow` (`adytum` / `adytum-tui` on `:8099`)
 > - **3D Engine Modules**: `src/components/AdytumTarotEngine3D.jsx` + `src/data/adytumArcana3DData.js`
 

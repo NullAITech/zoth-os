@@ -4,8 +4,8 @@ name: Agent Mock Twin
 category: Simulation & Testing
 local_port: 8097
 studio_route: http://127.0.0.1:3000/tools/agent-mock-twin
-web_url: https://agent-mock-twin.nullai.tech
-repo: https://github.com/1nc0gn30/agent-mock-twin
+web_url: https://zoth.tech/tools/agent-mock-twin
+repo: https://github.com/NullAITech/agent-mock-twin
 cli_binary: /usr/local/bin/agent-mock-twin
 test_status: PASS (12-Step Gallery Verified)
 access_tier: 100% Free & Open Access (Zero Paywalls)

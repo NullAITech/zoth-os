@@ -9,7 +9,7 @@ proxy_port: 8195
 local_url: http://127.0.0.1:8095
 studio_url: http://127.0.0.1:3000/tools/agent-egress-sentinel
 live_url: https://agent-egress.nullai.tech
-github_url: https://github.com/1nc0gn30/agent-egress-sentinel
+github_url: https://github.com/NullAITech/agent-egress-sentinel
 cli_bin: /usr/local/bin/agent-egress-sentinel
 repo_path: /opt/agent-egress-sentinel
 license: 100% Free & Open Access

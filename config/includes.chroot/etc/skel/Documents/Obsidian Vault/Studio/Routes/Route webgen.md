@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/webgen` renders `WebGenShowcasePage`.
 
 - **Local:** `http://127.0.0.1:3000/webgen`
-- **Live:** `https://zoth.nullai.tech/webgen`
+- **Live:** `https://zoth.tech/webgen`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page WebGenShowcasePage|WebGenShowcasePage]]

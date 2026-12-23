@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/docs/math/:pillarId` renders `MathPillarDetailPage`.
 
 - **Local:** `http://127.0.0.1:3000/docs/math/:pillarId`
-- **Live:** `https://zoth.nullai.tech/docs/math/:pillarId`
+- **Live:** `https://zoth.tech/docs/math/:pillarId`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page MathPillarDetailPage|MathPillarDetailPage]]

@@ -15,7 +15,7 @@ local_port: 8127
 cli_binary: "aeo-graph-engine"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/aeo-graph-engine"
+github: "https://github.com/NullAITech/aeo-graph-engine"
 live_url: "http://127.0.0.1:8127"
 studio_url: "http://127.0.0.1:3000/tools/aeo-graph-engine"
 workstation_shot: "aeo-graph-engine_06_gui_workstation_scanner.jpg"
@@ -48,7 +48,7 @@ cli_shot: "aeo-graph-engine_03_cli_bundle_and_visual_ascii.jpg"
 | **Local Port & URL** | `:8127` • [http://127.0.0.1:8127](http://127.0.0.1:8127) |
 | **Studio God-Mode Route** | [http://127.0.0.1:3000/tools/aeo-graph-engine](http://127.0.0.1:3000/tools/aeo-graph-engine) |
 | **CLI Binary** | `/usr/local/bin/aeo-graph-engine` • `~/.local/bin/aeo-graph-engine` |
-| **GitHub Repository** | [https://github.com/1nc0gn30/aeo-graph-engine](https://github.com/1nc0gn30/aeo-graph-engine) |
+| **GitHub Repository** | [https://github.com/NullAITech/aeo-graph-engine](https://github.com/NullAITech/aeo-graph-engine) |
 | **License & Pricing** | **100% Free & Open-Access** ($0) • Zero Paywalls |
 | **Support Rails** | [☕ Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` |
 

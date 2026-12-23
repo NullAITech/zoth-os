@@ -65,8 +65,8 @@ curl -sS http://127.0.0.1:8094/api/stats
 neuro-memory-daemon-tui --status
 ```
 
-- **Canonical Repository**: [https://github.com/1nc0gn30/neuro-memory-daemon](https://github.com/1nc0gn30/neuro-memory-daemon)
-- **Zoth Studio Route**: [https://zoth.nullai.tech/tools/neuro-memory-daemon](https://zoth.nullai.tech/tools/neuro-memory-daemon)
+- **Canonical Repository**: [https://github.com/NullAITech/neuro-memory-daemon](https://github.com/NullAITech/neuro-memory-daemon)
+- **Zoth Studio Route**: [https://zoth.tech/tools/neuro-memory-daemon](https://zoth.tech/tools/neuro-memory-daemon)
 
 ## See Also
 

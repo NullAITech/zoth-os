@@ -97,7 +97,7 @@ def main():
         "version": TOOL_VERSION,
         "category": TOOL_CATEGORY,
         "installed": os.path.exists(REPO_DIR),
-        "studio_url": "https://zoth.nullai.tech/tools/zoth-scene-foundry",
+        "studio_url": "https://zoth.tech/tools/zoth-scene-foundry",
         "local_url": LOCAL_PORT_URL,
         "local_port": TOOL_PORT,
         "daemon_active": daemon_health is not None,

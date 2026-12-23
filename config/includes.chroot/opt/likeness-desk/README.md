@@ -58,7 +58,7 @@
 
 ```bash
 # 1. Clone and launch in lazy-GPU preview mode (safe on laptops without warming CUDA)
-git clone https://github.com/1nc0gn30/likeness-desk.git
+git clone https://github.com/NullAITech/likeness-desk.git
 cd likeness-desk
 LIKENESS_LAZY_GPU=1 node server.js
 
@@ -99,4 +99,4 @@ Optional voluntary support:
 - **Stripe**: [☕ Buy Us a Coffee](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - **Solana Tip Address**: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` (`solana:GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`)
 
-Engineered by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30) • [https://github.com/1nc0gn30/likeness-desk](https://github.com/1nc0gn30/likeness-desk)) • **NullAI Platform** ([https://nullai.tech](https://nullai.tech)).
+Engineered by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30) • [https://github.com/NullAITech/likeness-desk](https://github.com/NullAITech/likeness-desk)) • **NullAI Platform** ([https://nullai.tech](https://nullai.tech)).

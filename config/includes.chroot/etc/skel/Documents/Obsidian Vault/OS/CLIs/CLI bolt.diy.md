@@ -8,13 +8,13 @@ aliases: ["bolt.diy"]
 
 Chroot entry is a symlink → `bolt-diy`.
 
-============================================================================== Zoth WebGen — localized full-stack site foundry ============================================================================== Platform: ZothOS • NullAI Author: 1nc0gn30 (@1nc0gn30) Repository: https://github.com/1nc0gn30/zoth-webgen ==============================================================================
+============================================================================== Zoth WebGen — localized full-stack site foundry ============================================================================== Platform: ZothOS • NullAI Author: 1nc0gn30 (@1nc0gn30) Repository: https://github.com/NullAITech/zoth-webgen ==============================================================================
 
 Image CLI `bolt.diy` at `/usr/local/bin/bolt.diy` (executable, 5,350 bytes).
 
 **Shebang / kind:** `/usr/bin/env bash`
 
-Zoth WebGen — localized full-stack site foundry Platform: ZothOS • NullAI Author: 1nc0gn30 (@1nc0gn30) Repository: https://github.com/1nc0gn30/zoth-webgen
+Zoth WebGen — localized full-stack site foundry Platform: ZothOS • NullAI Author: 1nc0gn30 (@1nc0gn30) Repository: https://github.com/NullAITech/zoth-webgen
 
 Live host also has `/usr/local/bin/bolt.diy` after the repo↔OS sync.
 

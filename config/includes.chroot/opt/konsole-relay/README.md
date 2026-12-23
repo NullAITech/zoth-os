@@ -122,5 +122,5 @@ python3 -W error::ResourceWarning -m unittest discover -s tests -v
 ---
 
 Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform  
-Website: https://nullai.tech • Source: https://github.com/1nc0gn30/konsole-relay  
+Website: https://nullai.tech • Source: https://github.com/NullAITech/konsole-relay  
 100% Free & Open Access — Support development: [☕ Buy Us a Coffee](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`

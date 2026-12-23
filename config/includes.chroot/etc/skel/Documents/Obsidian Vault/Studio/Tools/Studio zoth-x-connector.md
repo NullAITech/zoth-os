@@ -42,4 +42,4 @@ tags:
    - Supports `--help`, `--status`, `--json`, `run`, `timer start`, `timer stop`, and `serve`.
 3. **Interactive GUI Workstations**:
    - **Standalone Workstation (`http://127.0.0.1:8152`)**: Live multi-account controller, Zoth Vault OAuth configurator, systemd timer toggle, and step-by-step video/screenshot guide.
-   - **Zoth Studio Showcase (`https://zoth.nullai.tech/tools/zoth-x-connector`)**: Canonical architectural dossier, CLI reference, and repository index.
+   - **Zoth Studio Showcase (`https://zoth.tech/tools/zoth-x-connector`)**: Canonical architectural dossier, CLI reference, and repository index.

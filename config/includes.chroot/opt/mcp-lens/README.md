@@ -5,7 +5,7 @@
 **MCP Lens** (`mcp-lens`) is a zero-dependency Python 3.10+ traffic sniffer, BPE token-weight schema auditor, JSON Schema minifier, Dual-Theme Web Cockpit (`127.0.0.1:8109`), and stdio JSON-RPC 2.0 MCP server for the Model Context Protocol (MCP). It wraps any child MCP stdio process transparently while streaming JSON-RPC 2.0 frames over Server-Sent Events (`/api/events/stream`) with zero external CDN requests and hardened loopback security.
 
 - **Zoth Studio v2 Route**: [https://zoth.tech/tools/mcp-lens](https://zoth.tech/tools/mcp-lens)
-- **Repository**: [https://github.com/1nc0gn30/mcp-lens](https://github.com/1nc0gn30/mcp-lens)
+- **Repository**: [https://github.com/NullAITech/mcp-lens](https://github.com/NullAITech/mcp-lens)
 - **Default Loopback Endpoint**: `http://127.0.0.1:8109`
 
 ---
@@ -40,7 +40,7 @@ MCP Host Client (Claude Code / Cursor / ZothOS)
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/mcp-lens.git
+git clone https://github.com/NullAITech/mcp-lens.git
 cd mcp-lens
 
 # Launch the Web Cockpit & Telemetry Server on 127.0.0.1:8109 (both forms supported)
@@ -135,4 +135,4 @@ PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3 -m pytest -v
 
 - **Buy Us a Coffee (Stripe)**: [https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - **Solana Tip Address**: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` (`solana:GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`)
-- Engineered by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30) • [https://github.com/1nc0gn30/mcp-lens](https://github.com/1nc0gn30/mcp-lens)) • **NullAI Platform** ([https://nullai.tech](https://nullai.tech))
+- Engineered by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30) • [https://github.com/NullAITech/mcp-lens](https://github.com/NullAITech/mcp-lens)) • **NullAI Platform** ([https://nullai.tech](https://nullai.tech))

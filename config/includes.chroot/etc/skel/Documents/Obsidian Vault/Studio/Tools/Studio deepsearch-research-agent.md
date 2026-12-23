@@ -15,7 +15,7 @@ local_port: 8122
 cli_binary: "deepsearch-research-agent"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/deepsearch-research-agent"
+github: "https://github.com/NullAITech/deepsearch-research-agent"
 live_url: "http://127.0.0.1:8122"
 studio_url: "http://127.0.0.1:3000/tools/deepsearch-research-agent"
 workstation_shot: "Studio/Tools/Artifacts/deepsearch-research-agent/deepsearch-research-agent_07_gui_standalone_studio.jpg"

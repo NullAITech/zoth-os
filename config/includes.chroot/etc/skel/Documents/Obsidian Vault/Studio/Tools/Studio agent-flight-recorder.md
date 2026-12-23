@@ -5,7 +5,7 @@ category: Forensics & Telemetry
 port: 8104
 local_url: http://127.0.0.1:8104
 studio_url: http://127.0.0.1:3000/tools/agent-flight-recorder
-github: https://github.com/1nc0gn30/agent-flight-recorder
+github: https://github.com/NullAITech/agent-flight-recorder
 test_status: PASS (12-Step Gallery Verified)
 overflow_px: 0
 console_errors: 0

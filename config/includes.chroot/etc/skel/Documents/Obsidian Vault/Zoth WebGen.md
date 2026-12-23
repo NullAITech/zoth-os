@@ -11,7 +11,7 @@ Local full-stack site foundry. Feels like Studio + OS gold, not a generic Bolt c
 | Python engine | `NullAITech/zoth-webgen` |
 | OS launcher | `zoth-os/scripts/bolt-diy.sh` → `/usr/local/bin/bolt-diy` and `zoth-webgen` |
 
-Clone URL for launchers: `https://github.com/1nc0gn30/zoth-webgen.git` into `NullAITech/bolt.diy`.
+Clone URL for launchers: `https://github.com/NullAITech/zoth-webgen.git` into `NullAITech/bolt.diy`.
 
 ## Run
 

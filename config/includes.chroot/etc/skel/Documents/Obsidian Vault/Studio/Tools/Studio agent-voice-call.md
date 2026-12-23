@@ -15,7 +15,7 @@ local_port: 8114
 cli_binary: "agent-voice-call"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/agent-voice-call"
+github: "https://github.com/NullAITech/agent-voice-call"
 live_url: "http://127.0.0.1:8114"
 studio_url: "http://127.0.0.1:3000/tools/agent-voice-call"
 workstation_shot: "Artifacts/agent-voice-call/agent-voice-call_06_gui_standalone_cockpit.jpg"
@@ -57,7 +57,7 @@ gallery_shots:
 | **Local Port & URL** | `:8114` • [http://127.0.0.1:8114](http://127.0.0.1:8114) |
 | **Studio God-Mode Route** | [http://127.0.0.1:3000/tools/agent-voice-call](http://127.0.0.1:3000/tools/agent-voice-call) |
 | **CLI Binary** | `/usr/local/bin/agent-voice-call` • `~/.local/bin/agent-voice-call` |
-| **GitHub Repository** | [https://github.com/1nc0gn30/agent-voice-call](https://github.com/1nc0gn30/agent-voice-call) |
+| **GitHub Repository** | [https://github.com/NullAITech/agent-voice-call](https://github.com/NullAITech/agent-voice-call) |
 | **License & Pricing** | **100% Free & Open-Access** ($0) • Zero Paywalls |
 | **Support Rails** | [☕ Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` |
 

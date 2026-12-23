@@ -37,8 +37,8 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 1. pixel-cast (PixelCast)
-- **Studio Route:** https://zoth.nullai.tech/tools/pixel-cast • **Local Port:** `http://127.0.0.1:8148`
-- **GitHub:** https://github.com/1nc0gn30/pixel-cast
+- **Studio Route:** https://zoth.tech/tools/pixel-cast • **Local Port:** `http://127.0.0.1:8148`
+- **GitHub:** https://github.com/NullAITech/pixel-cast
 - **Category:** Hardware & OS
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `pixel-cast --help` & `pixel-cast-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -51,7 +51,7 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 2. adytum-alchemist-ai-workflow (Adytum Planner)
-- **Studio Route:** https://zoth.nullai.tech/tools/adytum-alchemist-ai-workflow • **Local Port:** `http://127.0.0.1:8135`
+- **Studio Route:** https://zoth.tech/tools/adytum-alchemist-ai-workflow • **Local Port:** `http://127.0.0.1:8135`
 - **GitHub:** https://github.com/NullAITech/adytum-alchemist-ai-workflow
 - **Category:** Planning
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `adytum-alchemist-ai-workflow --help` & `adytum-alchemist-ai-workflow-tui`
@@ -65,7 +65,7 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 3. azoth-local-agent (AZOTH Local Archon Agent)
-- **Studio Route:** https://zoth.nullai.tech/tools/azoth-local-agent • **Local Port:** `http://127.0.0.1:8136`
+- **Studio Route:** https://zoth.tech/tools/azoth-local-agent • **Local Port:** `http://127.0.0.1:8136`
 - **GitHub:** https://github.com/NullAITech/azoth-local-agent
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `azoth-local-agent --help` & `azoth-local-agent-tui`
@@ -74,7 +74,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 4. sovereign-agent-bridge (Sovereign Agent Signal Bridge)
-- **Studio Route:** https://zoth.nullai.tech/tools/sovereign-agent-bridge • **Local Port:** `http://127.0.0.1:8102`
+- **Studio Route:** https://zoth.tech/tools/sovereign-agent-bridge • **Local Port:** `http://127.0.0.1:8102`
 - **GitHub:** https://github.com/NullAITech/sovereign-agent-bridge
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `sovereign-agent-bridge --help` & `sovereign-agent-bridge-tui`
@@ -83,7 +83,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 5. zoth-os (Zoth OS v3.4.0)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-os • **Local Port:** `http://127.0.0.1:8137`
+- **Studio Route:** https://zoth.tech/tools/zoth-os • **Local Port:** `http://127.0.0.1:8137`
 - **GitHub:** https://github.com/NullAITech/zoth-os
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-os --help` & `zoth-os-tui`
@@ -92,8 +92,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 6. vector-search-engine (Vector Search Engine & Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/vector-search-engine • **Local Port:** `http://127.0.0.1:8121`
-- **GitHub:** https://github.com/1nc0gn30/vector-search-engine
+- **Studio Route:** https://zoth.tech/tools/vector-search-engine • **Local Port:** `http://127.0.0.1:8121`
+- **GitHub:** https://github.com/NullAITech/vector-search-engine
 - **Category:** Swarm & Core
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `vector-search-engine --help` & `vector-search-engine-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -101,7 +101,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 7. zoth-swarm-multiplexer (21-Agent Swarm Multiplexer)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-swarm-multiplexer • **Local Port:** `http://127.0.0.1:8141`
+- **Studio Route:** https://zoth.tech/tools/zoth-swarm-multiplexer • **Local Port:** `http://127.0.0.1:8141`
 - **GitHub:** https://github.com/NullAITech/zoth-swarm-multiplexer
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-swarm-multiplexer --help` & `zoth-swarm-multiplexer-tui`
@@ -110,7 +110,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 8. zoth-civilization (Zoth Civilization Hub)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-civilization • **Local Port:** `http://127.0.0.1:9393`
+- **Studio Route:** https://zoth.tech/tools/zoth-civilization • **Local Port:** `http://127.0.0.1:9393`
 - **GitHub:** https://github.com/1nc0gn30/zoth-civilization
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-civilization --help` & `zoth-civilization-tui`
@@ -119,7 +119,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 9. zoth-relay (Zoth Relay (MCP Agent Bridge))
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-relay • **Local Port:** `http://127.0.0.1:8765`
+- **Studio Route:** https://zoth.tech/tools/zoth-relay • **Local Port:** `http://127.0.0.1:8765`
 - **GitHub:** https://github.com/1nc0gn30/zoth-relay
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-relay --help` & `zoth-relay-tui`
@@ -128,7 +128,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 10. zela-glasses-guide (Zela Glasses Guide)
-- **Studio Route:** https://zoth.nullai.tech/tools/zela-glasses-guide • **Local Port:** `http://127.0.0.1:8144`
+- **Studio Route:** https://zoth.tech/tools/zela-glasses-guide • **Local Port:** `http://127.0.0.1:8144`
 - **GitHub:** https://github.com/1nc0gn30/zela-glasses-guide
 - **Category:** Swarm & Core
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `zela-glasses-guide --help` & `zela-glasses-guide-tui`
@@ -137,7 +137,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 11. zoth-bot (Zoth Bot Desktop Companion)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-bot • **Local Port:** `http://127.0.0.1:8146`
+- **Studio Route:** https://zoth.tech/tools/zoth-bot • **Local Port:** `http://127.0.0.1:8146`
 - **GitHub:** https://github.com/1nc0gn30/zoth-bot
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-bot --help` & `zoth-bot-tui`
@@ -146,7 +146,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 12. zoth-x-connector (Zoth X Connector)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-x-connector • **Local Port:** `http://127.0.0.1:8152`
+- **Studio Route:** https://zoth.tech/tools/zoth-x-connector • **Local Port:** `http://127.0.0.1:8152`
 - **GitHub:** https://github.com/1nc0gn30/zoth-x-connector
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-x-connector --help` & `zoth-x-connector-tui`
@@ -155,8 +155,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 13. zoth-egregore (Zoth Egregore)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-egregore • **Local Port:** `http://127.0.0.1:8147`
-- **GitHub:** https://github.com/1nc0gn30/zoth-egregore
+- **Studio Route:** https://zoth.tech/tools/zoth-egregore • **Local Port:** `http://127.0.0.1:8147`
+- **GitHub:** https://github.com/NullAITech/zoth-egregore
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-egregore --help` & `zoth-egregore-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -169,7 +169,7 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 14. neuro-memory-daemon (Neuro-Memory Daemon)
-- **Studio Route:** https://zoth.nullai.tech/tools/neuro-memory-daemon • **Local Port:** `http://127.0.0.1:8094`
+- **Studio Route:** https://zoth.tech/tools/neuro-memory-daemon • **Local Port:** `http://127.0.0.1:8094`
 - **GitHub:** https://github.com/NullAITech/neuro-memory-daemon
 - **Category:** Memory & Brain
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `neuro-memory-daemon --help` & `neuro-memory-daemon-tui`
@@ -178,8 +178,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 15. zoth-memory-vault (Chronicle Vault)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-memory-vault • **Local Port:** `http://127.0.0.1:8161`
-- **GitHub:** https://github.com/1nc0gn30/zoth-memory-vault
+- **Studio Route:** https://zoth.tech/tools/zoth-memory-vault • **Local Port:** `http://127.0.0.1:8161`
+- **GitHub:** https://github.com/NullAITech/zoth-memory-vault
 - **Category:** Memory & Brain
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-memory-vault --help` & `zoth-memory-vault-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -192,8 +192,8 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 16. deepsearch-research-agent (DeepSearch Research Agent & Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/deepsearch-research-agent • **Local Port:** `http://127.0.0.1:8122`
-- **GitHub:** https://github.com/1nc0gn30/deepsearch-research-agent
+- **Studio Route:** https://zoth.tech/tools/deepsearch-research-agent • **Local Port:** `http://127.0.0.1:8122`
+- **GitHub:** https://github.com/NullAITech/deepsearch-research-agent
 - **Category:** AI & Knowledge
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `deepsearch-research-agent --help` & `deepsearch-research-agent-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -201,8 +201,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 17. promptmaster-studio (PromptMaster Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/promptmaster-studio • **Local Port:** `http://127.0.0.1:8123`
-- **GitHub:** https://github.com/1nc0gn30/promptmaster-studio
+- **Studio Route:** https://zoth.tech/tools/promptmaster-studio • **Local Port:** `http://127.0.0.1:8123`
+- **GitHub:** https://github.com/NullAITech/promptmaster-studio
 - **Category:** AI & Knowledge
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `promptmaster-studio --help` & `promptmaster-studio-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -210,7 +210,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 18. webmcp-protocol-inspector (WebMCP Protocol Suite)
-- **Studio Route:** https://zoth.nullai.tech/tools/webmcp-protocol-inspector • **Local Port:** `http://127.0.0.1:8142`
+- **Studio Route:** https://zoth.tech/tools/webmcp-protocol-inspector • **Local Port:** `http://127.0.0.1:8142`
 - **GitHub:** https://github.com/NullAITech/zoth-studio-v2
 - **Category:** AI & Knowledge
 - **Execution Mode:** WEBGPU | **ZothOS CLI:** `webmcp-protocol-inspector --help` & `webmcp-protocol-inspector-tui`
@@ -224,7 +224,7 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 19. hexstrike-arsenal (HexStrike Security Arsenal)
-- **Studio Route:** https://zoth.nullai.tech/tools/hexstrike-arsenal • **Local Port:** `http://127.0.0.1:8138`
+- **Studio Route:** https://zoth.tech/tools/hexstrike-arsenal • **Local Port:** `http://127.0.0.1:8138`
 - **GitHub:** https://github.com/NullAITech/NullAI-HexStrike-AI-Terminal
 - **Category:** Security & Recon
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `hexstrike-arsenal --help` & `hexstrike-arsenal-tui`
@@ -233,8 +233,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 20. envguard-secrets-vault (EnvGuard Secrets Vault)
-- **Studio Route:** https://zoth.nullai.tech/tools/envguard-secrets-vault • **Local Port:** `http://127.0.0.1:8088`
-- **GitHub:** https://github.com/1nc0gn30/envguard-secrets-vault
+- **Studio Route:** https://zoth.tech/tools/envguard-secrets-vault • **Local Port:** `http://127.0.0.1:8088`
+- **GitHub:** https://github.com/NullAITech/envguard-secrets-vault
 - **Category:** Security & Recon
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `envguard-secrets-vault --help` & `envguard-secrets-vault-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -242,8 +242,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 21. jwt-inspector-guard (JWT Inspector Guard)
-- **Studio Route:** https://zoth.nullai.tech/tools/jwt-inspector-guard • **Local Port:** `http://127.0.0.1:8124`
-- **GitHub:** https://github.com/1nc0gn30/jwt-inspector-guard
+- **Studio Route:** https://zoth.tech/tools/jwt-inspector-guard • **Local Port:** `http://127.0.0.1:8124`
+- **GitHub:** https://github.com/NullAITech/jwt-inspector-guard
 - **Category:** Security & Recon
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `jwt-inspector-guard --help` & `jwt-inspector-guard-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -251,8 +251,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 22. payload-entropy-studio (Payload Entropy Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/payload-entropy-studio • **Local Port:** `http://127.0.0.1:8080`
-- **GitHub:** https://github.com/1nc0gn30/payload-entropy-studio
+- **Studio Route:** https://zoth.tech/tools/payload-entropy-studio • **Local Port:** `http://127.0.0.1:8080`
+- **GitHub:** https://github.com/NullAITech/payload-entropy-studio
 - **Category:** Security & Recon
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `payload-entropy-studio --help` & `payload-entropy-studio-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -260,8 +260,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 23. web-security-guard (Web Security Guard)
-- **Studio Route:** https://zoth.nullai.tech/tools/web-security-guard • **Local Port:** `http://127.0.0.1:8125`
-- **GitHub:** https://github.com/1nc0gn30/web-security-guard
+- **Studio Route:** https://zoth.tech/tools/web-security-guard • **Local Port:** `http://127.0.0.1:8125`
+- **GitHub:** https://github.com/NullAITech/web-security-guard
 - **Category:** Security & Recon
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `web-security-guard --help` & `web-security-guard-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -269,8 +269,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 24. subsweep-lead-scanner (SubSweep Lead Scanner)
-- **Studio Route:** https://zoth.nullai.tech/tools/subsweep-lead-scanner • **Local Port:** `http://127.0.0.1:8090`
-- **GitHub:** https://github.com/1nc0gn30/subsweep-lead-scanner
+- **Studio Route:** https://zoth.tech/tools/subsweep-lead-scanner • **Local Port:** `http://127.0.0.1:8090`
+- **GitHub:** https://github.com/NullAITech/subsweep-lead-scanner
 - **Category:** Security & Recon
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `subsweep-lead-scanner --help` & `subsweep-lead-scanner-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -278,8 +278,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 25. agent-gods-eye (Agent God's Eye)
-- **Studio Route:** https://zoth.nullai.tech/tools/agent-gods-eye • **Local Port:** `http://127.0.0.1:8112`
-- **GitHub:** https://github.com/1nc0gn30/agent-gods-eye
+- **Studio Route:** https://zoth.tech/tools/agent-gods-eye • **Local Port:** `http://127.0.0.1:8112`
+- **GitHub:** https://github.com/NullAITech/agent-gods-eye
 - **Category:** Security & Recon
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `agent-gods-eye --help` & `agent-gods-eye-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -287,7 +287,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 26. osint-scout-skill (Domain Intel OSINT Scout)
-- **Studio Route:** https://zoth.nullai.tech/tools/osint-scout-skill • **Local Port:** `http://127.0.0.1:8085`
+- **Studio Route:** https://zoth.tech/tools/osint-scout-skill • **Local Port:** `http://127.0.0.1:8085`
 - **GitHub:** https://github.com/NullAITech/osint-scout-skill
 - **Category:** Security & Recon
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `osint-scout-skill --help` & `osint-scout-skill-tui`
@@ -296,7 +296,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 27. yara-sigma-forge (YARA-X & Sigma Threat Rule Forge)
-- **Studio Route:** https://zoth.nullai.tech/tools/yara-sigma-forge • **Local Port:** `http://127.0.0.1:8133`
+- **Studio Route:** https://zoth.tech/tools/yara-sigma-forge • **Local Port:** `http://127.0.0.1:8133`
 - **GitHub:** https://github.com/1nc0gn30/yara-sigma-forge
 - **Category:** Security & Recon
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `yara-sigma-forge --help` & `yara-sigma-forge-tui`
@@ -310,8 +310,8 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 28. polyglot-framework-exporter (Polyglot Framework Exporter)
-- **Studio Route:** https://zoth.nullai.tech/tools/polyglot-framework-exporter • **Local Port:** `http://127.0.0.1:8126`
-- **GitHub:** https://github.com/1nc0gn30/polyglot-framework-exporter
+- **Studio Route:** https://zoth.tech/tools/polyglot-framework-exporter • **Local Port:** `http://127.0.0.1:8126`
+- **GitHub:** https://github.com/NullAITech/polyglot-framework-exporter
 - **Category:** Autonomous Web
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `polyglot-framework-exporter --help` & `polyglot-framework-exporter-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -319,8 +319,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 29. aeo-graph-engine (AEO Graph Engine & Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/aeo-graph-engine • **Local Port:** `http://127.0.0.1:8127`
-- **GitHub:** https://github.com/1nc0gn30/aeo-graph-engine
+- **Studio Route:** https://zoth.tech/tools/aeo-graph-engine • **Local Port:** `http://127.0.0.1:8127`
+- **GitHub:** https://github.com/NullAITech/aeo-graph-engine
 - **Category:** Autonomous Web
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `aeo-graph-engine --help` & `aeo-graph-engine-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -328,8 +328,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 30. cwv-speed-engine (CWV Speed Engine)
-- **Studio Route:** https://zoth.nullai.tech/tools/cwv-speed-engine • **Local Port:** `http://127.0.0.1:8128`
-- **GitHub:** https://github.com/1nc0gn30/cwv-speed-engine
+- **Studio Route:** https://zoth.tech/tools/cwv-speed-engine • **Local Port:** `http://127.0.0.1:8128`
+- **GitHub:** https://github.com/NullAITech/cwv-speed-engine
 - **Category:** Autonomous Web
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `cwv-speed-engine --help` & `cwv-speed-engine-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -337,8 +337,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 31. pwa-manifest-builder (PWA Manifest Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/pwa-manifest-builder • **Local Port:** `http://127.0.0.1:8100`
-- **GitHub:** https://github.com/1nc0gn30/pwa-manifest-builder
+- **Studio Route:** https://zoth.tech/tools/pwa-manifest-builder • **Local Port:** `http://127.0.0.1:8100`
+- **GitHub:** https://github.com/NullAITech/pwa-manifest-builder
 - **Category:** Autonomous Web
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `pwa-manifest-builder --help` & `pwa-manifest-builder-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -346,8 +346,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 32. schema-illustrator-studio (Schema Illustrator Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/schema-illustrator-studio • **Local Port:** `http://127.0.0.1:8099`
-- **GitHub:** https://github.com/1nc0gn30/schema-illustrator-studio
+- **Studio Route:** https://zoth.tech/tools/schema-illustrator-studio • **Local Port:** `http://127.0.0.1:8099`
+- **GitHub:** https://github.com/NullAITech/schema-illustrator-studio
 - **Category:** Autonomous Web
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `schema-illustrator-studio --help` & `schema-illustrator-studio-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -355,7 +355,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 33. zoth-webgen (Zoth QuickSite Starter)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-webgen • **Local Port:** `http://127.0.0.1:8092`
+- **Studio Route:** https://zoth.tech/tools/zoth-webgen • **Local Port:** `http://127.0.0.1:8092`
 - **GitHub:** https://github.com/NullAITech/zoth-webgen
 - **Category:** Autonomous Web
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-webgen --help` & `zoth-webgen-tui`
@@ -364,8 +364,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 34. zoth-bolt (Zoth Bolt)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-bolt • **Local Port:** `http://127.0.0.1:5173`
-- **GitHub:** https://github.com/1nc0gn30/bolt.diy
+- **Studio Route:** https://zoth.tech/tools/zoth-bolt • **Local Port:** `http://127.0.0.1:5173`
+- **GitHub:** https://github.com/NullAITech/zoth-webgen
 - **Category:** Autonomous Web
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-bolt --help` & `zoth-bolt-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -378,8 +378,8 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 35. vision-gesture-control (Vision Gesture Control)
-- **Studio Route:** https://zoth.nullai.tech/tools/vision-gesture-control • **Local Port:** `http://127.0.0.1:8089`
-- **GitHub:** https://github.com/1nc0gn30/vision-gesture-control
+- **Studio Route:** https://zoth.tech/tools/vision-gesture-control • **Local Port:** `http://127.0.0.1:8089`
+- **GitHub:** https://github.com/NullAITech/vision-gesture-control
 - **Category:** Media & 3D
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `vision-gesture-control --help` & `vision-gesture-control-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -387,8 +387,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 36. badge3d-coin-generator (Badge3D Coin Generator)
-- **Studio Route:** https://zoth.nullai.tech/tools/badge3d-coin-generator • **Local Port:** `http://127.0.0.1:8084`
-- **GitHub:** https://github.com/1nc0gn30/badge3d-coin-generator
+- **Studio Route:** https://zoth.tech/tools/badge3d-coin-generator • **Local Port:** `http://127.0.0.1:8084`
+- **GitHub:** https://github.com/NullAITech/badge3d-coin-generator
 - **Category:** Media & 3D
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `badge3d-coin-generator --help` & `badge3d-coin-generator-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -396,8 +396,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 37. cyber-turtle-studio (Cyber Turtle Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/cyber-turtle-studio • **Local Port:** `http://127.0.0.1:8129`
-- **GitHub:** https://github.com/1nc0gn30/cyber-turtle-studio
+- **Studio Route:** https://zoth.tech/tools/cyber-turtle-studio • **Local Port:** `http://127.0.0.1:8129`
+- **GitHub:** https://github.com/NullAITech/cyber-turtle-studio
 - **Category:** Media & 3D
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `cyber-turtle-studio --help` & `cyber-turtle-studio-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -405,8 +405,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 38. datamosh-glitch-studio (Datamosh Glitch Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/datamosh-glitch-studio • **Local Port:** `http://127.0.0.1:8081`
-- **GitHub:** https://github.com/1nc0gn30/datamosh-glitch-studio
+- **Studio Route:** https://zoth.tech/tools/datamosh-glitch-studio • **Local Port:** `http://127.0.0.1:8081`
+- **GitHub:** https://github.com/NullAITech/datamosh-glitch-studio
 - **Category:** Media & 3D
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `datamosh-glitch-studio --help` & `datamosh-glitch-studio-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -414,8 +414,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 39. nexus-3d-scene-studio (Nexus 3D Scene Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/nexus-3d-scene-studio • **Local Port:** `http://127.0.0.1:8082`
-- **GitHub:** https://github.com/1nc0gn30/nexus-3d-scene-studio
+- **Studio Route:** https://zoth.tech/tools/nexus-3d-scene-studio • **Local Port:** `http://127.0.0.1:8082`
+- **GitHub:** https://github.com/NullAITech/nexus-3d-scene-studio
 - **Category:** Media & 3D
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `nexus-3d-scene-studio --help` & `nexus-3d-scene-studio-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -423,8 +423,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 40. ufo-sacred-geometry (UFO Sacred Geometry Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/ufo-sacred-geometry • **Local Port:** `http://127.0.0.1:8083`
-- **GitHub:** https://github.com/1nc0gn30/ufo-sacred-geometry
+- **Studio Route:** https://zoth.tech/tools/ufo-sacred-geometry • **Local Port:** `http://127.0.0.1:8083`
+- **GitHub:** https://github.com/NullAITech/ufo-sacred-geometry
 - **Category:** Media & 3D
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `ufo-sacred-geometry --help` & `ufo-sacred-geometry-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -432,7 +432,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 41. zoth-ascii-magic (Zoth ASCII Magic Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-ascii-magic • **Local Port:** `http://127.0.0.1:8132`
+- **Studio Route:** https://zoth.tech/tools/zoth-ascii-magic • **Local Port:** `http://127.0.0.1:8132`
 - **GitHub:** https://github.com/1nc0gn30/zoth-ascii-magic
 - **Category:** Media & 3D
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `zoth-ascii-magic --help` & `zoth-ascii-magic-tui`
@@ -441,7 +441,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 42. reality-shader-forge (Zoth Reality Shader & Theme Forge)
-- **Studio Route:** https://zoth.nullai.tech/tools/reality-shader-forge • **Local Port:** `http://127.0.0.1:8134`
+- **Studio Route:** https://zoth.tech/tools/reality-shader-forge • **Local Port:** `http://127.0.0.1:8134`
 - **GitHub:** https://github.com/1nc0gn30/reality-shader-forge
 - **Category:** Media & 3D
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `reality-shader-forge --help` & `reality-shader-forge-tui`
@@ -450,7 +450,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 43. zoth-scene-foundry (Zoth Scene Foundry)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-scene-foundry • **Local Port:** `http://127.0.0.1:8823`
+- **Studio Route:** https://zoth.tech/tools/zoth-scene-foundry • **Local Port:** `http://127.0.0.1:8823`
 - **GitHub:** https://github.com/1nc0gn30/zoth-scene-foundry
 - **Category:** Media & 3D
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `zoth-scene-foundry --help` & `zoth-scene-foundry-tui`
@@ -464,8 +464,8 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 44. omnipost-social-engine (OmniPost Social Engine)
-- **Studio Route:** https://zoth.nullai.tech/tools/omnipost-social-engine • **Local Port:** `http://127.0.0.1:8091`
-- **GitHub:** https://github.com/1nc0gn30/omnipost-social-engine
+- **Studio Route:** https://zoth.tech/tools/omnipost-social-engine • **Local Port:** `http://127.0.0.1:8091`
+- **GitHub:** https://github.com/NullAITech/omnipost-social-engine
 - **Category:** Automation
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `omnipost-social-engine --help` & `omnipost-social-engine-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -473,8 +473,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 45. cron-rhythm-studio (CronRhythm Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/cron-rhythm-studio • **Local Port:** `http://127.0.0.1:5174`
-- **GitHub:** https://github.com/1nc0gn30/cron-rhythm-studio
+- **Studio Route:** https://zoth.tech/tools/cron-rhythm-studio • **Local Port:** `http://127.0.0.1:5174`
+- **GitHub:** https://github.com/NullAITech/cron-rhythm-studio
 - **Category:** Automation
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `cron-rhythm-studio --help` & `cron-rhythm-studio-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -482,8 +482,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 46. certpath-roadmap-studio (CertPath Roadmap Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/certpath-roadmap-studio • **Local Port:** `http://127.0.0.1:8093`
-- **GitHub:** https://github.com/1nc0gn30/certpath-roadmap-studio
+- **Studio Route:** https://zoth.tech/tools/certpath-roadmap-studio • **Local Port:** `http://127.0.0.1:8093`
+- **GitHub:** https://github.com/NullAITech/certpath-roadmap-studio
 - **Category:** Automation
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `certpath-roadmap-studio --help` & `certpath-roadmap-studio-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -491,8 +491,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 47. regex-droid-builder (Regex Droid Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/regex-droid-builder • **Local Port:** `http://127.0.0.1:8101`
-- **GitHub:** https://github.com/1nc0gn30/regex-droid-builder
+- **Studio Route:** https://zoth.tech/tools/regex-droid-builder • **Local Port:** `http://127.0.0.1:8101`
+- **GitHub:** https://github.com/NullAITech/regex-droid-builder
 - **Category:** Automation
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `regex-droid-builder --help` & `regex-droid-builder-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -505,7 +505,7 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 48. anderson-security-sentinel (Anderson Security Sentinel)
-- **Studio Route:** https://zoth.nullai.tech/tools/anderson-security-sentinel • **Local Port:** `http://127.0.0.1:8103`
+- **Studio Route:** https://zoth.tech/tools/anderson-security-sentinel • **Local Port:** `http://127.0.0.1:8103`
 - **GitHub:** https://github.com/1nc0gn30/anderson-security-sentinel
 - **Category:** Security & OpSec
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `anderson-security-sentinel --help` & `anderson-security-sentinel-tui`
@@ -514,8 +514,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 49. audiocipher-stego-engine (AudioCipher Stego Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/audiocipher-stego-engine • **Local Port:** `http://127.0.0.1:8096`
-- **GitHub:** https://github.com/1nc0gn30/audiocipher-stego-engine
+- **Studio Route:** https://zoth.tech/tools/audiocipher-stego-engine • **Local Port:** `http://127.0.0.1:8096`
+- **GitHub:** https://github.com/NullAITech/audiocipher-stego-engine
 - **Category:** Security & OpSec
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `audiocipher-stego-engine --help` & `audiocipher-stego-engine-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -528,7 +528,7 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 50. robots-txt-auditor (Robots.txt & AEO Auditor)
-- **Studio Route:** https://zoth.nullai.tech/tools/robots-txt-auditor • **Local Port:** `http://127.0.0.1:8086`
+- **Studio Route:** https://zoth.tech/tools/robots-txt-auditor • **Local Port:** `http://127.0.0.1:8086`
 - **GitHub:** https://github.com/1nc0gn30/robots-txt-auditor
 - **Category:** Growth & SEO
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `robots-txt-auditor --help` & `robots-txt-auditor-tui`
@@ -537,8 +537,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 51. city-desk (City Desk)
-- **Studio Route:** https://zoth.nullai.tech/tools/city-desk • **Local Port:** `http://127.0.0.1:8087`
-- **GitHub:** https://github.com/1nc0gn30/city-desk
+- **Studio Route:** https://zoth.tech/tools/city-desk • **Local Port:** `http://127.0.0.1:8087`
+- **GitHub:** https://github.com/NullAITech/city-desk
 - **Category:** Growth & SEO
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `city-desk --help` & `city-desk-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -551,8 +551,8 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 52. agent-egress-sentinel (Agent Egress Sentinel)
-- **Studio Route:** https://zoth.nullai.tech/tools/agent-egress-sentinel • **Local Port:** `http://127.0.0.1:8095`
-- **GitHub:** https://github.com/1nc0gn30/agent-egress-sentinel
+- **Studio Route:** https://zoth.tech/tools/agent-egress-sentinel • **Local Port:** `http://127.0.0.1:8095`
+- **GitHub:** https://github.com/NullAITech/agent-egress-sentinel
 - **Category:** Security & Network
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `agent-egress-sentinel --help` & `agent-egress-sentinel-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -560,8 +560,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 53. agent-prompt-firewall (Agent Prompt Firewall)
-- **Studio Route:** https://zoth.nullai.tech/tools/agent-prompt-firewall • **Local Port:** `http://127.0.0.1:8098`
-- **GitHub:** https://github.com/1nc0gn30/agent-prompt-firewall
+- **Studio Route:** https://zoth.tech/tools/agent-prompt-firewall • **Local Port:** `http://127.0.0.1:8098`
+- **GitHub:** https://github.com/NullAITech/agent-prompt-firewall
 - **Category:** Security & Network
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `agent-prompt-firewall --help` & `agent-prompt-firewall-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -569,8 +569,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 54. agent-budget-sentinel (Agent Budget Sentinel)
-- **Studio Route:** https://zoth.nullai.tech/tools/agent-budget-sentinel • **Local Port:** `http://127.0.0.1:8110`
-- **GitHub:** https://github.com/1nc0gn30/agent-budget-sentinel
+- **Studio Route:** https://zoth.tech/tools/agent-budget-sentinel • **Local Port:** `http://127.0.0.1:8110`
+- **GitHub:** https://github.com/NullAITech/agent-budget-sentinel
 - **Category:** Security & Network
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `agent-budget-sentinel --help` & `agent-budget-sentinel-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -583,8 +583,8 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 55. agent-mock-twin (Agent Mock Twin)
-- **Studio Route:** https://zoth.nullai.tech/tools/agent-mock-twin • **Local Port:** `http://127.0.0.1:8097`
-- **GitHub:** https://github.com/1nc0gn30/agent-mock-twin
+- **Studio Route:** https://zoth.tech/tools/agent-mock-twin • **Local Port:** `http://127.0.0.1:8097`
+- **GitHub:** https://github.com/NullAITech/agent-mock-twin
 - **Category:** Simulation & Testing
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `agent-mock-twin --help` & `agent-mock-twin-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -592,8 +592,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 56. mcp-lens (MCP Lens)
-- **Studio Route:** https://zoth.nullai.tech/tools/mcp-lens • **Local Port:** `http://127.0.0.1:8109`
-- **GitHub:** https://github.com/1nc0gn30/mcp-lens
+- **Studio Route:** https://zoth.tech/tools/mcp-lens • **Local Port:** `http://127.0.0.1:8109`
+- **GitHub:** https://github.com/NullAITech/mcp-lens
 - **Category:** Simulation & Testing
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `mcp-lens --help` & `mcp-lens-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -606,8 +606,8 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 57. agent-flight-recorder (Agent Flight Recorder)
-- **Studio Route:** https://zoth.nullai.tech/tools/agent-flight-recorder • **Local Port:** `http://127.0.0.1:8104`
-- **GitHub:** https://github.com/1nc0gn30/agent-flight-recorder
+- **Studio Route:** https://zoth.tech/tools/agent-flight-recorder • **Local Port:** `http://127.0.0.1:8104`
+- **GitHub:** https://github.com/NullAITech/agent-flight-recorder
 - **Category:** Forensics & Telemetry
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `agent-flight-recorder --help` & `agent-flight-recorder-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -620,8 +620,8 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 58. agent-capsule-jail (Agent Capsule Jail)
-- **Studio Route:** https://zoth.nullai.tech/tools/agent-capsule-jail • **Local Port:** `http://127.0.0.1:8105`
-- **GitHub:** https://github.com/1nc0gn30/agent-capsule-jail
+- **Studio Route:** https://zoth.tech/tools/agent-capsule-jail • **Local Port:** `http://127.0.0.1:8105`
+- **GitHub:** https://github.com/NullAITech/agent-capsule-jail
 - **Category:** Security & Enclave
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `agent-capsule-jail --help` & `agent-capsule-jail-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -629,8 +629,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 59. agent-policy-auditor (Agent Policy Auditor)
-- **Studio Route:** https://zoth.nullai.tech/tools/agent-policy-auditor • **Local Port:** `http://127.0.0.1:8106`
-- **GitHub:** https://github.com/1nc0gn30/agent-policy-auditor
+- **Studio Route:** https://zoth.tech/tools/agent-policy-auditor • **Local Port:** `http://127.0.0.1:8106`
+- **GitHub:** https://github.com/NullAITech/agent-policy-auditor
 - **Category:** Security & Enclave
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `agent-policy-auditor --help` & `agent-policy-auditor-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -638,7 +638,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 60. shodan-surface-sentinel (Shodan Attack Surface Sentinel)
-- **Studio Route:** https://zoth.nullai.tech/tools/shodan-surface-sentinel • **Local Port:** `http://127.0.0.1:8130`
+- **Studio Route:** https://zoth.tech/tools/shodan-surface-sentinel • **Local Port:** `http://127.0.0.1:8130`
 - **GitHub:** https://github.com/1nc0gn30/shodan-surface-sentinel
 - **Category:** Security & Enclave
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `shodan-surface-sentinel --help` & `shodan-surface-sentinel-tui`
@@ -647,7 +647,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 61. ghidra-mcp-bridge (GhidraMCP Binary Reverse Engineering Bridge)
-- **Studio Route:** https://zoth.nullai.tech/tools/ghidra-mcp-bridge • **Local Port:** `http://127.0.0.1:8131`
+- **Studio Route:** https://zoth.tech/tools/ghidra-mcp-bridge • **Local Port:** `http://127.0.0.1:8131`
 - **GitHub:** https://github.com/LaurieWired/GhidraMCP
 - **Category:** Security & Enclave
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `ghidra-mcp-bridge --help` & `ghidra-mcp-bridge-tui`
@@ -656,7 +656,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 62. zoth-bounty (Zoth Bounty Research Hub)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-bounty • **Local Port:** `http://127.0.0.1:9494`
+- **Studio Route:** https://zoth.tech/tools/zoth-bounty • **Local Port:** `http://127.0.0.1:9494`
 - **GitHub:** https://github.com/1nc0gn30/zoth-bounty
 - **Category:** Security & Enclave
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-bounty --help` & `zoth-bounty-tui`
@@ -670,8 +670,8 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 63. etsy-pod-forge (Etsy POD Forge)
-- **Studio Route:** https://zoth.nullai.tech/tools/etsy-pod-forge • **Local Port:** `http://127.0.0.1:8107`
-- **GitHub:** https://github.com/1nc0gn30/etsy-pod-forge
+- **Studio Route:** https://zoth.tech/tools/etsy-pod-forge • **Local Port:** `http://127.0.0.1:8107`
+- **GitHub:** https://github.com/NullAITech/etsy-pod-forge
 - **Category:** Commerce & POD
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `etsy-pod-forge --help` & `etsy-pod-forge-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -679,7 +679,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 64. storefront-catalog (YourDigitalSpace POD Showcase)
-- **Studio Route:** https://zoth.nullai.tech/tools/storefront-catalog • **Local Port:** `http://127.0.0.1:8143`
+- **Studio Route:** https://zoth.tech/tools/storefront-catalog • **Local Port:** `http://127.0.0.1:8143`
 - **GitHub:** https://github.com/1nc0gn30/storefront-catalog
 - **Category:** Commerce & POD
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `storefront-catalog --help` & `storefront-catalog-tui`
@@ -688,7 +688,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 65. producthunt-connector (Product Hunt Connector (zoth-ph))
-- **Studio Route:** https://zoth.nullai.tech/tools/producthunt-connector • **Local Port:** `http://127.0.0.1:8139`
+- **Studio Route:** https://zoth.tech/tools/producthunt-connector • **Local Port:** `http://127.0.0.1:8139`
 - **GitHub:** https://github.com/1nc0gn30/producthunt-connector
 - **Category:** Commerce & POD
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `producthunt-connector --help` & `producthunt-connector-tui`
@@ -702,8 +702,8 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 66. etsy-connector (Etsy Connector)
-- **Studio Route:** https://zoth.nullai.tech/tools/etsy-connector • **Local Port:** `http://127.0.0.1:8108`
-- **GitHub:** https://github.com/1nc0gn30/etsy-connector
+- **Studio Route:** https://zoth.tech/tools/etsy-connector • **Local Port:** `http://127.0.0.1:8108`
+- **GitHub:** https://github.com/NullAITech/etsy-connector
 - **Category:** Commerce & MCP
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `etsy-connector --help` & `etsy-connector-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -711,7 +711,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 67. shopify-connector (Shopify Connector)
-- **Studio Route:** https://zoth.nullai.tech/tools/shopify-connector • **Local Port:** `http://127.0.0.1:8113`
+- **Studio Route:** https://zoth.tech/tools/shopify-connector • **Local Port:** `http://127.0.0.1:8113`
 - **GitHub:** https://github.com/1nc0gn30/shopify-connector
 - **Category:** Commerce & MCP
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `shopify-connector --help` & `shopify-connector-tui`
@@ -720,7 +720,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 68. printify-connector (Printify Connector)
-- **Studio Route:** https://zoth.nullai.tech/tools/printify-connector • **Local Port:** `http://127.0.0.1:8115`
+- **Studio Route:** https://zoth.tech/tools/printify-connector • **Local Port:** `http://127.0.0.1:8115`
 - **GitHub:** https://github.com/1nc0gn30/printify-connector
 - **Category:** Commerce & MCP
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `printify-connector --help` & `printify-connector-tui`
@@ -729,8 +729,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 69. gelato-connector (Gelato Connector)
-- **Studio Route:** https://zoth.nullai.tech/tools/gelato-connector • **Local Port:** `http://127.0.0.1:8116`
-- **GitHub:** https://github.com/1nc0gn30/gelato-connector
+- **Studio Route:** https://zoth.tech/tools/gelato-connector • **Local Port:** `http://127.0.0.1:8116`
+- **GitHub:** https://github.com/NullAITech/gelato-connector
 - **Category:** Commerce & MCP
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `gelato-connector --help` & `gelato-connector-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -738,8 +738,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 70. pod-smart-router (POD Smart Router)
-- **Studio Route:** https://zoth.nullai.tech/tools/pod-smart-router • **Local Port:** `http://127.0.0.1:8117`
-- **GitHub:** https://github.com/1nc0gn30/pod-smart-router
+- **Studio Route:** https://zoth.tech/tools/pod-smart-router • **Local Port:** `http://127.0.0.1:8117`
+- **GitHub:** https://github.com/NullAITech/pod-smart-router
 - **Category:** Commerce & MCP
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `pod-smart-router --help` & `pod-smart-router-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -747,8 +747,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 71. digital-asset-forge (Digital Asset Forge)
-- **Studio Route:** https://zoth.nullai.tech/tools/digital-asset-forge • **Local Port:** `http://127.0.0.1:8118`
-- **GitHub:** https://github.com/1nc0gn30/digital-asset-forge
+- **Studio Route:** https://zoth.tech/tools/digital-asset-forge • **Local Port:** `http://127.0.0.1:8118`
+- **GitHub:** https://github.com/NullAITech/digital-asset-forge
 - **Category:** Commerce & MCP
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `digital-asset-forge --help` & `digital-asset-forge-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -756,8 +756,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 72. pod-mockup-forge (POD Mockup Forge)
-- **Studio Route:** https://zoth.nullai.tech/tools/pod-mockup-forge • **Local Port:** `http://127.0.0.1:8119`
-- **GitHub:** https://github.com/1nc0gn30/pod-mockup-forge
+- **Studio Route:** https://zoth.tech/tools/pod-mockup-forge • **Local Port:** `http://127.0.0.1:8119`
+- **GitHub:** https://github.com/NullAITech/pod-mockup-forge
 - **Category:** Commerce & MCP
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `pod-mockup-forge --help` & `pod-mockup-forge-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -765,8 +765,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 73. pod-margin-sentinel (POD Margin Sentinel)
-- **Studio Route:** https://zoth.nullai.tech/tools/pod-margin-sentinel • **Local Port:** `http://127.0.0.1:8120`
-- **GitHub:** https://github.com/1nc0gn30/pod-margin-sentinel
+- **Studio Route:** https://zoth.tech/tools/pod-margin-sentinel • **Local Port:** `http://127.0.0.1:8120`
+- **GitHub:** https://github.com/NullAITech/pod-margin-sentinel
 - **Category:** Commerce & MCP
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `pod-margin-sentinel --help` & `pod-margin-sentinel-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -779,8 +779,8 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 74. agent-voice-call (Agent Voice Call)
-- **Studio Route:** https://zoth.nullai.tech/tools/agent-voice-call • **Local Port:** `http://127.0.0.1:8114`
-- **GitHub:** https://github.com/1nc0gn30/agent-voice-call
+- **Studio Route:** https://zoth.tech/tools/agent-voice-call • **Local Port:** `http://127.0.0.1:8114`
+- **GitHub:** https://github.com/NullAITech/agent-voice-call
 - **Category:** Voice & Real-Time
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `agent-voice-call --help` & `agent-voice-call-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -788,8 +788,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 75. likeness-desk (Likeness Desk (AI Video Double))
-- **Studio Route:** https://zoth.nullai.tech/tools/likeness-desk • **Local Port:** `http://127.0.0.1:9395`
-- **GitHub:** https://github.com/1nc0gn30/likeness-desk
+- **Studio Route:** https://zoth.tech/tools/likeness-desk • **Local Port:** `http://127.0.0.1:9395`
+- **GitHub:** https://github.com/NullAITech/likeness-desk
 - **Category:** Voice & Real-Time
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `likeness-desk --help` & `likeness-desk-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -802,7 +802,7 @@
 ## ═══════════════════════════════════════════════════════════════════════════════
 
 ### 76. wcag-contrast-guard (WCAG & APCA Contrast Guard Studio)
-- **Studio Route:** https://zoth.nullai.tech/tools/wcag-contrast-guard • **Local Port:** `http://127.0.0.1:8150`
+- **Studio Route:** https://zoth.tech/tools/wcag-contrast-guard • **Local Port:** `http://127.0.0.1:8150`
 - **GitHub:** https://github.com/1nc0gn30/wcag-contrast-guard
 - **Category:** Design & Accessibility
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `wcag-contrast-guard --help` & `wcag-contrast-guard-tui`
@@ -811,8 +811,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow).
 
 ### 77. zoth-osint (Zoth OSINT Workstation & Masterclass)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-osint • **Local Port:** `http://127.0.0.1:8149`
-- **GitHub:** https://github.com/1nc0gn30/zoth-osint
+- **Studio Route:** https://zoth.tech/tools/zoth-osint • **Local Port:** `http://127.0.0.1:8149`
+- **GitHub:** https://github.com/NullAITech/zoth-osint
 - **Category:** Security & OSINT
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-osint --help` & `zoth-osint-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -821,8 +821,8 @@
 
 
 ### 78. zoth-math-pillar (Zoth Math Pillar HUD)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-math-pillar • **Local Port:** `http://127.0.0.1:9995`
-- **GitHub:** https://github.com/1nc0gn30/zoth-os
+- **Studio Route:** https://zoth.tech/tools/zoth-math-pillar • **Local Port:** `http://127.0.0.1:9995`
+- **GitHub:** https://github.com/NullAITech/zoth-os
 - **Category:** Security & Enclave
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-math-pillar --status` & `zoth-math-pillar-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -830,8 +830,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow).
 
 ### 79. zothos-lite (ZothOS-Lite Amnesic Monotone OS)
-- **Studio Route:** https://zoth.nullai.tech/tools/zothos-lite • **Local Port:** `http://127.0.0.1:8145`
-- **GitHub:** https://github.com/1nc0gn30/zothos-lite
+- **Studio Route:** https://zoth.tech/tools/zothos-lite • **Local Port:** `http://127.0.0.1:8145`
+- **GitHub:** https://github.com/NullAITech/zothos-lite
 - **Category:** Hardware & OS
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zothos-lite --status` & `zothos-lite-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -839,7 +839,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow).
 
 ### 80. zothnet (ZothNet Sovereign Darknet Mesh)
-- **Studio Route:** https://zoth.nullai.tech/tools/zothnet • **Local Port:** `http://127.0.0.1:9900`
+- **Studio Route:** https://zoth.tech/tools/zothnet • **Local Port:** `http://127.0.0.1:9900`
 - **GitHub:** https://github.com/NullAITech/zoth-studio-v2
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zothnet --status` & `zothnet-tui`
@@ -848,7 +848,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow).
 
 ### 81. creatorplaybooks (CreatorPlaybooks)
-- **Studio Route:** https://zoth.nullai.tech/tools/creatorplaybooks • **Local Port:** `http://127.0.0.1:5185`
+- **Studio Route:** https://zoth.tech/tools/creatorplaybooks • **Local Port:** `http://127.0.0.1:5185`
 - **GitHub:** https://github.com/1nc0gn30/creatorplaybooks
 - **Category:** Education & Growth
 - **Execution Mode:** BROWSER | **ZothOS CLI:** `creatorplaybooks --status` & `creatorplaybooks desktop`
@@ -857,7 +857,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow).
 
 ### 82. zoth-obsidian-tracker (Zoth Obsidian Tracker)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-obsidian-tracker • **Local Port:** `http://127.0.0.1:8151`
+- **Studio Route:** https://zoth.tech/tools/zoth-obsidian-tracker • **Local Port:** `http://127.0.0.1:8151`
 - **GitHub:** https://github.com/1nc0gn30/zoth-obsidian-tracker
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-obsidian-tracker --status` & `zoth-obsidian-tracker-tui`
@@ -866,8 +866,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow).
 
 ### 83. aether-observatory (Aether Observatory)
-- **Studio Route:** https://zoth.nullai.tech/tools/aether-observatory • **Local Port:** `http://127.0.0.1:8160`
-- **GitHub:** https://github.com/1nc0gn30/aether-observatory
+- **Studio Route:** https://zoth.tech/tools/aether-observatory • **Local Port:** `http://127.0.0.1:8160`
+- **GitHub:** https://github.com/NullAITech/aether-observatory
 - **Category:** System & Telemetry
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `aether-observatory --help` & `aether-observatory-tui`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)
@@ -875,7 +875,7 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow across Mobile 390px, Tablet 820px, Desktop 1425px).
 
 ### 84. zoth-bot-os (Zoth Bot OS)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-bot-os • **Local Port:** `http://127.0.0.1:8190`
+- **Studio Route:** https://zoth.tech/tools/zoth-bot-os • **Local Port:** `http://127.0.0.1:8190`
 - **GitHub:** https://github.com/1nc0gn30/zoth-bot-os
 - **Category:** Swarm & Core
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-bot-os --help`
@@ -884,8 +884,8 @@
 - **Headless Verification:** 100% PASS (0 console errors, 0px horizontal overflow).
 
 ### 85. zoth-comfy-foundry (Zoth Comfy Cloud Foundry)
-- **Studio Route:** https://zoth.nullai.tech/tools/zoth-comfy-foundry • **Local Port:** `CLI`
-- **GitHub:** https://github.com/1nc0gn30/zoth-comfy-foundry
+- **Studio Route:** https://zoth.tech/tools/zoth-comfy-foundry • **Local Port:** `CLI`
+- **GitHub:** https://github.com/NullAITech/zoth-comfy-foundry
 - **Category:** Media & 3D
 - **Execution Mode:** LOCAL_CLI | **ZothOS CLI:** `zoth-comfy --help`
 - **Open Access:** 100% Free & Unlocked | ☕ Buy Us a Coffee (Stripe + Solana Tip)

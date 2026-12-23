@@ -15,7 +15,7 @@ local_port: 8131
 cli_binary: "ghidra-mcp-bridge"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/ghidra-mcp-bridge"
+github: "https://github.com/NullAITech/ghidra-mcp-bridge"
 live_url: "http://127.0.0.1:8131"
 studio_url: "http://127.0.0.1:3000/tools/ghidra-mcp-bridge"
 braille_archetype: "Hexagonal CFG Lattice & Shannon Entropy Binary Engine"

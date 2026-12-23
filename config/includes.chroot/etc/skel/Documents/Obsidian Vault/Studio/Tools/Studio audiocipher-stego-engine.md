@@ -15,7 +15,7 @@ local_port: 8096
 cli_binary: "audiocipher-stego-engine"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/audiocipher-stego-engine"
+github: "https://github.com/NullAITech/audiocipher-stego-engine"
 live_url: "http://127.0.0.1:8096"
 studio_url: "http://127.0.0.1:3000/tools/audiocipher-stego-engine"
 workstation_shot: "audiocipher-stego-engine_07_gui_pcm_lsb_steganography.jpg"
@@ -48,7 +48,7 @@ cli_shot: "audiocipher-stego-engine_04_tui_bfsk_modem_morse_and_json.jpg"
 | **Local Port & URL** | `:8096` • [http://127.0.0.1:8096](http://127.0.0.1:8096) |
 | **Studio God-Mode Route** | [http://127.0.0.1:3000/tools/audiocipher-stego-engine](http://127.0.0.1:3000/tools/audiocipher-stego-engine) |
 | **CLI Binary** | `/usr/local/bin/audiocipher-stego-engine` • `~/.local/bin/audiocipher-stego-engine` |
-| **GitHub Repository** | [https://github.com/1nc0gn30/audiocipher-stego-engine](https://github.com/1nc0gn30/audiocipher-stego-engine) |
+| **GitHub Repository** | [https://github.com/NullAITech/audiocipher-stego-engine](https://github.com/NullAITech/audiocipher-stego-engine) |
 | **License & Pricing** | **100% Free & Open-Access** ($0) • Zero Paywalls |
 | **Support Rails** | [☕ Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` |
 

@@ -21,7 +21,7 @@ TOOL_VERSION = "2.7.0"
 TOOL_CATEGORY = "Media & 3D"
 DEFAULT_PORT = 8129
 LOCAL_URL = f"http://127.0.0.1:{DEFAULT_PORT}"
-STUDIO_URL = "https://zoth.nullai.tech/tools/cyber-turtle-studio"
+STUDIO_URL = "https://zoth.tech/tools/cyber-turtle-studio"
 COFFEE_URL = "https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X"
 SOLANA_ADDR = "GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK"
 

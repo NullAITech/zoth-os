@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/voice` renders `VoiceStationPage`.
 
 - **Local:** `http://127.0.0.1:3000/voice`
-- **Live:** `https://zoth.nullai.tech/voice`
+- **Live:** `https://zoth.tech/voice`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page VoiceStationPage|VoiceStationPage]]

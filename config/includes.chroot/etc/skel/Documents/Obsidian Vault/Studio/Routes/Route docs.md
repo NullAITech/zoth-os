@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/docs` renders `DocsPage`.
 
 - **Local:** `http://127.0.0.1:3000/docs`
-- **Live:** `https://zoth.nullai.tech/docs`
+- **Live:** `https://zoth.tech/docs`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page DocsPage|DocsPage]]

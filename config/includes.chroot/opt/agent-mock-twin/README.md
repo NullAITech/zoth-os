@@ -4,9 +4,9 @@
 
 **Agent Mock Twin** (`agent-mock-twin`) is a zero-dependency Python 3.10+ offline API mock server, LLM endpoint simulator (`/v1/chat/completions`, `/v1/messages`, `/v1/embeddings`, `/api/generate`), 4-tool stdio MCP server, and dual-theme telemetry workstation (`127.0.0.1:8097`). It ingests HAR 1.2 archives and OpenAPI 3.0 specifications into SQLite WAL storage (`agent_mock.db`) to replay deterministic responses with configurable latency, jitter, and HTTP `429`/`500`/`503`/`504` chaos fault injection at `$0.00` token cost.
 
-- **Canonical URL**: [https://agent-mock-twin.nullai.tech/](https://agent-mock-twin.nullai.tech/)
+- **Canonical URL**: [https://zoth.tech/tools/agent-mock-twin/](https://zoth.tech/tools/agent-mock-twin/)
 - **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/agent-mock-twin](https://zoth.tech/tools/agent-mock-twin)
-- **Repository**: [https://github.com/1nc0gn30/agent-mock-twin](https://github.com/1nc0gn30/agent-mock-twin)
+- **Repository**: [https://github.com/NullAITech/agent-mock-twin](https://github.com/NullAITech/agent-mock-twin)
 - **Default Loopback Endpoint**: `http://127.0.0.1:8097`
 
 ---
@@ -40,7 +40,7 @@ Agent SDK / CLI / MCP ───────► MockServer (127.0.0.1:8097) + Req
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/agent-mock-twin.git
+git clone https://github.com/NullAITech/agent-mock-twin.git
 cd agent-mock-twin
 
 # Start the Offline Mock Twin & Web Dashboard on 127.0.0.1:8097

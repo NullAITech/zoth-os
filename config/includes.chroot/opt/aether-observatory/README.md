@@ -2,7 +2,7 @@
 
 > **Zero-egress cyber-physical telemetry workstation: 3D process/port constellation, SQLite flight recorder with diff/export, stdio JSON-RPC 2.0 MCP server, local sovereign AI anomaly triage, and WebAudio acoustic sonification.**
 
-Engineered by Neal Frazier Tech ([@1nc0gn30](https://github.com/1nc0gn30/aether-observatory)) · [NullAI Platform](https://nullai.tech)
+Engineered by Neal Frazier Tech ([@1nc0gn30](https://github.com/NullAITech/aether-observatory)) · [NullAI Platform](https://nullai.tech)
 
 ---
 

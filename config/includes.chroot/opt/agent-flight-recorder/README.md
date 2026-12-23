@@ -5,7 +5,7 @@
 **Agent Flight Recorder** (`agent-flight-recorder`) is a zero-dependency Python 3.10+ local daemon (`127.0.0.1:8104`), CLI, live terminal TUI, and stdio MCP forensics hub for AI agents. It records command execution streams, network egress, capsule runs, file mutations, prompt scans, and engrams into a **WAL-mode SQLite** database (`flight_recorder.db`) protected by an **append-only SHA-256 hash chain**.
 
 - **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/agent-flight-recorder](https://zoth.tech/tools/agent-flight-recorder)
-- **Repository**: [https://github.com/1nc0gn30/agent-flight-recorder](https://github.com/1nc0gn30/agent-flight-recorder)
+- **Repository**: [https://github.com/NullAITech/agent-flight-recorder](https://github.com/NullAITech/agent-flight-recorder)
 - **Default Loopback Endpoint**: `http://127.0.0.1:8104`
 
 ---
@@ -40,7 +40,7 @@ Agent Process / Sibling Local Daemons (:8095, :8098, :8105, :8106)
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/agent-flight-recorder.git
+git clone https://github.com/NullAITech/agent-flight-recorder.git
 cd agent-flight-recorder
 
 # Start the local loopback daemon on 127.0.0.1:8104

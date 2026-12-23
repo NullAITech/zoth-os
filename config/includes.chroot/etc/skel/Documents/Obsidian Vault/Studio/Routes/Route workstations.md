@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/workstations` renders `WorkstationsPage`.
 
 - **Local:** `http://127.0.0.1:3000/workstations`
-- **Live:** `https://zoth.nullai.tech/workstations`
+- **Live:** `https://zoth.tech/workstations`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page WorkstationsPage|WorkstationsPage]]

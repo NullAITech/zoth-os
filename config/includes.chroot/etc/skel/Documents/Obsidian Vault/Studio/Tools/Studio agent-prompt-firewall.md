@@ -15,7 +15,7 @@ local_port: 8098
 cli_binary: "agent-prompt-firewall"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/agent-prompt-firewall"
+github: "https://github.com/NullAITech/agent-prompt-firewall"
 live_url: "http://127.0.0.1:8098"
 studio_url: "http://127.0.0.1:3000/tools/agent-prompt-firewall"
 workstation_shot: "Artifacts/agent-prompt-firewall/agent-prompt-firewall_06_gui_hero_and_aegis_radar.jpg"
@@ -57,7 +57,7 @@ gallery_shots:
 | **Local Port & URL** | `:8098` • [http://127.0.0.1:8098](http://127.0.0.1:8098) |
 | **Studio God-Mode Route** | [http://127.0.0.1:3000/tools/agent-prompt-firewall](http://127.0.0.1:3000/tools/agent-prompt-firewall) |
 | **CLI Binary** | `/usr/local/bin/agent-prompt-firewall` • `~/.local/bin/agent-prompt-firewall` |
-| **GitHub Repository** | [https://github.com/1nc0gn30/agent-prompt-firewall](https://github.com/1nc0gn30/agent-prompt-firewall) |
+| **GitHub Repository** | [https://github.com/NullAITech/agent-prompt-firewall](https://github.com/NullAITech/agent-prompt-firewall) |
 | **License & Pricing** | **100% Free & Open-Access** ($0) • Zero Paywalls |
 | **Support Rails** | [☕ Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` |
 

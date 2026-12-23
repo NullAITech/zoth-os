@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/` renders `HomePage`.
 
 - **Local:** `http://127.0.0.1:3000/`
-- **Live:** `https://zoth.nullai.tech/`
+- **Live:** `https://zoth.tech/`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page HomePage|HomePage]]

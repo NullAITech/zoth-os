@@ -20,7 +20,7 @@ tags: [android-apk, mobile, zothnet, fdroid, play-store]
 
 - **Source**: `/opt/zothnet-android` & `/opt/zothnet`
 - **APK Binary**: `/opt/zothnet/bin/zothnet-arm64.apk` (`9.1 MB`, SHA-256: `8c40ec11d54f096c233313b139362117e4cd1715084d75d6279c3bb1452e5818`)
-- **Live Download**: `https://zothnet.nullai.tech/downloads/zothnet-arm64.apk`
+- **Live Download**: `https://zoth.tech/net/downloads/zothnet-arm64.apk`
 - **Release Checklist**:
   1. Add `android:versionCode="12" android:versionName="1.2.0"` to `AndroidManifest.xml`.
   2. Remove duplicate `assets/zothnet-arm64` copy in `package_apk.sh` (keeps `lib/arm64-v8a/libzothnet.so`, reducing APK to `4.5 MB`).

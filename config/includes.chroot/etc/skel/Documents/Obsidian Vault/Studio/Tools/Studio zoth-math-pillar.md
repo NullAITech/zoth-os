@@ -7,7 +7,7 @@ version: 2.0.0
 local_port: 9995
 local_url: http://127.0.0.1:9995
 studio_url: http://127.0.0.1:3000/tools/zoth-math-pillar
-github_url: https://github.com/1nc0gn30/zoth-os
+github_url: https://github.com/NullAITech/zoth-os
 status: verified
 access: 100% Free & Open Access
 stripe_coffee: https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X
@@ -36,4 +36,4 @@ tags:
    - Supports `--help` and `--json` diagnostics
 3. **Interactive GUI Workstations**:
    - **Standalone Workstation**: `http://127.0.0.1:9995`
-   - **Zoth Studio Showcase**: `https://zoth.nullai.tech/tools/zoth-math-pillar`
+   - **Zoth Studio Showcase**: `https://zoth.tech/tools/zoth-math-pillar`

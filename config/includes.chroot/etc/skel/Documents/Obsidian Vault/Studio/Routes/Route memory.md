@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/memory` renders `MemoryShowcasePage`.
 
 - **Local:** `http://127.0.0.1:3000/memory`
-- **Live:** `https://zoth.nullai.tech/memory`
+- **Live:** `https://zoth.tech/memory`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page MemoryShowcasePage|MemoryShowcasePage]]

@@ -26,7 +26,7 @@ Amnesic Debian 13 Live builder, ZothNet ephemeral privacy enclave, CLI/TUI suite
 Requires Node.js 20+ and Python 3.10+.
 
 ```bash
-git clone https://github.com/1nc0gn30/zothos-lite.git
+git clone https://github.com/NullAITech/zothos-lite.git
 cd zothos-lite
 
 # Launch the HTTP daemon & Web Desktop on http://127.0.0.1:8145

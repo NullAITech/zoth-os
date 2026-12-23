@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/webgen/docs` renders `WebGenPage`.
 
 - **Local:** `http://127.0.0.1:3000/webgen/docs`
-- **Live:** `https://zoth.nullai.tech/webgen/docs`
+- **Live:** `https://zoth.tech/webgen/docs`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page WebGenPage|WebGenPage]]

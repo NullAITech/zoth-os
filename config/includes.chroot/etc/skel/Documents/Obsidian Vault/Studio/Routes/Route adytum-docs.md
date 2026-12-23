@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/adytum/docs` renders `AdytumPage`.
 
 - **Local:** `http://127.0.0.1:3000/adytum/docs`
-- **Live:** `https://zoth.nullai.tech/adytum/docs`
+- **Live:** `https://zoth.tech/adytum/docs`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page AdytumPage|AdytumPage]]

@@ -15,7 +15,7 @@ Zero-dependency Python cognitive memory substrate with SQLite WAL persistence (`
 - **Stdio Command:** `/usr/local/bin/neuro-memory mcp` (`python3 -m neuro_memory_daemon.cli mcp`)
 - **HTTP JSON-RPC 2.0 Endpoint:** `POST http://127.0.0.1:8094/api/mcp` (`GET /api/mcp/tools` for discovery)
 - **Database Directory:** `~/.neuro-memory/`
-- **Repository:** [https://github.com/1nc0gn30/neuro-memory-daemon](https://github.com/1nc0gn30/neuro-memory-daemon)
+- **Repository:** [https://github.com/NullAITech/neuro-memory-daemon](https://github.com/NullAITech/neuro-memory-daemon)
 - **Attribution:** Engineered by **Neal Frazier Tech** (`@1nc0gn30`) • [NullAI Platform](https://nullai.tech)
 
 ## 21 Registered MCP Tools

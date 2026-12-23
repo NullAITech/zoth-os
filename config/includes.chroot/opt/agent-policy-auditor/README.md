@@ -5,7 +5,7 @@
 **Agent Policy Auditor** (`agent-policy-auditor`) is a zero-dependency Python 3.10+ local daemon (`127.0.0.1:8106`), time-bound HMAC-SHA256 capability lease broker, live action verifier, static manifest security auditor, live terminal monitor (`agent-policy-auditor-tui`), and 4-tool JSON-RPC 2.0 stdio MCP server for AI agents.
 
 - **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/agent-policy-auditor](https://zoth.tech/tools/agent-policy-auditor)
-- **Repository**: [https://github.com/1nc0gn30/agent-policy-auditor](https://github.com/1nc0gn30/agent-policy-auditor)
+- **Repository**: [https://github.com/NullAITech/agent-policy-auditor](https://github.com/NullAITech/agent-policy-auditor)
 - **Default Loopback Endpoint**: `http://127.0.0.1:8106`
 
 ---
@@ -48,7 +48,7 @@ Agent Runtime / MCP Host / Browser Cockpit
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/agent-policy-auditor.git
+git clone https://github.com/NullAITech/agent-policy-auditor.git
 cd agent-policy-auditor
 
 # Start the REST API & Web Cockpit on 127.0.0.1:8106

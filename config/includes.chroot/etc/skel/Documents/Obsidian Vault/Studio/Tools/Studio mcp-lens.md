@@ -16,7 +16,7 @@ local_port: 8109
 cli_binary: "mcp-lens"
 overflow_px: 0
 console_errors: 0
-github: "https://github.com/1nc0gn30/mcp-lens"
+github: "https://github.com/NullAITech/mcp-lens"
 live_url: "http://127.0.0.1:8109"
 studio_url: "http://127.0.0.1:3000/tools/mcp-lens"
 workstation_shot: "attachments/tools/mcp-lens_07_gui_standalone_traffic_waterfall.jpg"
@@ -45,7 +45,7 @@ braille_archetype: "Prismatic Hexagonal Lens & BPE Token Aperture"
 | **Studio Route** | [http://127.0.0.1:3000/tools/mcp-lens](http://127.0.0.1:3000/tools/mcp-lens) |
 | **CLI & TUI Binaries** | `/usr/local/bin/mcp-lens` · `/usr/local/bin/mcp-lens-tui` (4-way synced) |
 | **Stdio MCP Server** | `mcp-lens mcp` (6 tools: `mcp_audit_schema_tokens`, `mcp_minify_schema`, `mcp_parse_frame`, `mcp_get_traffic`, `mcp_replay_tool`, `mcp_diagnostics`) |
-| **GitHub Repository** | [https://github.com/1nc0gn30/mcp-lens](https://github.com/1nc0gn30/mcp-lens) |
+| **GitHub Repository** | [https://github.com/NullAITech/mcp-lens](https://github.com/NullAITech/mcp-lens) |
 | **License & Pricing** | **MIT License — 100% Free & Open-Access** ($0, Zero Paywalls) |
 | **Optional Support** | [☕ Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` |
 

@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/arsenal` renders `ArsenalPage`.
 
 - **Local:** `http://127.0.0.1:3000/arsenal`
-- **Live:** `https://zoth.nullai.tech/arsenal`
+- **Live:** `https://zoth.tech/arsenal`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Page digest:** [[Page ArsenalPage|ArsenalPage]]

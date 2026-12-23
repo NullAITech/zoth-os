@@ -7,7 +7,7 @@ tags: [studio, route]
 Studio path `/templates` is a React Router `<Navigate to="/arsenal" replace />` in `zoth-studio-v2/src/App.jsx`. It is not a page.
 
 - **Local:** `http://127.0.0.1:3000/templates`
-- **Live:** `https://zoth.nullai.tech/templates`
+- **Live:** `https://zoth.tech/templates`
 - **Skip intros:** `?intro=0`
 - **Force intro:** `?intro=1`
 - **Redirects to:** [[Route arsenal|/arsenal]]

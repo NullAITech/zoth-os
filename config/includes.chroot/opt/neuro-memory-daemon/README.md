@@ -2,7 +2,7 @@
 
 Zero-dependency Python cognitive memory substrate, 3-factor Spike-Timing-Dependent Plasticity (STDP) engine, hardened loopback HTTP workstation (`127.0.0.1:8094`), Obsidian Second Brain vault synchronizer, and 21-tool Model Context Protocol (MCP) server.
 
-[![CI](https://github.com/1nc0gn30/neuro-memory-daemon/actions/workflows/ci.yml/badge.svg)](https://github.com/1nc0gn30/neuro-memory-daemon/actions/workflows/ci.yml)
+[![CI](https://github.com/NullAITech/neuro-memory-daemon/actions/workflows/ci.yml/badge.svg)](https://github.com/NullAITech/neuro-memory-daemon/actions/workflows/ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
 ---
@@ -38,7 +38,7 @@ Zero-dependency Python cognitive memory substrate, 3-factor Spike-Timing-Depende
 ## Installation & Quick Start
 
 ```bash
-git clone https://github.com/1nc0gn30/neuro-memory-daemon.git
+git clone https://github.com/NullAITech/neuro-memory-daemon.git
 cd neuro-memory-daemon
 pip install -e .
 
@@ -117,4 +117,4 @@ gitleaks detect --no-git --source .
 - **Buy Us a Coffee (Stripe)**: [https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - **Solana Tip Address**: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` (`solana:GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`)
 
-Engineered by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30) · [https://github.com/1nc0gn30/neuro-memory-daemon](https://github.com/1nc0gn30/neuro-memory-daemon)) · [NullAI Platform](https://nullai.tech) · [Zoth Studio](https://zoth.tech)
+Engineered by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30) · [https://github.com/NullAITech/neuro-memory-daemon](https://github.com/NullAITech/neuro-memory-daemon)) · [NullAI Platform](https://nullai.tech) · [Zoth Studio](https://zoth.tech)

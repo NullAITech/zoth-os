@@ -80,7 +80,7 @@ def collect_live_snapshot(base_url: str) -> Dict[str, Any]:
         "top_categories": [{"name": k, "count": int(v)} for k, v in top_cats[:6]],
         "braille_distribution": braille_bars(cat_profile, width=24),
         "author": "Neal Frazier Tech (@1nc0gn30) • NullAI Platform",
-        "repository": "https://github.com/1nc0gn30/neuro-memory-daemon",
+        "repository": "https://github.com/NullAITech/neuro-memory-daemon",
     }
 
 
