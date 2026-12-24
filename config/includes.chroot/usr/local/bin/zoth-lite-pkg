@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-zoth-lite-pkg — ZothOS-Lite v1.2 Modular On-Demand Tool Installer & Manifest Manager
+zoth-lite-pkg — ZothOS-Lite v1.3 Modular On-Demand Tool Installer & Manifest Manager
 "Tails-Style Amnesic Monotone OS — Keep Core Zoth Security/Dev Tools, Install Only What You Need"
 Engineered by 1nc0gn30 (@1nc0gn30) • NullAI Platform
 """
@@ -107,7 +107,7 @@ OPTIONAL_PULLABLE_TOOLS = [
         "name": "Neuro-Memory STDP Enclave",
         "category": "AI & Memory",
         "sizeMb": 48,
-        "repo": "https://github.com/NullAITech/neuro-memory-daemon",
+        "repo": "https://github.com/1nc0gn30/neuro-memory-daemon",
         "description": "Local Cosine Vector + Okapi BM25 + Ebbinghaus STDP synaptic memory recall daemon (:8094).",
     },
     {
@@ -116,7 +116,7 @@ OPTIONAL_PULLABLE_TOOLS = [
         "name": "Obsidian Second Brain & LLM Wiki",
         "category": "AI & Memory",
         "sizeMb": 34,
-        "repo": "https://github.com/NullAITech/zoth-os",
+        "repo": "https://github.com/1nc0gn30/zoth-os",
         "description": "Karpathy-style Markdown knowledge compiler, JSON Canvas graph & encrypted LUKS vault notes.",
     },
     {
@@ -143,7 +143,7 @@ OPTIONAL_PULLABLE_TOOLS = [
         "name": "Zoth WebGen Local UI Compiler",
         "category": "Dev & Builders",
         "sizeMb": 64,
-        "repo": "https://github.com/NullAITech/zoth-webgen",
+        "repo": "https://github.com/1nc0gn30/zoth-webgen",
         "description": "Local prompt-to-production monochrome & avant-garde web application synthesizer (:8092).",
     },
     {
@@ -152,7 +152,7 @@ OPTIONAL_PULLABLE_TOOLS = [
         "name": "Bolt.diy Local Full-Stack Sandbox",
         "category": "Dev & Builders",
         "sizeMb": 110,
-        "repo": "https://github.com/NullAITech/zoth-webgen",
+        "repo": "https://github.com/1nc0gn30/bolt.diy",
         "description": "Air-gapped full-stack IDE & container runner powered by local Ollama models (:5173).",
     },
     {
@@ -170,7 +170,7 @@ OPTIONAL_PULLABLE_TOOLS = [
         "name": "PromptMaster & Jailbreak Auditor",
         "category": "Security & Red-Team",
         "sizeMb": 24,
-        "repo": "https://github.com/NullAITech/promptmaster-studio",
+        "repo": "https://github.com/1nc0gn30/promptmaster-studio",
         "description": "Adversarial prompt-injection red-teaming, token-budget optimizer & deterministic system-prompt linter.",
     },
     {
@@ -188,7 +188,7 @@ OPTIONAL_PULLABLE_TOOLS = [
         "name": "Cron Rhythm & Systemd Timer Studio",
         "category": "Dev & Builders",
         "sizeMb": 15,
-        "repo": "https://github.com/NullAITech/cron-rhythm-studio",
+        "repo": "https://github.com/1nc0gn30/cron-rhythm-studio",
         "description": "Visual 5-field cron & systemd timer compiler with collision & jitter simulator.",
     },
     {
@@ -206,7 +206,7 @@ OPTIONAL_PULLABLE_TOOLS = [
         "name": "Zoth-Hermes 1.5B + Zoth-Coder 1B Weights",
         "category": "AI & Research",
         "sizeMb": 986,
-        "repo": "https://github.com/NullAITech/zoth-os",
+        "repo": "https://github.com/1nc0gn30/zoth-os",
         "description": "Quantized Q4_K_M local GPU/CPU weights for 100% air-gapped code synthesis & security auditing.",
     },
 ]
@@ -250,7 +250,7 @@ def save_state(state):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="ZothOS-Lite v1.2 Modular Tool Installer (zoth-lite-pkg)")
+    parser = argparse.ArgumentParser(description="ZothOS-Lite v1.3 Modular Tool Installer (zoth-lite-pkg)")
     parser.add_argument("--json", action="store_true", help="Output deterministic JSON")
     sub = parser.add_subparsers(dest="cmd")
 
@@ -313,7 +313,7 @@ def main():
     if as_json:
         print(json.dumps({
             "ok": True,
-            "os": "ZothOS-Lite v1.2",
+            "os": "ZothOS-Lite v1.3",
             "core_tools": CORE_SECURITY_DEV_TOOLS,
             "optional_tools": OPTIONAL_PULLABLE_TOOLS,
             "pulled": state.get("pulledTools", {}),
@@ -321,7 +321,7 @@ def main():
         return
 
     print("┌──────────────────────────────────────────────────────────────────────────────┐")
-    print("│ ░░▒▒▓▓██ ZOTHOS-LITE v1.2 // AMNESIC MONOTONE SECURITY & DEV ARSENAL ██▓▓▒▒░░ │")
+    print("│ ░░▒▒▓▓██ ZOTHOS-LITE v1.3 // AMNESIC MONOTONE SECURITY & DEV ARSENAL ██▓▓▒▒░░ │")
     print("└──────────────────────────────────────────────────────────────────────────────┘")
     print("\n[CORE PRE-INSTALLED ZOTH SECURITY & DEV TOOLS — ALWAYS ON ISO]")
     for t in CORE_SECURITY_DEV_TOOLS:

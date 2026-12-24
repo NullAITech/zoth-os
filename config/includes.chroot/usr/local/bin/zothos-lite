@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ZothOS-Lite v1.2 — Universal Amnesic Monotone Security OS & 56-Model AI Workstation CLI (:8145)
+ZothOS-Lite v1.3 — Universal Amnesic Monotone Security OS & 56-Model AI Workstation CLI (:8145)
 Engineered by 1nc0gn30 (@1nc0gn30) • NullAI Platform
 """
 import os as _z_os, sys as _z_sys, shutil as _z_sh, subprocess as _z_sp
@@ -10,11 +10,14 @@ _BIN_DIR = _z_os.path.dirname(_z_os.path.abspath(__file__))
 if "--electron" in _z_sys.argv[1:] or (_z_sys.argv[1:] and _z_sys.argv[1] in ("desktop", "electron")):
     _z_rem = [a for a in _z_sys.argv[1:] if a not in ("--electron", "desktop", "electron")]
     _z_cand = _z_os.path.abspath(_z_os.path.join(_BIN_DIR, ".."))
-    _z_rdir = _z_cand if _z_os.path.exists(_z_os.path.join(_z_cand, "electron", "main.cjs")) else (
-        _z_os.path.expanduser("/opt/zothos-lite")
-        if _z_os.path.exists(_z_os.path.expanduser("/opt/zothos-lite/electron/main.cjs"))
-        else "/opt/zothos-lite"
-    )
+    _z_dev = (_z_os.environ.get("ZOTH_DEV_ROOT") or "/mnt/zoth-dev").strip() or "/mnt/zoth-dev"
+    _z_dev_lite = _z_os.path.join(_z_dev, "zothos-lite")
+    if _z_os.path.exists(_z_os.path.join(_z_cand, "electron", "main.cjs")):
+        _z_rdir = _z_cand
+    elif _z_os.path.exists(_z_os.path.join(_z_dev_lite, "electron", "main.cjs")):
+        _z_rdir = _z_dev_lite
+    else:
+        _z_rdir = "/opt/zothos-lite"
     _z_el = _z_sh.which("electron") or "/usr/local/bin/electron"
     _z_sys.exit(_z_sp.run([_z_el, _z_os.path.join(_z_rdir, "electron", "main.cjs")] + _z_rem, cwd=_z_rdir).returncode)
 
@@ -37,11 +40,13 @@ import urllib.request
 from pathlib import Path
 
 _CAND_REPO = Path(__file__).resolve().parent.parent
-REPO_DIR = (
-    _CAND_REPO
-    if (_CAND_REPO / "server.js").exists()
-    else (Path("/opt/zothos-lite") if Path("/opt/zothos-lite/server.js").exists() else (Path.home() / "NullAITech/zothos-lite"))
-)
+_DEV_LITE = Path((os.environ.get("ZOTH_DEV_ROOT") or "/mnt/zoth-dev").strip() or "/mnt/zoth-dev") / "zothos-lite"
+if (_CAND_REPO / "server.js").exists():
+    REPO_DIR = _CAND_REPO
+elif (_DEV_LITE / "server.js").exists():
+    REPO_DIR = _DEV_LITE
+else:
+    REPO_DIR = Path("/opt/zothos-lite")
 
 SUPPORTED_PROVIDERS = {
     "ollama": {
@@ -69,6 +74,16 @@ SUPPORTED_PROVIDERS = {
             "hermes-3-llama-3.1-405b",
             "hermes-3-llama-3.1-70b",
             "hermes-3-llama-3.1-8b",
+        ],
+    },
+    "agy": {
+        "name": "AGY (Antigravity CLI)",
+        "endpoint": "cli:agy",
+        "auth_mode": "cli",
+        "binary": "agy",
+        "models": [
+            "gemini-4-neon-high",
+            "claude-sonnet-5-5-medium",
         ],
     },
     "deepseek": {
@@ -154,7 +169,7 @@ IN_BROWSER_TOOLS = [
     {
         "id": "swarm",
         "name": "Multi-Model AI Agent Swarm Console",
-        "desc": "Universal model runner across 56 curated models and 8 providers with RAM/client key isolation.",
+        "desc": "Universal model runner across 58 curated models and 9 providers with RAM/client key isolation.",
     },
     {
         "id": "av-player",
@@ -196,8 +211,8 @@ GUIDE_TOPICS = [
     },
     {
         "id": "ai-setup",
-        "title": "56 AI Models Across 8 Providers & LAN Agents (zoth-lite-models)",
-        "summary": "Configure Ollama Local, Hermes / Nous (DeepSeek Flash), DeepSeek, OpenRouter, OpenAI, Anthropic, Google Gemini, or Groq with volatile RAM keys.",
+        "title": "58 AI Models Across 9 Providers & LAN Agents (zoth-lite-models)",
+        "summary": "Configure Ollama Local, Hermes / Nous (DeepSeek Flash), AGY CLI, DeepSeek, OpenRouter, OpenAI, Anthropic, Google Gemini, or Groq. HTTP keys stay in volatile RAM. AGY uses `agy login`.",
     },
     {
         "id": "zothnet",
@@ -225,12 +240,12 @@ def get_status():
     total_models = sum(len(p["models"]) for p in SUPPORTED_PROVIDERS.values())
     return {
         "id": "zothos-lite",
-        "os": "ZothOS-Lite v1.2 (Tails-Style Amnesic Monotone OS)",
+        "os": "ZothOS-Lite v1.3 (Tails-Style Amnesic Monotone OS)",
         "theme": "Paper Ivory #F7F7F4 / Black Ink #000000 / Bayer Dither / Unicode U+2800 Braille",
         "kernel": "Linux 6.12.x amd64 (toram noswap)",
         "port": 8145,
         "url": "http://127.0.0.1:8145",
-        "production_url": "https://zoth.tech/lite",
+        "production_url": "https://zothos-lite.nullai.tech",
         "daemon_active": online,
         "hardware_support": "Universal x86_64 (Intel, AMD, NVIDIA, DRM/KMS, Mesa LLVMpipe)",
         "ai_providers_count": len(SUPPORTED_PROVIDERS),
@@ -255,7 +270,7 @@ def get_status():
 
 
 def main():
-    parser = argparse.ArgumentParser(description="ZothOS-Lite v1.2 — Amnesic Monotone OS & 56-Model AI CLI (:8145)")
+    parser = argparse.ArgumentParser(description="ZothOS-Lite v1.3 — Amnesic Monotone OS & 56-Model AI CLI (:8145)")
     parser.add_argument(
         "action",
         nargs="?",
@@ -263,8 +278,8 @@ def main():
         help="Action command",
     )
     parser.add_argument("--status", action="store_true", help="Query ZothOS-Lite (:8145) live status and OS metadata")
-    parser.add_argument("--models", action="store_true", help="List all 56 curated models across 8 providers")
-    parser.add_argument("--providers", action="store_true", help="List all 8 supported AI providers and endpoints")
+    parser.add_argument("--models", action="store_true", help="List all 58 curated models across 9 providers")
+    parser.add_argument("--providers", action="store_true", help="List all 9 supported AI providers and endpoints")
     parser.add_argument("--tools", action="store_true", help="List built-in browser & OS utilities")
     parser.add_argument("--guide", action="store_true", help="Display the 5-topic onboarding & amnesic guide")
     parser.add_argument("--port", type=int, default=8145, help="Port to bind when serving")
@@ -273,7 +288,7 @@ def main():
     args = parser.parse_args()
 
     if args.version:
-        print("zothos-lite v1.2 (Amnesic Monotone OS • 56 AI Models / 8 Providers • :8145)")
+        print("zothos-lite v1.3 (Amnesic Monotone OS • 58 AI Models / 9 Providers • :8145)")
         return
 
     if args.action == "serve":
@@ -286,7 +301,7 @@ def main():
             print(json.dumps(SUPPORTED_PROVIDERS, indent=2))
         else:
             total = sum(len(p["models"]) for p in SUPPORTED_PROVIDERS.values())
-            print(f"=== ZothOS-Lite v1.2 • {total} Curated AI Models Across {len(SUPPORTED_PROVIDERS)} Providers ===")
+            print(f"=== ZothOS-Lite v1.3 • {total} Curated AI Models Across {len(SUPPORTED_PROVIDERS)} Providers ===")
             for pid, prov in SUPPORTED_PROVIDERS.items():
                 print(f"\n[{prov['name']} ({pid})] Endpoint: {prov['endpoint']}")
                 for m in prov["models"]:
@@ -297,7 +312,7 @@ def main():
         if args.json:
             print(json.dumps([{"id": k, **v} for k, v in SUPPORTED_PROVIDERS.items()], indent=2))
         else:
-            print("=== ZothOS-Lite v1.2 Supported AI Providers (8) ===")
+            print(f"=== ZothOS-Lite v1.3 Supported AI Providers ({len(SUPPORTED_PROVIDERS)}) ===")
             for pid, prov in SUPPORTED_PROVIDERS.items():
                 print(f"  • {pid:12s} | {prov['name']:<29} ({len(prov['models']):>2} models) -> {prov['endpoint']}")
         return
@@ -306,7 +321,7 @@ def main():
         if args.json:
             print(json.dumps(IN_BROWSER_TOOLS, indent=2))
         else:
-            print("=== ZothOS-Lite v1.2 Workstation Utilities ===")
+            print("=== ZothOS-Lite v1.3 Workstation Utilities ===")
             for t in IN_BROWSER_TOOLS:
                 print(f"  • {t['id']:18s} | {t['name']}\n    {t['desc']}")
         return
@@ -315,7 +330,7 @@ def main():
         if args.json:
             print(json.dumps(GUIDE_TOPICS, indent=2))
         else:
-            print("=== ZothOS-Lite v1.2 Amnesic Onboarding Guide ===")
+            print("=== ZothOS-Lite v1.3 Amnesic Onboarding Guide ===")
             for g in GUIDE_TOPICS:
                 print(f"\n[ {g['title']} ]")
                 print(f"  {g['summary']}")

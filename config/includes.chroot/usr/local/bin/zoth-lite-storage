@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-zoth-lite-storage — ZothOS-Lite v1.2 External Drive & Cloud Persistence Helper
+zoth-lite-storage — ZothOS-Lite v1.3 External Drive & Cloud Persistence Helper
 Safely mount external USB/SSD/NVMe partitions and sync agent builds to external drives or rclone cloud remotes
 Engineered by 1nc0gn30 (@1nc0gn30) • NullAI Platform
 """
@@ -85,7 +85,7 @@ def build_sha256_manifest(root: Path) -> dict:
                     "sha256": h,
                 })
     return {
-        "generator": "zoth-lite-storage v1.2",
+        "generator": "zoth-lite-storage v1.3",
         "created_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "files_count": len(entries),
         "entries": entries,
@@ -94,14 +94,14 @@ def build_sha256_manifest(root: Path) -> dict:
 
 def print_banner():
     print("┌──────────────────────────────────────────────────────────────────────────────┐")
-    print("│ ░░▒▒▓▓██ ZOTHOS-LITE v1.2 // EXTERNAL DRIVE & CLOUD PERSISTENCE ██▓▓▒▒░░     │")
+    print("│ ░░▒▒▓▓██ ZOTHOS-LITE v1.3 // EXTERNAL DRIVE & CLOUD PERSISTENCE ██▓▓▒▒░░     │")
     print("│ ⣿⣿⣿⣿⣿⣿⣿⣿  USB / NVME SAFE MOUNT • RCLONE S3/WEBDAV • SHA-256 SYNC  ⣿⣿⣿⣿⣿⣿⣿⣿ │")
     print("└──────────────────────────────────────────────────────────────────────────────┘")
 
 
 def main():
     parser = argparse.ArgumentParser(
-        description="ZothOS-Lite v1.2 — External USB/SSD Mount & Cloud Sync Helper"
+        description="ZothOS-Lite v1.3 — External USB/SSD Mount & Cloud Sync Helper"
     )
     sub = parser.add_subparsers(dest="cmd")
 
@@ -226,7 +226,7 @@ def main():
 
     payload = {
         "ok": True,
-        "os": "ZothOS-Lite v1.2",
+        "os": "ZothOS-Lite v1.3",
         "rclone_installed": rclone_installed,
         "cloud_remotes": remotes,
         "devices": devices,

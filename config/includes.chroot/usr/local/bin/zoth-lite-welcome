@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-zoth-lite-welcome — ZothOS-Lite v1.2 First-Boot Amnesic Monotone Onboarding Guide
+zoth-lite-welcome — ZothOS-Lite v1.3 First-Boot Amnesic Monotone Onboarding Guide
 Tails-Style Paper Ivory / Black Ink Terminal Walkthrough
 Engineered by 1nc0gn30 (@1nc0gn30) • NullAI Platform
 """
@@ -15,18 +15,20 @@ CHAPTERS = [
     {
         "step": 1,
         "id": "models",
-        "title": "1. AI Agents: 56+ Models Across 8 Providers & LAN Endpoints",
+        "title": "1. AI Agents: 58 Models Across 9 Providers & LAN Endpoints",
         "summary": "Connect cloud frontier models or local/LAN Ollama & vLLM servers with RAM-only API keys.",
         "details": [
-            "ZothOS-Lite ships pre-configured for 56 curated models across 8 providers:",
-            "  Ollama Local, Hermes / Nous Research (DeepSeek Flash via Hermes Agent), DeepSeek, OpenRouter, OpenAI, Anthropic, Google Gemini, and Groq.",
-            "API keys live strictly in volatile RAM (/run/user/$UID/zoth-keys.env or /dev/shm) with 0600 permissions.",
+            "ZothOS-Lite ships pre-configured for 58 curated models across 9 providers:",
+            "  Ollama Local, Hermes / Nous Research (DeepSeek Flash via Hermes Agent), AGY CLI (gemini-4-neon-high, claude-sonnet-5-5-medium), DeepSeek, OpenRouter, OpenAI, Anthropic, Google Gemini, and Groq.",
+            "Bearer keys live strictly in volatile RAM (/run/user/$UID/zoth-keys.env or /dev/shm) with 0600 permissions. AGY signs in with `agy login`.",
         ],
         "commands": [
             "zoth-lite-models --list",
             "zoth-lite-models --set-key hermes",
+            "agy login",
             "zoth-lite-models --set-endpoint ollama http://192.168.1.50:11434/v1/chat/completions",
             'zoth-lite-models --run hermes:deepseek-flash "Audit this bash script"',
+            'zoth-lite-models --offline --run agy:gemini-4-neon-high "Review the workspace"',
         ],
     },
     {
@@ -115,7 +117,7 @@ def system_amnesia_probe() -> dict:
         pass
 
     return {
-        "os": "ZothOS-Lite v1.2 (Amnesic Monotone Edition)",
+        "os": "ZothOS-Lite v1.3 (Amnesic Monotone Edition)",
         "palette": "Paper Ivory #F7F7F4 / Black Ink #000000",
         "toram_flag": "toram" in cmdline,
         "noswap_enforced": swap_total_kb == 0 or "noswap" in cmdline,
@@ -130,12 +132,12 @@ def system_amnesia_probe() -> dict:
 
 def render_header(probe: dict):
     print("┌──────────────────────────────────────────────────────────────────────────────┐")
-    print("│ ░░▒▒▓▓██ WELCOME TO ZOTHOS-LITE v1.2 // AMNESIC MONOTONE OS ██▓▓▒▒░░         │")
+    print("│ ░░▒▒▓▓██ WELCOME TO ZOTHOS-LITE v1.3 // AMNESIC MONOTONE OS ██▓▓▒▒░░         │")
     print("│ ⣿⣿⣿⣿⣿⣿⣿⣿  PAPER IVORY #F7F7F4 • BLACK INK #000000 • TORAM NOSWAP  ⣿⣿⣿⣿⣿⣿⣿⣿   │")
     print("├──────────────────────────────────────────────────────────────────────────────┤")
     ram_str = f"{probe['mem_total_mb']} MB RAM" if probe["mem_total_mb"] else "Volatile RAM"
     swap_str = "0 KB (NOSWAP)" if probe["swap_total_kb"] == 0 else f"{probe['swap_total_kb']} KB (HOST)"
-    print(f"│ Memory: {ram_str:<20} │ Swap: {swap_str:<18} │ Models: 56 / 8 Prov │")
+    print(f"│ Memory: {ram_str:<20} │ Swap: {swap_str:<18} │ Models: 58 / 9 Prov │")
     print("└──────────────────────────────────────────────────────────────────────────────┘")
 
 
@@ -178,7 +180,7 @@ def interactive_loop(probe: dict):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="ZothOS-Lite v1.2 — Interactive Amnesic Monotone First-Boot Onboarding Guide"
+        description="ZothOS-Lite v1.3 — Interactive Amnesic Monotone First-Boot Onboarding Guide"
     )
     parser.add_argument("--all", "--guide", dest="show_all", action="store_true", help="Print complete 5-part onboarding manual")
     parser.add_argument("--topic", help="Show a specific topic by number (1-5) or id (models, shutdown, packages, zothnet, storage)")

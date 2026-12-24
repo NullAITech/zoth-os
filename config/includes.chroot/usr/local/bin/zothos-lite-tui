@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-zothos-lite-tui — ZothOS-Lite v1.2 Tails-Style Amnesic Monotone Braille TUI
+zothos-lite-tui — ZothOS-Lite v1.3 Tails-Style Amnesic Monotone Braille TUI
 Palette: Paper Ivory (#F7F7F4) & Pure Black Ink (#000000) • Zero Color/Gold Bleed
 Unicode U+2800 2x4 Sub-Pixel Braille + Ordered Bayer Halftones
 Engineered by 1nc0gn30 (@1nc0gn30) • NullAI Platform
@@ -35,7 +35,7 @@ def braille_sparkline(vals):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="ZothOS-Lite v1.2 Amnesic Monotone Braille TUI")
+    ap = argparse.ArgumentParser(description="ZothOS-Lite v1.3 Amnesic Monotone Braille TUI")
     ap.add_argument("--status", action="store_true", help="Show ZothOS-Lite TUI status")
     ap.add_argument("--json", action="store_true", help="Output JSON telemetry and exit")
     ap.add_argument("--benchmark", action="store_true", help="Run deterministic latency benchmark")
@@ -51,8 +51,8 @@ def main():
             json.dumps(
                 {
                     "tool": "zothos-lite",
-                    "version": "1.2.0",
-                    "title": "ZothOS-Lite v1.2 (Amnesic Monotone OS)",
+                    "version": "1.3.0",
+                    "title": "ZothOS-Lite v1.3 (Amnesic Monotone OS)",
                     "theme": {"paper_ivory": "#F7F7F4", "black_ink": "#000000", "monotone": True},
                     "architect": "1nc0gn30 (@1nc0gn30) • NullAI Platform",
                     "summary": SUMMARY,
@@ -72,7 +72,7 @@ def main():
     rst = "\033[0m" if sys.stdout.isatty() else ""
 
     print("┌──────────────────────────────────────────────────────────────────────────────┐")
-    print(f"│ {inv} ░░▒▒▓▓██ ZOTHOS-LITE v1.2 // AMNESIC MONOTONE BRAILLE TUI ██▓▓▒▒░░         {rst} │")
+    print(f"│ {inv} ░░▒▒▓▓██ ZOTHOS-LITE v1.3 // AMNESIC MONOTONE BRAILLE TUI ██▓▓▒▒░░         {rst} │")
     print(f"│ {bold}1nc0gn30 (@1nc0gn30) • NullAI Platform{rst}     │ Palette: #F7F7F4 / #000000     │")
     print("├──────────────────────────────────────────────────────────────────────────────┤")
     print(f"│ {SUMMARY[:76]:<76} │")
