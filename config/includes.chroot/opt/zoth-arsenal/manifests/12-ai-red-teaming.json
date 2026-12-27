@@ -91,6 +91,17 @@
       "suite": [
         "zoth-ai"
       ]
+    },
+    {
+      "id": "zeditor",
+      "pkg": "zeditor",
+      "type": "binary_or_apt",
+      "desc": "High-performance Rust GPU-accelerated multiplayer code editor packaged as zeditor in Kali 2026.4",
+      "suite": [
+        "kali-core",
+        "kali-2026.4",
+        "zoth-modern"
+      ]
     }
   ]
 }

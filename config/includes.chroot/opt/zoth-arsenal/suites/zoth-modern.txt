@@ -1,11 +1,16 @@
 # ZOTH ARSENAL SUITE: zoth-modern
 caido-cli
 chisel
+cryptolyzer
 feroxbuster
 ffuf
+koi
 ligolo-ng
 netexec
 nuclei
+rekono
 rizin
 rustscan
+scrappy
 sliver
+zeditor

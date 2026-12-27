@@ -1,0 +1,6 @@
+# ZOTH ARSENAL SUITE: kali-2026.4
+cryptolyzer
+koi
+rekono
+scrappy
+zeditor

@@ -335,4 +335,19 @@ zoth-cockpit                # Headless system diagnostics & agent telemetry
 zoth-pkg verify             # Audit 213+ Kali/Parrot tool availability
 zoth-pkg list               # List all curated tools across categories
 zoth-pkg install <tool>     # Install missing tool or entire category
+zoth-arsenal suite kali-2026.4  # Install all 5 Kali Linux 2026.4 new tools
 ```
+
+---
+
+## ✦ Kali Linux 2026.4 Parity (5 New Tools)
+
+ZOTHOS pulls Kali Rolling (`kali-rolling`) alongside Debian 13 Trixie pinning (`libc6 2.41`). All 5 tools announced in **Kali Linux 2026.4** are tracked in `zoth-arsenal` (`suite: kali-2026.4`), `zoth-sec`, and the live-build package lists:
+
+| Tool | Kali APT Package | Purpose | ZOTHOS Delivery |
+| :--- | :--- | :--- | :--- |
+| **CryptoLyzer** | `python3-cryptolyzer` (`1.6.1-1`) | Cryptographic protocol & config analyzer (TLS/SSL/SSH/DNSSEC, JA3, HASSH) | Native APT in ISO (`40-security.list.chroot`) |
+| **Koi** | `koi` (`0.12.7-0kali1`) | Multi-session reverse shell handler with PTY upgrade, L3 tunnel, `koifuscator`, and optional MCP server | Native APT in ISO (`40-security.list.chroot`) |
+| **ScrapPY** | `scrappy` (`0.2.0-0kali1`) | Targeted custom wordlist generator from PDF documents (frequency/entropy analysis) | Native APT in ISO (`40-security.list.chroot`) |
+| **Rekono** | `rekono` (`2.0.1-0kali1`) | Automated attack surface discovery orchestrating recon & vulnerability tools | `zoth-arsenal install rekono` (container fallback — Kali APT pkg needs `postgresql-18` / `libc6 >= 2.43`) |
+| **Zed (`zeditor`)** | `zeditor` (`1.29.3-0kali1`) | High-performance Rust GPU-accelerated multiplayer code editor | `zoth-arsenal install zeditor` (upstream Zed release fallback — Kali APT pkg needs `libc6 >= 2.43`) |

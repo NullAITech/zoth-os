@@ -123,3 +123,12 @@ beef-xss
 nishang
 # ZOTHOS-LOCALFIX: 'powershell-empire' (Kali rolling) needs newer libc/libstdc++/python3.14/Qt than Debian trixie - unsatisfiable
 #powershell-empire
+
+# ── Kali Linux 2026.4 Additions (5 new tools) ───────────────────────────────
+python3-cryptolyzer
+koi
+scrappy
+# ZOTHOS-LOCALFIX: 'rekono' (Kali 2026.4 / 2.0.1-0kali1) depends on postgresql-18 -> libc6 >= 2.43; Debian trixie pin keeps 2.41. Install via 'zoth-arsenal install rekono'.
+#rekono
+# ZOTHOS-LOCALFIX: 'zeditor' (Kali 2026.4 / 1.29.3-0kali1) depends on libc6 >= 2.43; Debian trixie pin keeps 2.41. Install via 'zoth-arsenal install zeditor'.
+#zeditor

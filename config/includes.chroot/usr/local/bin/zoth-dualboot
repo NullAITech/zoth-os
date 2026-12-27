@@ -1,147 +1,371 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# ⚡ ZOTH-DUALBOOT — Simultaneous Physical Drive KVM/UEFI Boot Engine
+# ⚡ ZOTH-DUALBOOT v2.0 — Kali Linux, Parrot OS & Physical Drive KVM Engine
 # ==============================================================================
-# Boots your second physical drive (/dev/sda — Parrot OS / Work Drive) inside a
-# hardware-accelerated KVM/QEMU + OVMF UEFI session while ZothOS stays running!
-#
-# Key Engineering:
-# 1. Safety Guard: Verifies /dev/sda1 and /dev/sda2 are NOT mounted or swapon'd
-#    on the host before launching KVM to guarantee 0% filesystem corruption.
-# 2. Isolated Virtual ESP (UUID=8FD3-128C): Synthesizes a 64MB GPT EFI System
-#    Partition image (~/.config/zoth-dualboot/parrot-efi.img) carrying the exact
-#    FAT32 Volume ID (8FD3-128C) expected by /dev/sda1's /etc/fstab and clones
-#    /boot/efi/EFI/Parrot/grubx64.efi into \EFI\BOOT\BOOTX64.EFI so Parrot OS
-#    boots seamlessly without touching ZothOS's mounted /dev/nvme0n1p2.
+# Modes:
+#   zoth-dualboot kali   [--gui|--headless] [--ram MB] [--cores N] [--daemon]
+#   zoth-dualboot parrot [--gui|--headless] [--ram MB] [--cores N] [--daemon]
+#   zoth-dualboot list
+#   zoth-dualboot status [kali|parrot]
+#   zoth-dualboot screenshot <kali|parrot> [out.png]
+#   zoth-dualboot stop <kali|parrot> [--force]
+#   zoth-dualboot wake | reset
+#   zoth-dualboot /dev/sdX [--prep-only]   (physical drive passthrough mode)
 # ==============================================================================
 set -euo pipefail
 
-PREP_ONLY=0
-if [ "${1:-}" = "--prep-only" ]; then
-  PREP_ONLY=1
+VM_ROOT="${ZOTH_VM_ROOT:-/mnt/zoth-dev/vms}"
+DEFAULT_MON_SOCK="/tmp/zoth-dualboot-monitor.sock"
+
+usage() {
+  cat <<'EOF'
+Usage:
+  zoth-dualboot kali   [--gui|--headless] [--ram 4096] [--cores 4] [--daemon]
+  zoth-dualboot parrot [--gui|--headless] [--ram 4096] [--cores 4] [--daemon]
+  zoth-dualboot list
+  zoth-dualboot status [kali|parrot]
+  zoth-dualboot screenshot <kali|parrot> [output.png]
+  zoth-dualboot stop <kali|parrot> [--force]
+  zoth-dualboot wake | reset
+  zoth-dualboot /dev/sdX [--prep-only]
+EOF
+}
+
+mon_sock_for() {
+  case "${1:-}" in
+    kali) echo "/tmp/zoth-dualboot-kali.sock" ;;
+    parrot) echo "/tmp/zoth-dualboot-parrot.sock" ;;
+    *) echo "$DEFAULT_MON_SOCK" ;;
+  esac
+}
+
+qemu_mon_exec() {
+  local sock="$1"
   shift
-elif [ "${1:-}" = "wake" ] || [ "${1:-}" = "--wake" ]; then
-  echo "⚡ Sending wakeup & DPMS unblank signals to Zoth-DualBoot..."
-  if [ -S /tmp/zoth-dualboot-monitor.sock ]; then
-    {
-      echo "system_wakeup"
-      echo "sendkey shift"
-      echo "sendkey ctrl-alt-f1"
-      sleep 0.5
-      echo "sendkey ctrl-alt-f7"
-    } | sudo socat - UNIX-CONNECT:/tmp/zoth-dualboot-monitor.sock >/dev/null 2>&1 || true
+  if [ ! -S "$sock" ]; then
+    echo "[-] Monitor socket $sock not found (VM not running)." >&2
+    return 1
   fi
-  WIN_ID=$(DISPLAY="${DISPLAY:-:0}" xdotool search --name "Zoth-DualBoot" 2>/dev/null | head -n 1 || true)
-  if [ -n "$WIN_ID" ]; then
-    DISPLAY="${DISPLAY:-:0}" xdotool key --window "$WIN_ID" shift Return space 2>/dev/null || true
-    echo "✅ Wake signal sent to window $WIN_ID!"
+  python3 - "$sock" "$@" <<'PYEOF'
+import socket, sys, time
+
+sock_path = sys.argv[1]
+cmds = sys.argv[2:]
+s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+s.settimeout(3.0)
+s.connect(sock_path)
+time.sleep(0.15)
+try:
+    s.recv(4096)
+except Exception:
+    pass
+for cmd in cmds:
+    if cmd.startswith("SLEEP:"):
+        time.sleep(float(cmd.split(":", 1)[1]))
+        continue
+    s.sendall((cmd + "\n").encode())
+    time.sleep(0.25)
+    try:
+        out = s.recv(8192).decode(errors="ignore")
+        for line in out.splitlines():
+            clean = line.strip()
+            if not clean or "\x1b[" in clean or clean.startswith("(qemu)") or clean.startswith("QEMU "):
+                continue
+            print("  [qemu]", clean)
+    except Exception:
+        pass
+s.close()
+PYEOF
+}
+
+resolve_vm_disk() {
+  local profile="$1"
+  local dir="$VM_ROOT/$profile"
+  mkdir -p "$dir"
+  if [ "$profile" = "kali" ]; then
+    local qcow
+    qcow="$(find "$dir" -maxdepth 2 -name '*.qcow2' | head -n 1 || true)"
+    if [ -z "$qcow" ]; then
+      local arch
+      arch="$(find "$dir" -maxdepth 1 -name 'kali-linux-*-qemu-amd64.7z' | head -n 1 || true)"
+      if [ -n "$arch" ]; then
+        echo "[*] Extracting Kali QEMU archive $arch ..." >&2
+        7z x -y -o"$dir" "$arch" >/dev/null
+        qcow="$(find "$dir" -maxdepth 2 -name '*.qcow2' | head -n 1 || true)"
+      fi
+    fi
+    echo "$qcow"
+  elif [ "$profile" = "parrot" ]; then
+    local qcow
+    qcow="$(find "$dir" -maxdepth 2 -name '*.qcow2' | head -n 1 || true)"
+    if [ -z "$qcow" ]; then
+      local xzfile
+      xzfile="$(find "$dir" -maxdepth 1 -name 'Parrot-*.qcow2.xz' | head -n 1 || true)"
+      if [ -n "$xzfile" ]; then
+        echo "[*] Decompressing Parrot QCOW2 $xzfile ..." >&2
+        xz -dk -T0 "$xzfile"
+        qcow="$(find "$dir" -maxdepth 2 -name '*.qcow2' | head -n 1 || true)"
+      fi
+    fi
+    echo "$qcow"
   fi
-  echo "💡 Tip: Inside the QEMU window, you can also click 'View -> compatmonitor0' (or press Ctrl+Alt+2), type:"
-  echo "     system_wakeup"
-  echo "     sendkey ctrl-alt-f1"
-  echo "     sendkey ctrl-alt-f7"
-  echo "   and then switch back via 'View -> virtio-vga' (or Ctrl+Alt+1)."
-  exit 0
+}
+
+launch_vm_profile() {
+  local profile="$1"
+  shift
+  local gui=1
+  local daemon=0
+  local uefi=0
+  local ram="${ZOTH_VM_RAM:-4096}"
+  local cores="${ZOTH_VM_CORES:-4}"
+  local ssh_port studio_port vnc_disp
+  if [ "$profile" = "kali" ]; then
+    ssh_port=2223
+    studio_port=13843
+    vnc_disp=":3"
+    uefi=0
+  else
+    ssh_port=2224
+    studio_port=13844
+    vnc_disp=":4"
+    uefi=1
+  fi
+
+  while [ $# -gt 0 ]; do
+    case "$1" in
+      --headless) gui=0; shift ;;
+      --gui) gui=1; shift ;;
+      --daemon) daemon=1; shift ;;
+      --uefi) uefi=1; shift ;;
+      --bios) uefi=0; shift ;;
+      --ram) ram="$2"; shift 2 ;;
+      --cores) cores="$2"; shift 2 ;;
+      --ssh-port) ssh_port="$2"; shift 2 ;;
+      --studio-port) studio_port="$2"; shift 2 ;;
+      *) echo "[-] Unknown option: $1" >&2; exit 1 ;;
+    esac
+  done
+
+  if [ -z "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ]; then
+    gui=0
+  fi
+
+  local disk
+  disk="$(resolve_vm_disk "$profile")"
+  if [ -z "$disk" ] || [ ! -f "$disk" ]; then
+    echo "[-] No QCOW2 image found for '$profile' under $VM_ROOT/$profile" >&2
+    if [ "$profile" = "kali" ]; then
+      echo "    Download: curl -fL -o $VM_ROOT/kali/kali-linux-2026.4-qemu-amd64.7z https://cdimage.kali.org/current/kali-linux-2026.4-qemu-amd64.7z" >&2
+    else
+      echo "    Download: curl -fL -o $VM_ROOT/parrot/Parrot-home-7.5_amd64.qcow2.xz https://download.parrot.sh/parrot/iso/7.5/Parrot-home-7.5_amd64.qcow2.xz" >&2
+    fi
+    exit 1
+  fi
+
+  local sock pidfile log_file share_dir
+  sock="$(mon_sock_for "$profile")"
+  pidfile="/tmp/zoth-dualboot-${profile}.pid"
+  log_file="/tmp/zoth-dualboot-${profile}.log"
+  share_dir="/tmp/zoth-flavor-share"
+  mkdir -p "$share_dir"
+  rm -f "$sock"
+
+  local disp_args=()
+  if [ "$gui" -eq 1 ]; then
+    disp_args=(-display gtk,gl=off,grab-on-hover=off)
+  else
+    disp_args=(-display none -vnc "127.0.0.1${vnc_disp}")
+  fi
+
+  local fw_args=()
+  if [ "$uefi" -eq 1 ] && [ -f /usr/share/OVMF/OVMF_CODE_4M.fd ]; then
+    local ovmf_vars="$VM_ROOT/$profile/OVMF_VARS_4M.fd"
+    [ -f "$ovmf_vars" ] || cp /usr/share/OVMF/OVMF_VARS_4M.fd "$ovmf_vars"
+    fw_args=(
+      -drive "if=pflash,format=raw,readonly=on,file=/usr/share/OVMF/OVMF_CODE_4M.fd"
+      -drive "if=pflash,format=raw,file=${ovmf_vars}"
+    )
+  fi
+
+  local cmd=(
+    qemu-system-x86_64
+    -name "Zoth-DualBoot (${profile})"
+    -enable-kvm
+    -machine q35,accel=kvm
+    -cpu host
+    -smp "cpus=${cores},cores=${cores},threads=1"
+    -m "$ram"
+    "${fw_args[@]}"
+    -drive "file=${disk},format=qcow2,if=virtio,cache=writeback"
+    -vga virtio
+    "${disp_args[@]}"
+    -usb -device usb-tablet -device usb-kbd
+    -monitor "unix:${sock},server,nowait"
+    -serial "file:/tmp/zoth-dualboot-${profile}-serial.log"
+    -netdev "user,id=net0,hostfwd=tcp:127.0.0.1:${ssh_port}-:22,hostfwd=tcp:127.0.0.1:${studio_port}-:3840"
+    -device virtio-net-pci,netdev=net0
+    -virtfs "local,path=${share_dir},mount_tag=zothshare,security_model=none,id=zothshare"
+    -pidfile "$pidfile"
+  )
+
+  echo "=================================================================="
+  echo "⚡ ZOTH-DUALBOOT v2.0 — Launching ${profile^^} KVM Guest"
+  echo "=================================================================="
+  echo "  QCOW2 Image  : $disk"
+  echo "  CPU / RAM    : ${cores} cores / ${ram} MB"
+  echo "  SSH Forward  : ssh -p ${ssh_port} <user>@127.0.0.1"
+  echo "  Studio URL   : http://127.0.0.1:${studio_port}"
+  echo "  Monitor Sock : $sock"
+  echo "  9p Share     : $share_dir (mount -t 9p -o trans=virtio zothshare /mnt)"
+  echo "=================================================================="
+
+  if [ "$daemon" -eq 1 ]; then
+    nohup "${cmd[@]}" >"$log_file" 2>&1 &
+    sleep 1.2
+    if [ -S "$sock" ]; then
+      echo "[+] ${profile^^} VM running in background (PID $(cat "$pidfile" 2>/dev/null || echo '?'))."
+    else
+      echo "[-] ${profile^^} VM failed to start. See $log_file" >&2
+      tail -n 20 "$log_file" >&2 || true
+      exit 1
+    fi
+  else
+    exec "${cmd[@]}"
+  fi
+}
+
+case "${1:-}" in
+  -h|--help|help)
+    usage
+    exit 0
+    ;;
+  kali|parrot)
+    PROFILE="$1"
+    shift
+    launch_vm_profile "$PROFILE" "$@"
+    exit 0
+    ;;
+  list)
+    echo "Zoth-DualBoot VM Profiles ($VM_ROOT):"
+    for p in kali parrot; do
+      sock="$(mon_sock_for "$p")"
+      state="STOPPED"
+      [ -S "$sock" ] && state="RUNNING"
+      disk="$(find "$VM_ROOT/$p" -maxdepth 2 -name '*.qcow2' 2>/dev/null | head -n 1 || true)"
+      [ -z "$disk" ] && disk="$(find "$VM_ROOT/$p" -maxdepth 1 \( -name '*.7z' -o -name '*.xz' \) 2>/dev/null | head -n 1 || true)"
+      printf "  %-8s [%-7s] %s\n" "$p" "$state" "${disk:-not downloaded}"
+    done
+    exit 0
+    ;;
+  status|--status)
+    SOCK="$(mon_sock_for "${2:-}")"
+    echo "🔍 Checking Zoth-DualBoot QEMU status ($SOCK)..."
+    qemu_mon_exec "$SOCK" "info status"
+    exit 0
+    ;;
+  screenshot)
+    PROFILE="${2:-}"
+    OUT="${3:-/tmp/zoth-dualboot-${PROFILE}.png}"
+    if [ -z "$PROFILE" ]; then
+      echo "Usage: zoth-dualboot screenshot <kali|parrot> [out.png]" >&2
+      exit 1
+    fi
+    SOCK="$(mon_sock_for "$PROFILE")"
+    PPM="/tmp/zoth-dualboot-${PROFILE}.ppm"
+    rm -f "$PPM"
+    qemu_mon_exec "$SOCK" "screendump ${PPM}" "SLEEP:0.4"
+    python3 - "$PPM" "$OUT" <<'PY'
+from PIL import Image
+import sys
+Image.open(sys.argv[1]).save(sys.argv[2])
+print(f"[+] Saved screenshot: {sys.argv[2]}")
+PY
+    exit 0
+    ;;
+  stop)
+    PROFILE="${2:-}"
+    SOCK="$(mon_sock_for "$PROFILE")"
+    if [ "${3:-}" = "--force" ]; then
+      qemu_mon_exec "$SOCK" "quit" || true
+    else
+      qemu_mon_exec "$SOCK" "system_powerdown" || true
+    fi
+    echo "[+] Stop signal sent to ${PROFILE:-default}."
+    exit 0
+    ;;
+  reset|--reset)
+    SOCK="$(mon_sock_for "${2:-}")"
+    qemu_mon_exec "$SOCK" "system_reset" "info status"
+    exit 0
+    ;;
+  wake|--wake)
+    SOCK="$(mon_sock_for "${2:-}")"
+    qemu_mon_exec "$SOCK" "info status" "system_wakeup" "sendkey shift" "sendkey spc" "mouse_move 15 15" || true
+    exit 0
+    ;;
+esac
+
+# ==============================================================================
+# Legacy Physical Drive KVM/UEFI Passthrough Mode
+# ==============================================================================
+PREP_ONLY=0
+ALLOW_ZOTH_DEV=0
+TARGET_DISK="/dev/sda"
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --prep-only) PREP_ONLY=1; shift ;;
+    --allow-zoth-dev-unmount) ALLOW_ZOTH_DEV=1; shift ;;
+    /dev/*) TARGET_DISK="$1"; shift ;;
+    *) shift ;;
+  esac
+done
+
+if [ ! -b "$TARGET_DISK" ]; then
+  echo "[-] Block device $TARGET_DISK not found." >&2
+  exit 1
 fi
 
-TARGET_DISK="${1:-/dev/sda}"
+if [ "$ALLOW_ZOTH_DEV" -eq 0 ] && lsblk -no MOUNTPOINT "$TARGET_DISK" | grep -qx "/mnt/zoth-dev"; then
+  echo "[-] Safety Halt: $TARGET_DISK hosts mounted /mnt/zoth-dev (ZOTH_DEV)." >&2
+  echo "    Use 'zoth-dualboot kali' or 'zoth-dualboot parrot' for safe KVM VMs," >&2
+  echo "    or pass --allow-zoth-dev-unmount if you explicitly intend raw disk passthrough." >&2
+  exit 1
+fi
+
 CORES="${ZOTH_VM_CORES:-6}"
 RAM_MB="${ZOTH_VM_RAM:-12288}"
 CONF_DIR="$HOME/.config/zoth-dualboot"
 EFI_IMG="$CONF_DIR/parrot-efi.img"
 OVMF_VARS="$CONF_DIR/OVMF_VARS_4M.fd"
 OVMF_CODE="/usr/share/OVMF/OVMF_CODE_4M.fd"
-
 mkdir -p "$CONF_DIR"
 
-echo "=================================================================="
-echo "⚡ ZOTH-DUALBOOT — Simultaneous Physical Drive KVM Launcher"
-echo "=================================================================="
-echo "  Target Physical Drive : $TARGET_DISK"
-echo "  Allocated Xeon Cores  : $CORES threads (host-passthrough)"
-echo "  Allocated Memory      : $RAM_MB MB (~12 GB RAM)"
-echo "=================================================================="
-
-if [ ! -b "$TARGET_DISK" ]; then
-  echo "❌ Block device $TARGET_DISK not found."
-  exit 1
-fi
-
-# 1. Safety Check: Ensure no partition of TARGET_DISK is mounted or active swap on host
 if lsblk -no MOUNTPOINT "$TARGET_DISK" | grep -qE '\S'; then
-  echo "⚠️  Unmounting / disabling swap on $TARGET_DISK partitions before KVM handoff..."
   for part in $(lsblk -ln -o NAME "$TARGET_DISK" | tail -n +2); do
     sudo swapoff "/dev/$part" 2>/dev/null || true
     sudo umount "/dev/$part" 2>/dev/null || true
   done
 fi
 
-if lsblk -no MOUNTPOINT "$TARGET_DISK" | grep -qE '\S'; then
-  echo "❌ Safety Abort: $TARGET_DISK still has a mounted partition on host:"
-  lsblk "$TARGET_DISK"
-  exit 1
-fi
-
-# 2. Prepare writable OVMF UEFI NVRAM variables
 if [ ! -f "$OVMF_VARS" ]; then
   cp /usr/share/OVMF/OVMF_VARS_4M.fd "$OVMF_VARS"
 fi
 
-# 3. Build or refresh the isolated 64MB GPT EFI System Partition (UUID=8FD3-128C)
-if [ ! -f "$EFI_IMG" ] || [ "${REFRESH_EFI:-0}" = "1" ]; then
-  echo "🔧 Synthesizing isolated UEFI Boot Image ($EFI_IMG) with UUID=8FD3-128C..."
-  dd if=/dev/zero of="$EFI_IMG" bs=1M count=64 status=none
-  parted -s "$EFI_IMG" mklabel gpt
-  parted -s "$EFI_IMG" mkpart ZOTH_EFI fat32 1MiB 63MiB
-  parted -s "$EFI_IMG" set 1 esp on
-
-  LOOP_DEV=$(sudo losetup --find --show --partscan "$EFI_IMG")
-  trap 'sudo losetup -d "$LOOP_DEV" 2>/dev/null || true' EXIT
-
-  sudo mkfs.vfat -F 32 -i 8FD3128C -n ZOTH_EFI "${LOOP_DEV}p1" >/dev/null
-  MNT_TMP=$(mktemp -d)
-  sudo mount "${LOOP_DEV}p1" "$MNT_TMP"
-  sudo mkdir -p "$MNT_TMP/EFI/BOOT" "$MNT_TMP/EFI/Parrot"
-
-  if sudo test -f /boot/efi/EFI/Parrot/grubx64.efi; then
-    sudo cp /boot/efi/EFI/Parrot/grubx64.efi "$MNT_TMP/EFI/Parrot/grubx64.efi"
-    sudo cp /boot/efi/EFI/Parrot/grubx64.efi "$MNT_TMP/EFI/BOOT/BOOTX64.EFI"
-  elif sudo test -f /boot/efi/EFI/BOOT/BOOTX64.EFI; then
-    sudo cp /boot/efi/EFI/BOOT/BOOTX64.EFI "$MNT_TMP/EFI/BOOT/BOOTX64.EFI"
-  fi
-
-  sudo sync
-  sudo umount "$MNT_TMP"
-  rmdir "$MNT_TMP"
-  sudo losetup -d "$LOOP_DEV"
-  trap - EXIT
-  echo "✅ Virtual ESP ready (UUID=8FD3-128C, Parrot GRUB UEFI staged)."
-fi
-
 if [ "$PREP_ONLY" = "1" ]; then
-  echo "✅ Dry-run / preparation complete! Run 'zoth-dualboot' to launch."
+  echo "[+] Dry-run preparation complete for $TARGET_DISK."
   exit 0
 fi
 
-echo "🚀 Booting $TARGET_DISK inside hardware-accelerated KVM window..."
-echo "   (Press Ctrl+Alt+G to release mouse/keyboard grab, Ctrl+Alt+F for Fullscreen)"
-
 exec sudo qemu-system-x86_64 \
   -name "Zoth-DualBoot ($TARGET_DISK)" \
-  -enable-kvm \
-  -machine q35,accel=kvm \
-  -global ICH9-LPC.disable_s3=1 \
-  -global ICH9-LPC.disable_s4=1 \
-  -cpu host,kvm=on \
-  -smp "cpus=$CORES,cores=$CORES,threads=1" \
-  -m "$RAM_MB" \
+  -enable-kvm -machine q35,accel=kvm -cpu host,kvm=on \
+  -smp "cpus=$CORES,cores=$CORES,threads=1" -m "$RAM_MB" \
   -drive if=pflash,format=raw,readonly=on,file="$OVMF_CODE" \
   -drive if=pflash,format=raw,file="$OVMF_VARS" \
-  -drive file="$EFI_IMG",format=raw,if=virtio,index=0 \
-  -drive file="$TARGET_DISK",format=raw,if=virtio,cache=none,aio=native,index=1 \
-  -vga virtio \
-  -display gtk,gl=off,grab-on-hover=off \
+  -drive file="$TARGET_DISK",format=raw,if=virtio,cache=none,aio=native \
+  -vga virtio -display gtk,gl=off,grab-on-hover=off \
   -usb -device usb-tablet -device usb-kbd \
-  -monitor unix:/tmp/zoth-dualboot-monitor.sock,server,nowait \
+  -monitor "unix:${DEFAULT_MON_SOCK},server,nowait" \
   -netdev user,id=net0,hostfwd=tcp::2222-:22 \
   -device virtio-net-pci,netdev=net0

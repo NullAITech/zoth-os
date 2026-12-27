@@ -106,6 +106,24 @@ case "$TYPE" in
                 solana-cli)
                     sh -c "$(curl -sSfL https://release.anza.xyz/stable/install)"
                     ;;
+                zeditor)
+                    echo -e "${YELLOW}[*] Kali 'zeditor' requires libc6 >= 2.43; installing official upstream Zed Linux build...${RESET}"
+                    curl --proto =https --tlsv1.2 -fsSL https://zed.dev/install.sh | sh
+                    if [[ -x "$HOME/.local/bin/zed" ]] && [[ ! -e "$HOME/.local/bin/zeditor" ]]; then
+                        ln -sf "$HOME/.local/bin/zed" "$HOME/.local/bin/zeditor"
+                    fi
+                    ;;
+                rekono)
+                    echo -e "${YELLOW}[*] Kali 'rekono' requires postgresql-18 (libc6 >= 2.43); provisioning via Docker/Podman...${RESET}"
+                    if command -v docker >/dev/null 2>&1; then
+                        docker pull ghcr.io/pablosnt/rekono:latest || docker pull rekono/rekono:latest
+                    elif command -v podman >/dev/null 2>&1; then
+                        podman pull ghcr.io/pablosnt/rekono:latest || podman pull rekono/rekono:latest
+                    else
+                        echo -e "${RED}[!] Install docker or podman to run Rekono on Debian Trixie (libc6 2.41).${RESET}"
+                        exit 1
+                    fi
+                    ;;
                 *)
                     echo -e "${RED}[!] Automatic installer for $ID ($TYPE) encountered an issue.${RESET}"
                     exit 1

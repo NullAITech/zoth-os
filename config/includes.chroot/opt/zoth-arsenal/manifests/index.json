@@ -1,16 +1,16 @@
 {
-  "version": "1.1.0",
-  "updated": "2026-11-29",
+  "version": "1.2.0",
+  "updated": "2026-12-26",
   "categories": {
     "01-info-gathering": {
       "name": "Information Gathering & Recon",
       "description": "OSINT, network discovery, DNS enumeration, active & passive recon tools",
-      "count": 12
+      "count": 13
     },
     "02-vulnerability-analysis": {
       "name": "Vulnerability Analysis & Auditing",
       "description": "Network, host, and vulnerability scanners",
-      "count": 6
+      "count": 7
     },
     "03-web-applications": {
       "name": "Web Application Security",
@@ -20,7 +20,7 @@
     "04-password-attacks": {
       "name": "Password & Authentication Attacks",
       "description": "Hash cracking, wordlist generators, brute-force engines",
-      "count": 9
+      "count": 10
     },
     "05-wireless": {
       "name": "Wireless & RF Attacks",
@@ -35,7 +35,7 @@
     "07-exploitation": {
       "name": "Exploitation & Payloads",
       "description": "Frameworks, payload generators, and remote command execution",
-      "count": 9
+      "count": 10
     },
     "08-sniffing-spoofing": {
       "name": "Sniffing & Spoofing",
@@ -60,7 +60,7 @@
     "12-ai-red-teaming": {
       "name": "Frontier AI Red Teaming & Agent Stack",
       "description": "Autonomous agents, local inference, model red teaming & prompt injection testbeds",
-      "count": 10
+      "count": 11
     },
     "13-web3-blockchain": {
       "name": "Web3 & Smart Contract Security",
@@ -70,13 +70,14 @@
   },
   "suites": {
     "kali-top10": 10,
-    "kali-core": 73,
+    "kali-core": 78,
+    "kali-2026.4": 5,
     "parrot-core": 63,
     "parrot-anon": 9,
     "zoth-ai": 10,
     "zoth-web3": 5,
     "zoth-opsec": 9,
-    "zoth-modern": 10
+    "zoth-modern": 15
   },
   "tools": {
     "nmap": {
@@ -220,6 +221,19 @@
       "category": "01-info-gathering",
       "category_name": "Information Gathering & Recon"
     },
+    "rekono": {
+      "id": "rekono",
+      "pkg": "rekono",
+      "type": "binary_or_apt",
+      "desc": "Offensive security platform that automates attack surface discovery by chaining recon and vuln tools (Kali 2026.4)",
+      "suite": [
+        "kali-core",
+        "kali-2026.4",
+        "zoth-modern"
+      ],
+      "category": "01-info-gathering",
+      "category_name": "Information Gathering & Recon"
+    },
     "nikto": {
       "id": "nikto",
       "pkg": "nikto",
@@ -286,6 +300,19 @@
       "desc": "PERL script for scanning Cisco routers for common vulnerabilities",
       "suite": [
         "kali-core"
+      ],
+      "category": "02-vulnerability-analysis",
+      "category_name": "Vulnerability Analysis & Auditing"
+    },
+    "cryptolyzer": {
+      "id": "cryptolyzer",
+      "pkg": "python3-cryptolyzer",
+      "type": "apt",
+      "desc": "Fast cryptographic protocol and configuration analyzer for TLS, SSL, SSH, DNSSEC, JA3 and HASSH (Kali 2026.4)",
+      "suite": [
+        "kali-core",
+        "kali-2026.4",
+        "zoth-modern"
       ],
       "category": "02-vulnerability-analysis",
       "category_name": "Vulnerability Analysis & Auditing"
@@ -502,6 +529,19 @@
       "suite": [
         "kali-core",
         "parrot-core"
+      ],
+      "category": "04-password-attacks",
+      "category_name": "Password & Authentication Attacks"
+    },
+    "scrappy": {
+      "id": "scrappy",
+      "pkg": "scrappy",
+      "type": "apt",
+      "desc": "Generate targeted custom wordlists from PDF documents with frequency and entropy analysis (Kali 2026.4)",
+      "suite": [
+        "kali-core",
+        "kali-2026.4",
+        "zoth-modern"
       ],
       "category": "04-password-attacks",
       "category_name": "Password & Authentication Attacks"
@@ -789,6 +829,19 @@
       "suite": [
         "zoth-modern",
         "kali-core"
+      ],
+      "category": "07-exploitation",
+      "category_name": "Exploitation & Payloads"
+    },
+    "koi": {
+      "id": "koi",
+      "pkg": "koi",
+      "type": "apt",
+      "desc": "Multi-session reverse shell handler with PTY upgrade, L3 tunneling, koifuscator, and optional MCP server (Kali 2026.4)",
+      "suite": [
+        "kali-core",
+        "kali-2026.4",
+        "zoth-modern"
       ],
       "category": "07-exploitation",
       "category_name": "Exploitation & Payloads"
@@ -1209,6 +1262,19 @@
       "desc": "Anthropic Model Context Protocol server framework",
       "suite": [
         "zoth-ai"
+      ],
+      "category": "12-ai-red-teaming",
+      "category_name": "Frontier AI Red Teaming & Agent Stack"
+    },
+    "zeditor": {
+      "id": "zeditor",
+      "pkg": "zeditor",
+      "type": "binary_or_apt",
+      "desc": "High-performance Rust GPU-accelerated multiplayer code editor packaged as zeditor in Kali 2026.4",
+      "suite": [
+        "kali-core",
+        "kali-2026.4",
+        "zoth-modern"
       ],
       "category": "12-ai-red-teaming",
       "category_name": "Frontier AI Red Teaming & Agent Stack"

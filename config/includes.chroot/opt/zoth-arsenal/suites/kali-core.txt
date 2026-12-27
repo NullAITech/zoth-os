@@ -13,6 +13,7 @@ chisel
 cisco-auditing-tool
 commix
 crunch
+cryptolyzer
 dnsrecon
 dsniff
 ettercap-text-only
@@ -34,6 +35,7 @@ impacket-scripts
 jadx
 john
 kismet
+koi
 lynis
 masscan
 medusa
@@ -50,9 +52,11 @@ powersploit
 radare2
 reaver
 recon-ng
+rekono
 responder
 rizin
 scalpel
+scrappy
 sleuthkit
 spiderfoot
 sqlmap
@@ -72,3 +76,4 @@ wordlists
 wpscan
 yersinia
 zaproxy
+zeditor

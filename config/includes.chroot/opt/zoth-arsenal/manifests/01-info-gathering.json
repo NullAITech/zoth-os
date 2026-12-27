@@ -118,6 +118,17 @@
       "suite": [
         "kali-core"
       ]
+    },
+    {
+      "id": "rekono",
+      "pkg": "rekono",
+      "type": "binary_or_apt",
+      "desc": "Offensive security platform that automates attack surface discovery by chaining recon and vuln tools (Kali 2026.4)",
+      "suite": [
+        "kali-core",
+        "kali-2026.4",
+        "zoth-modern"
+      ]
     }
   ]
 }

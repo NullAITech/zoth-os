@@ -18,7 +18,8 @@ CATEGORIES = {
             {"id": "wafw00f", "pkg": "wafw00f", "type": "apt", "desc": "Identify and fingerprint Web Application Firewalls (WAF)", "suite": ["kali-core"]},
             {"id": "recon-ng", "pkg": "recon-ng", "type": "apt", "desc": "Full-featured Web Reconnaissance framework written in Python", "suite": ["kali-core", "parrot-core"]},
             {"id": "sublist3r", "pkg": "sublist3r", "type": "apt", "desc": "Fast subdomains enumeration tool with search engine OSINT", "suite": ["kali-core", "parrot-core"]},
-            {"id": "spiderfoot", "pkg": "spiderfoot", "type": "apt", "desc": "Automated OSINT collection engine", "suite": ["kali-core"]}
+            {"id": "spiderfoot", "pkg": "spiderfoot", "type": "apt", "desc": "Automated OSINT collection engine", "suite": ["kali-core"]},
+            {"id": "rekono", "pkg": "rekono", "type": "binary_or_apt", "desc": "Offensive security platform that automates attack surface discovery by chaining recon and vuln tools (Kali 2026.4)", "suite": ["kali-core", "kali-2026.4", "zoth-modern"]}
         ]
     },
     "02-vulnerability-analysis": {
@@ -30,7 +31,8 @@ CATEGORIES = {
             {"id": "lynis", "pkg": "lynis", "type": "apt", "desc": "Security auditing tool for Unix/Linux based systems", "suite": ["parrot-core", "kali-core"]},
             {"id": "unix-privesc-check", "pkg": "unix-privesc-check", "type": "apt", "desc": "Automated privilege escalation auditing script", "suite": ["kali-core", "parrot-core"]},
             {"id": "yersinia", "pkg": "yersinia", "type": "apt", "desc": "Framework for analyzing and attacking routing and L2 protocols", "suite": ["kali-core"]},
-            {"id": "cisco-auditing-tool", "pkg": "cisco-auditing-tool", "type": "apt", "desc": "PERL script for scanning Cisco routers for common vulnerabilities", "suite": ["kali-core"]}
+            {"id": "cisco-auditing-tool", "pkg": "cisco-auditing-tool", "type": "apt", "desc": "PERL script for scanning Cisco routers for common vulnerabilities", "suite": ["kali-core"]},
+            {"id": "cryptolyzer", "pkg": "python3-cryptolyzer", "type": "apt", "desc": "Fast cryptographic protocol and configuration analyzer for TLS, SSL, SSH, DNSSEC, JA3 and HASSH (Kali 2026.4)", "suite": ["kali-core", "kali-2026.4", "zoth-modern"]}
         ]
     },
     "03-web-applications": {
@@ -60,7 +62,8 @@ CATEGORIES = {
             {"id": "fcrackzip", "pkg": "fcrackzip", "type": "apt", "desc": "Fast password cracker for zip archives", "suite": ["kali-core", "parrot-core"]},
             {"id": "cewl", "pkg": "cewl", "type": "apt", "desc": "Custom word list generator from spidered web targets", "suite": ["kali-core", "parrot-core"]},
             {"id": "hashid", "pkg": "hashid", "type": "apt", "desc": "Identify the different types of hashes used to encrypt data", "suite": ["kali-core", "parrot-core"]},
-            {"id": "wordlists", "pkg": "wordlists", "type": "apt", "desc": "SecLists, RockYou and comprehensive wordlists collection", "suite": ["kali-core", "parrot-core"]}
+            {"id": "wordlists", "pkg": "wordlists", "type": "apt", "desc": "SecLists, RockYou and comprehensive wordlists collection", "suite": ["kali-core", "parrot-core"]},
+            {"id": "scrappy", "pkg": "scrappy", "type": "apt", "desc": "Generate targeted custom wordlists from PDF documents with frequency and entropy analysis (Kali 2026.4)", "suite": ["kali-core", "kali-2026.4", "zoth-modern"]}
         ]
     },
     "05-wireless": {
@@ -102,7 +105,8 @@ CATEGORIES = {
             {"id": "netexec", "pkg": "netexec", "type": "pip_or_apt", "desc": "The network execution tool that makes AD pentesting fun again (CrackMapExec successor)", "suite": ["kali-core", "parrot-core", "zoth-modern"]},
             {"id": "sliver", "pkg": "sliver", "type": "binary", "desc": "Adversary emulation / red team C2 framework", "suite": ["zoth-modern"]},
             {"id": "ligolo-ng", "pkg": "ligolo-ng", "type": "binary", "desc": "Advanced tunneling / pivoting tool using TUN interfaces", "suite": ["zoth-modern"]},
-            {"id": "chisel", "pkg": "chisel", "type": "binary_or_apt", "desc": "Fast TCP/UDP tunnel over HTTP secured via SSH", "suite": ["zoth-modern", "kali-core"]}
+            {"id": "chisel", "pkg": "chisel", "type": "binary_or_apt", "desc": "Fast TCP/UDP tunnel over HTTP secured via SSH", "suite": ["zoth-modern", "kali-core"]},
+            {"id": "koi", "pkg": "koi", "type": "apt", "desc": "Multi-session reverse shell handler with PTY upgrade, L3 tunneling, koifuscator, and optional MCP server (Kali 2026.4)", "suite": ["kali-core", "kali-2026.4", "zoth-modern"]}
         ]
     },
     "08-sniffing-spoofing": {
@@ -168,7 +172,8 @@ CATEGORIES = {
             {"id": "garak", "pkg": "garak", "type": "pip", "desc": "LLM vulnerability scanner (hallucination, jailbreak, prompt injection)", "suite": ["zoth-ai"]},
             {"id": "pyrit", "pkg": "pyrit", "type": "pip", "desc": "Python Risk Identification Tool for Generative AI (AI Red Teaming)", "suite": ["zoth-ai"]},
             {"id": "litellm", "pkg": "litellm", "type": "pip", "desc": "Call 100+ LLMs using OpenAI format with proxy load balancing", "suite": ["zoth-ai"]},
-            {"id": "fastmcp", "pkg": "fastmcp", "type": "pip", "desc": "Anthropic Model Context Protocol server framework", "suite": ["zoth-ai"]}
+            {"id": "fastmcp", "pkg": "fastmcp", "type": "pip", "desc": "Anthropic Model Context Protocol server framework", "suite": ["zoth-ai"]},
+            {"id": "zeditor", "pkg": "zeditor", "type": "binary_or_apt", "desc": "High-performance Rust GPU-accelerated multiplayer code editor packaged as zeditor in Kali 2026.4", "suite": ["kali-core", "kali-2026.4", "zoth-modern"]}
         ]
     },
     "13-web3-blockchain": {
@@ -187,6 +192,7 @@ CATEGORIES = {
 SUITES = {
     "kali-top10": ["nmap", "wireshark", "aircrack-ng", "john", "hydra", "burpsuite", "sqlmap", "responder", "metasploit-framework", "hashcat"],
     "kali-core": [t["id"] for cat in CATEGORIES.values() for t in cat["tools"] if "kali-core" in t["suite"] or "kali-top10" in t["suite"]],
+    "kali-2026.4": [t["id"] for cat in CATEGORIES.values() for t in cat["tools"] if "kali-2026.4" in t["suite"]],
     "parrot-core": [t["id"] for cat in CATEGORIES.values() for t in cat["tools"] if "parrot-core" in t["suite"]],
     "parrot-anon": [t["id"] for cat in CATEGORIES.values() for t in cat["tools"] if "parrot-anon" in t["suite"]],
     "zoth-ai": [t["id"] for cat in CATEGORIES.values() for t in cat["tools"] if "zoth-ai" in t["suite"]],
@@ -228,8 +234,8 @@ for cat_id, cat_data in CATEGORIES.items():
         all_tools[tool["id"]] = tool
 
 index_data = {
-    "version": "1.1.0",
-    "updated": "2026-11-29",
+    "version": "1.2.0",
+    "updated": "2026-12-26",
     "categories": {cat_id: {"name": d["name"], "description": d["description"], "count": len(d["tools"])} for cat_id, d in CATEGORIES.items()},
     "suites": {s_name: len(s_tools) for s_name, s_tools in SUITES.items()},
     "tools": all_tools

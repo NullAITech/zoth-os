@@ -66,3 +66,12 @@ coercer
 peass
 glow
 trippy
+
+# ── Kali Linux 2026.4 New Tools (5 tools) ───────────────────────────────────
+python3-cryptolyzer
+koi
+scrappy
+# ZOTHOS-LOCALFIX: 'rekono' (Kali 2026.4 / 2.0.1-0kali1) depends on postgresql-18 -> libc6 >= 2.43; Debian trixie pin keeps 2.41. Use 'zoth-arsenal install rekono' (container/upstream).
+#rekono
+# ZOTHOS-LOCALFIX: 'zeditor' (Kali 2026.4 / 1.29.3-0kali1) depends on libc6 >= 2.43; Debian trixie pin keeps 2.41. Use 'zoth-arsenal install zeditor' (upstream Zed release).
+#zeditor

@@ -65,12 +65,12 @@ show_cat() {
 run_check_all() {
     header
     echo -e "${BOLD}ZOTHOS Kali/Parrot Security Arsenal Integrity Audit:${RESET}"
-    show_cat "01 - Information Gathering" nmap masscan amass nuclei sublist3r theHarvester recon-ng maltego
-    show_cat "02 - Vulnerability Analysis" sqlmap nikto wpscan commix testssl.sh gobuster ffuf feroxbuster
-    show_cat "03 - Exploitation Frameworks" msfconsole searchsploit beef-xss sliver routerploit
+    show_cat "01 - Information Gathering" nmap masscan amass nuclei sublist3r theHarvester recon-ng maltego rekono
+    show_cat "02 - Vulnerability Analysis" sqlmap nikto wpscan commix testssl.sh gobuster ffuf feroxbuster cryptolyze
+    show_cat "03 - Exploitation Frameworks" msfconsole searchsploit beef-xss sliver routerploit koi
     show_cat "04 - Wireless & RF Warfare" aircrack-ng airgeddon kismet wifite bully reaver gqrx hackrf
-    show_cat "05 - Password & Hashes" hashcat john hydra medusa crunch ophcrack cewl
-    show_cat "06 - Reverse Engineering" ghidra radare2 cutter binwalk gdb rasm2
+    show_cat "05 - Password & Hashes" hashcat john hydra medusa crunch ophcrack cewl scrappy
+    show_cat "06 - Reverse Engineering & Editors" ghidra radare2 cutter binwalk gdb rasm2 zeditor
     show_cat "07 - Sniffing & Spoofing" wireshark tshark bettercap mitmproxy responder impacket-smbexec
     show_cat "08 - Post-Exploitation & Forensics" autopsy volatility lynis chkrootkit bloodhound
     show_cat "09 - Anonymity & Anti-Forensics" tor anonsurf macchanger bleachbit mat2 firejail proxychains4
@@ -224,7 +224,7 @@ interactive_menu() {
         case "$cat_opt" in
             1)
                 header
-                show_cat "01 - Information Gathering" nmap masscan amass nuclei sublist3r theHarvester recon-ng maltego
+                show_cat "01 - Information Gathering" nmap masscan amass nuclei sublist3r theHarvester recon-ng maltego rekono
                 echo ""
                 read -r -p "Run tool (e.g. nmap -sV target, or press enter to back): " cmd || exit 130
                 [[ -n "$cmd" ]] && eval "$cmd"
@@ -232,7 +232,7 @@ interactive_menu() {
                 ;;
             2)
                 header
-                show_cat "02 - Vulnerability Analysis" sqlmap nikto wpscan commix testssl.sh gobuster ffuf feroxbuster
+                show_cat "02 - Vulnerability Analysis" sqlmap nikto wpscan commix testssl.sh gobuster ffuf feroxbuster cryptolyze
                 echo ""
                 read -r -p "Run tool (or press enter to back): " cmd || exit 130
                 [[ -n "$cmd" ]] && eval "$cmd"
@@ -240,7 +240,7 @@ interactive_menu() {
                 ;;
             3)
                 header
-                show_cat "03 - Exploitation Frameworks" msfconsole searchsploit beef-xss sliver routerploit
+                show_cat "03 - Exploitation Frameworks" msfconsole searchsploit beef-xss sliver routerploit koi
                 echo ""
                 read -r -p "Run tool (e.g. msfconsole, or press enter to back): " cmd || exit 130
                 [[ -n "$cmd" ]] && eval "$cmd"
@@ -256,7 +256,7 @@ interactive_menu() {
                 ;;
             5)
                 header
-                show_cat "05 - Password & Hashes" hashcat john hydra medusa crunch ophcrack cewl
+                show_cat "05 - Password & Hashes" hashcat john hydra medusa crunch ophcrack cewl scrappy
                 echo ""
                 read -r -p "Run tool (or press enter to back): " cmd || exit 130
                 [[ -n "$cmd" ]] && eval "$cmd"
@@ -264,7 +264,7 @@ interactive_menu() {
                 ;;
             6)
                 header
-                show_cat "06 - Reverse Engineering" ghidra radare2 cutter binwalk gdb rasm2
+                show_cat "06 - Reverse Engineering & Editors" ghidra radare2 cutter binwalk gdb rasm2 zeditor
                 echo ""
                 read -r -p "Run tool (or press enter to back): " cmd || exit 130
                 [[ -n "$cmd" ]] && eval "$cmd"
